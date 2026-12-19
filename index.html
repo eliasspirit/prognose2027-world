@@ -5,182 +5,384 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#070914">
-<title>ELIAS SPIRIT | Predictions 2027</title>
+<title>ELIAS SPIRIT | 2027</title>
 
 <style>
 :root {
   --gold:#d8b66a;
   --gold-light:#f5df9e;
   --bg:#070914;
-  --panel:rgba(13,17,34,.88);
+  --panel:rgba(12,16,32,.88);
   --text:#f4f0e7;
   --muted:#b9b8c5;
+  --border:rgba(216,182,106,.25);
 }
 * { box-sizing:border-box; }
-html { scroll-behavior:smooth; }
+
+html {
+  scroll-behavior:smooth;
+  background:var(--bg);
+}
 body {
   margin:0;
-  background:var(--bg);
+  min-height:100vh;
   color:var(--text);
-  font-family:Arial, Helvetica, sans-serif;
+  font-family:Arial,Helvetica,sans-serif;
   line-height:1.9;
+  background:
+    radial-gradient(ellipse at 12% 15%,rgba(75,48,130,.25),transparent 40%),
+    radial-gradient(ellipse at 85% 45%,rgba(24,78,112,.2),transparent 42%),
+    radial-gradient(ellipse at 50% 95%,rgba(115,72,48,.13),transparent 38%),
+    #070914;
+  background-attachment:fixed;
   overflow-x:hidden;
 }
-button { font:inherit; cursor:pointer; }
-button:focus-visible { outline:2px solid var(--gold-light); outline-offset:4px; }
+button,input { font:inherit; }
+button { cursor:pointer; }
+button:focus-visible,input:focus-visible {
+  outline:2px solid var(--gold-light);
+  outline-offset:3px;
+}
 
+/* خلفية فضائية ممتدة على كل الصفحة */
+.space-background {
+  position:fixed;
+  inset:0;
+  overflow:hidden;
+  pointer-events:none;
+  z-index:0;
+}
 .stars {
-  position:fixed; inset:0; z-index:-3; pointer-events:none;
-  background:
-    radial-gradient(1px 1px at 8% 15%,#fff 98%,transparent),
-    radial-gradient(2px 2px at 22% 70%,#e9d8a4 98%,transparent),
-    radial-gradient(1px 1px at 42% 25%,#fff 98%,transparent),
-    radial-gradient(1px 1px at 67% 12%,#fff 98%,transparent),
-    radial-gradient(2px 2px at 85% 55%,#d8b66a 98%,transparent),
-    radial-gradient(1px 1px at 93% 82%,#fff 98%,transparent),
-    radial-gradient(1px 1px at 55% 88%,#fff 98%,transparent);
-  background-size:320px 260px;
+  position:absolute;
+  inset:-50%;
   opacity:.75;
+  background-image:
+    radial-gradient(1px 1px at 10% 20%,#fff 98%,transparent),
+    radial-gradient(2px 2px at 30% 60%,#e9d8a4 98%,transparent),
+    radial-gradient(1px 1px at 50% 30%,#fff 98%,transparent),
+    radial-gradient(1px 1px at 70% 10%,#fff 98%,transparent),
+    radial-gradient(2px 2px at 85% 75%,#d8b66a 98%,transparent),
+    radial-gradient(1px 1px at 95% 40%,#fff 98%,transparent);
+  background-size:300px 270px;
+  animation:starMove 100s linear infinite;
+}
+@keyframes starMove {
+  from { transform:translateY(0); }
+  to { transform:translateY(180px); }
 }
 .nebula {
-  position:fixed; inset:0; z-index:-2; pointer-events:none;
-  background:
-    radial-gradient(ellipse at 15% 30%,rgba(61,42,120,.25),transparent 40%),
-    radial-gradient(ellipse at 80% 65%,rgba(20,77,105,.2),transparent 42%),
-    radial-gradient(ellipse at 55% 5%,rgba(119,74,45,.13),transparent 35%);
+  position:absolute;
+  width:700px;
+  height:500px;
+  border-radius:50%;
+  filter:blur(75px);
+  opacity:.15;
+  background:#67438e;
+  top:25%;
+  left:-350px;
+}
+.nebula.two {
+  background:#246d83;
+  left:auto;
+  right:-350px;
+  top:65%;
 }
 .planet {
-  position:absolute; border-radius:50%; pointer-events:none;
-  box-shadow:inset -28px -22px 45px rgba(0,0,0,.7), 0 0 45px rgba(130,113,180,.13);
+  position:absolute;
+  border-radius:50%;
+  box-shadow:inset -30px -25px 55px rgba(0,0,0,.7),
+             0 0 55px rgba(150,130,190,.13);
 }
 .planet-one {
-  width:230px;height:230px;right:-95px;top:120px;
-  background:
-    linear-gradient(145deg,transparent 35%,rgba(255,255,255,.2) 36%,transparent 40%),
-    repeating-linear-gradient(15deg,#6e526f 0 9px,#b18a79 10px 15px,#463d60 16px 24px);
-}
-.planet-two {
-  width:145px;height:145px;left:-65px;top:55%;
-  background:radial-gradient(circle at 30% 28%,#d5a77e,#8a554e 38%,#302b4d 72%);
+  width:190px;height:190px;
+  right:-95px;top:17%;
+  background:repeating-linear-gradient(
+    15deg,#765b78 0 9px,#b18a79 10px 15px,#463d60 16px 24px
+  );
 }
 .planet-ring {
-  position:absolute;width:310px;height:90px;right:-135px;top:195px;
-  border:13px solid rgba(205,174,116,.55);border-left-color:rgba(205,174,116,.15);
-  border-right-color:rgba(205,174,116,.25);border-radius:50%;
-  transform:rotate(-23deg);pointer-events:none;
+  position:absolute;
+  width:270px;height:75px;
+  right:-135px;top:calc(17% + 65px);
+  border:12px solid rgba(205,174,116,.48);
+  border-left-color:rgba(205,174,116,.12);
+  border-right-color:rgba(205,174,116,.2);
+  border-radius:50%;
+  transform:rotate(-22deg);
+}
+.planet-two {
+  width:115px;height:115px;
+  left:-65px;top:62%;
+  background:radial-gradient(circle at 30% 25%,#d5a77e,#8a554e 42%,#302b4d 75%);
 }
 .planet-three {
-  width:95px;height:95px;right:9%;bottom:8%;
+  width:75px;height:75px;
+  right:8%;bottom:8%;
   background:radial-gradient(circle at 30% 25%,#a9c5c6,#466c81 48%,#172b4c 78%);
-  opacity:.7;
+  opacity:.65;
 }
-header {
-  position:sticky;top:0;z-index:10;
-  display:flex;align-items:center;justify-content:space-between;
-  gap:12px;padding:12px 5%;
-  background:rgba(5,7,17,.88);
-  border-bottom:1px solid rgba(216,182,106,.22);
-  backdrop-filter:blur(14px);
-}
-.brand { color:var(--gold-light);font-weight:bold;letter-spacing:3px;font-size:17px; }
-.languages { display:flex;gap:7px;flex-wrap:wrap; }
-.languages button {
-  color:#eee;background:#171b2c;border:1px solid #44435a;
-  padding:6px 12px;border-radius:20px;font-size:13px;
-}
-.languages button.active { background:var(--gold);color:#171321;border-color:var(--gold); }
 
-main { width:min(1050px,92%);margin:auto; }
-.hero {
-  min-height:87vh;display:flex;align-items:center;justify-content:center;
-  text-align:center;position:relative;padding:65px 15px 85px;
+header,main,footer { position:relative;z-index:1; }
+header {
+  position:sticky;
+  top:0;
+  z-index:20;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:12px;
+  padding:13px 5%;
+  background:rgba(5,7,17,.91);
+  border-bottom:1px solid var(--border);
+  backdrop-filter:blur(15px);
 }
-.hero-content { max-width:790px;position:relative;z-index:1; }
-.eyebrow { color:var(--gold);letter-spacing:4px;font-size:13px; }
+.brand {
+  color:var(--gold-light);
+  font-weight:bold;
+  letter-spacing:3px;
+  font-size:17px;
+}
+.languages { display:flex;gap:7px; }
+.languages button {
+  color:#eee;
+  background:#171b2c;
+  border:1px solid #44435a;
+  padding:6px 12px;
+  border-radius:20px;
+  font-size:13px;
+}
+.languages button.active {
+  background:var(--gold);
+  color:#171321;
+  border-color:var(--gold);
+}
+main { width:min(1000px,92%);margin:auto; }
+
+/* المقدمة */
+.hero {
+  min-height:calc(100vh - 60px);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:55px 12px;
+}
+.hero-card {
+  width:min(690px,100%);
+  padding:clamp(24px,5vw,48px);
+  border:1px solid var(--border);
+  border-radius:24px;
+  background:rgba(10,13,28,.82);
+  box-shadow:0 25px 90px rgba(0,0,0,.35);
+  backdrop-filter:blur(12px);
+}
+.eyebrow {
+  color:var(--gold);
+  letter-spacing:4px;
+  font-size:13px;
+}
 h1 {
-  font-size:clamp(38px,7vw,76px);line-height:1.2;
-  color:var(--gold-light);margin:12px 0;
+  font-size:clamp(35px,6vw,65px);
+  line-height:1.25;
+  color:var(--gold-light);
+  margin:12px 0;
   text-shadow:0 0 35px rgba(216,182,106,.2);
 }
-.hero p { color:#dedbe5;font-size:clamp(16px,2vw,20px); }
-.countdown {
-  color:var(--gold-light);font-size:38px;font-weight:bold;
-  margin:22px auto 10px;
+.hero-description {
+  color:#dedbe5;
+  font-size:17px;
+  margin:12px auto 25px;
+  max-width:540px;
 }
-.small { color:var(--muted);font-size:13px; }
+.input-label {
+  display:block;
+  color:var(--gold-light);
+  text-align:start;
+  margin-bottom:7px;
+  font-size:14px;
+}
+.name-input {
+  width:100%;
+  padding:14px 16px;
+  border:1px solid rgba(216,182,106,.45);
+  border-radius:12px;
+  color:white;
+  background:rgba(255,255,255,.055);
+  outline:none;
+  text-align:start;
+}
+.name-input::placeholder { color:#92909e; }
 .gold-button {
-  border:0;border-radius:30px;padding:13px 30px;
+  border:0;
+  border-radius:30px;
+  padding:13px 30px;
   background:linear-gradient(120deg,#b38a42,#f3dda0,#b38a42);
-  color:#171321;font-weight:bold;margin:10px 5px;
+  color:#171321;
+  font-weight:bold;
+  margin:15px 5px 5px;
   box-shadow:0 5px 25px rgba(216,182,106,.15);
+  transition:transform .2s,filter .2s;
 }
-.gold-button:disabled { opacity:.4;cursor:not-allowed; }
-.secondary-button {
-  background:transparent;border:1px solid var(--gold);color:var(--gold-light);
-  border-radius:30px;padding:12px 25px;margin:10px 5px;
+.gold-button:hover { transform:translateY(-2px);filter:brightness(1.08); }
+.gold-button:disabled { opacity:.45;cursor:not-allowed;transform:none; }
+.notice { color:#aaa6b5;font-size:12px;margin-top:20px; }
+
+/* الانتظار */
+.waiting-box {
+  margin-top:25px;
+  padding:20px;
+  border:1px solid rgba(216,182,106,.2);
+  background:rgba(255,255,255,.035);
+  border-radius:16px;
 }
-.notice {
-  font-size:12px;color:#aaa6b5;margin-top:22px;
+.welcome-user {
+  color:var(--gold-light);
+  font-size:19px;
+  font-weight:bold;
 }
-.section {
-  position:relative;margin:35px 0;padding:clamp(22px,5vw,48px);
-  border:1px solid rgba(216,182,106,.22);
-  border-radius:20px;background:var(--panel);
-  box-shadow:0 20px 70px rgba(0,0,0,.25);
+.waiting-message {
+  min-height:65px;
+  color:#e7e1d5;
+  margin:12px 0;
+  font-size:15px;
+}
+.countdown {
+  color:var(--gold-light);
+  font-size:43px;
+  font-weight:bold;
+  line-height:1.4;
+}
+.progress-track {
+  height:7px;
+  background:#29283a;
+  border-radius:20px;
   overflow:hidden;
+  margin:14px 0;
 }
-.section::before {
-  content:"";position:absolute;inset:0;pointer-events:none;
-  background:radial-gradient(ellipse at 100% 0%,rgba(92,75,137,.12),transparent 45%);
+.progress-fill {
+  width:0%;
+  height:100%;
+  background:linear-gradient(90deg,#9b7537,#f5df9e);
+  border-radius:20px;
+  transition:width 1s linear;
 }
-.section > * { position:relative; }
-.section h2 {
-  color:var(--gold-light);font-size:clamp(25px,4vw,36px);
-  line-height:1.4;margin-top:0;
+
+/* المحتوى */
+.content-section { padding:25px 0 50px; }
+.section-heading {
+  text-align:center;
+  margin:50px 0 25px;
 }
-.section h3 { color:var(--gold);font-size:20px;margin-top:28px; }
-.section p,.section li { color:#dedbe5;font-size:16px; }
-.section ul { padding-inline-start:24px; }
-.section li { margin:7px 0; }
+.section-heading h2 {
+  color:var(--gold-light);
+  font-size:clamp(27px,4vw,40px);
+  margin:0;
+}
+.section-heading p { color:var(--muted);margin:5px 0; }
+.article-card {
+  padding:clamp(22px,4vw,42px);
+  margin:25px 0;
+  border:1px solid var(--border);
+  border-radius:20px;
+  background:var(--panel);
+  box-shadow:0 20px 70px rgba(0,0,0,.25);
+  backdrop-filter:blur(9px);
+}
+.article-card h2 {
+  color:var(--gold-light);
+  font-size:clamp(25px,4vw,35px);
+  line-height:1.5;
+  margin-top:0;
+}
+.article-card h3 {
+  color:var(--gold);
+  font-size:21px;
+  margin:30px 0 8px;
+}
+.article-card p,.article-card li {
+  color:#dedbe5;
+  font-size:16px;
+}
+.article-card p { margin:10px 0 16px; }
 .article-intro {
-  border-right:3px solid var(--gold);padding:10px 18px;
-  color:#eee5d2!important;background:rgba(216,182,106,.06);
+  border-inline-start:3px solid var(--gold);
+  padding:12px 18px;
+  color:#eee5d2!important;
+  background:rgba(216,182,106,.06);
+  border-radius:5px;
 }
-.divider {
-  height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);
-  margin:30px 0;opacity:.5;
+.article-divider {
+  height:1px;
+  background:linear-gradient(90deg,transparent,var(--gold),transparent);
+  margin:28px 0;
+  opacity:.5;
 }
+.topic-list {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:12px;
+  margin:20px 0;
+}
+.topic {
+  border:1px solid rgba(216,182,106,.16);
+  border-radius:12px;
+  background:rgba(255,255,255,.025);
+  padding:13px 15px;
+}
+.topic strong { color:var(--gold-light);display:block; }
+.topic span { color:#c8c5d0;font-size:14px; }
+.final-card {
+  text-align:center;
+  padding:35px 20px;
+  border:1px solid var(--border);
+  background:rgba(12,16,32,.88);
+  border-radius:20px;
+}
+.final-card h2 { color:var(--gold-light); }
+.final-card p { color:#dedbe5; }
 footer {
-  text-align:center;padding:35px 15px 45px;
-  color:#aaa6b5;border-top:1px solid rgba(216,182,106,.2);
-  margin-top:60px;font-size:13px;
+  text-align:center;
+  padding:35px 15px 45px;
+  color:#aaa6b5;
+  border-top:1px solid var(--border);
+  margin-top:50px;
+  background:rgba(5,7,17,.35);
 }
-footer strong { display:block;color:var(--gold);letter-spacing:3px;font-size:17px; }
+footer strong {
+  display:block;
+  color:var(--gold);
+  letter-spacing:3px;
+  font-size:18px;
+}
 [hidden] { display:none!important; }
 
-body[dir="ltr"] .article-intro { border-right:0;border-left:3px solid var(--gold); }
 @media(max-width:600px) {
   header { padding:10px 3%; }
   .brand { font-size:13px;letter-spacing:1px; }
   .languages button { padding:5px 8px;font-size:12px; }
-  .section { margin:20px 0;padding:22px 18px; }
-  .planet-one { width:150px;height:150px; }
-  .planet-ring { width:210px;top:165px; }
+  .topic-list { grid-template-columns:1fr; }
+  .hero { padding:35px 0; }
+  .article-card { margin:17px 0;padding:22px 18px; }
 }
 </style>
 </head>
 
 <body>
-<div class="stars"></div>
-<div class="nebula"></div>
-<div class="planet planet-one"></div>
-<div class="planet-ring"></div>
-<div class="planet planet-two"></div>
-<div class="planet planet-three"></div>
+
+<div class="space-background" aria-hidden="true">
+  <div class="stars"></div>
+  <div class="nebula"></div>
+  <div class="nebula two"></div>
+  <div class="planet planet-one"></div>
+  <div class="planet-ring"></div>
+  <div class="planet planet-two"></div>
+  <div class="planet planet-three"></div>
+</div>
 
 <header>
   <div class="brand">ELIAS SPIRIT</div>
-  <nav class="languages" aria-label="Choose language">
+  <nav class="languages" aria-label="Language">
     <button class="active" data-lang="ar">العربية</button>
     <button data-lang="en">English</button>
     <button data-lang="de">Deutsch</button>
@@ -188,255 +390,366 @@ body[dir="ltr"] .article-intro { border-right:0;border-left:3px solid var(--gold
 </header>
 
 <main>
+
+<!-- صفحة البداية -->
 <section class="hero" id="home">
-<div class="hero-content">
-  <div class="eyebrow">ELIAS SPIRIT • 2027</div>
-  <h1 data-i18n="heroTitle">توقعات إلياس الشخصية لعام 2027</h1>
-  <p data-i18n="heroText">سنة تحمل معها تحوّلات كبيرة، ملفات تنفتح، مفاجآت عالمية، وتغيّرات بتترك أثرها على التكنولوجيا والاقتصاد والسياسة وحياة الناس.</p>
-  <div class="countdown" id="countdown">20</div>
-  <div class="small" data-i18n="countText">العدّ التنازلي لفتح الموقع</div>
-  <button class="gold-button" id="enterBtn" disabled data-i18n="enter">دخول الموقع</button>
-  <p class="notice" data-i18n="disclaimer">هيدي توقعات إلياس الشخصية، وما بتشكّل معلومات مؤكدة أو ضماناً لوقوع الأحداث.</p>
-</div>
+  <div class="hero-card">
+    <div class="eyebrow">✦ ELIAS SPIRIT ✦ 2027 ✦</div>
+
+    <h1 data-i18n="heroTitle">توقعات إلياس الشخصية لعام 2027</h1>
+
+    <p class="hero-description" data-i18n="heroText">
+      سنة مختلفة، أسرار تنكشف، تغيّرات عالمية وملفات رح تشغل العالم.
+      أهلاً فيكم برحلة توقعات عام 2027.
+    </p>
+
+    <div id="entryForm">
+      <label class="input-label" for="visitorName" data-i18n="nameLabel">
+        أدخل اسم المستخدم للمتابعة
+      </label>
+      <input
+        class="name-input"
+        id="visitorName"
+        type="text"
+        maxlength="35"
+        autocomplete="nickname"
+        placeholder="اكتب اسمك هنا..."
+      >
+      <button class="gold-button" id="startBtn" data-i18n="start">
+        ابدأ الرحلة
+      </button>
+    </div>
+
+    <div class="waiting-box" id="waitingBox" hidden>
+      <div class="welcome-user" id="welcomeUser"></div>
+      <div class="waiting-message" id="waitingMessage"></div>
+      <div class="countdown" id="countdown">15</div>
+      <div class="small" data-i18n="secondsLeft">ثانية متبقية</div>
+      <div class="progress-track">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+      <button class="gold-button" id="enterBtn" disabled data-i18n="enter">
+        ادخل إلى التوقعات
+      </button>
+    </div>
+
+    <p class="notice" data-i18n="disclaimer">
+      هيدي توقعات إلياس الشخصية، وما بتشكّل معلومات مؤكدة أو ضماناً لوقوع الأحداث.
+    </p>
+  </div>
 </section>
 
+<!-- صفحة التوقعات -->
 <div id="siteContent" hidden>
-<section class="section">
-  <h2 data-i18n="welcomeTitle">أهلاً بكم في ELIAS SPIRIT</h2>
-  <p data-i18n="welcomeText">من خلال هالمساحة، منفتح قراءة شخصية لما قد يحمله عام 2027 من أحداث وتحوّلات. التوقعات بتتناول العالم من زاوية سياسية واقتصادية وتكنولوجية واجتماعية، وبتسلّط الضوء على الملفات اللي رح تكون تحت المجهر.</p>
-  <p data-i18n="welcomeText2">اقرأوا المقالين التاليين، واكتشفوا أبرز المواضيع اللي بتستحق المتابعة خلال السنة.</p>
-  <button class="gold-button" id="discoverBtn" data-i18n="discover">اكتشف توقعات 2027</button>
-</section>
 
-<article class="section" id="article1">
-<h2 data-i18n="a1title">2027… سنة الاختراقات الإلكترونية وأزمات الكهرباء والاضطرابات المصرفية</h2>
-<p class="article-intro" data-i18n="a1intro">بشوف إن عام 2027 رح يسلّط الضوء على هشاشة الأنظمة الرقمية، وأهمية الكهرباء والاتصالات والمصارف بحياة العالم اليومية. رح نشهد ملفات تقنية ومالية تفرض نفسها على الحكومات والشركات والناس.</p>
+  <section class="content-section">
+    <div class="section-heading">
+      <div class="eyebrow">WELCOME TO ELIAS SPIRIT</div>
+      <h2 data-i18n="welcomeTitle">أهلاً بك في عالم توقعات 2027</h2>
+      <p data-i18n="welcomeText">رحلتك لاكتشاف أبرز الملفات والأحداث المتوقعة.</p>
+    </div>
 
-<div data-lang-content="ar">
-<h3>ألمانيا وفرنسا وبريطانيا</h3>
-<p>بألمانيا، بتظهر مؤشرات على انقطاع كهرباء واسع ببرلين، مع عطل بإدارة أو توزيع الكهرباء، وبترافق التطورات مع اضطراب مصرفي بفرانكفورت يفتح نقاشاً حول حماية الأنظمة المالية واستمرارية الخدمات.</p>
-<p>بفرنسا، بتتصدر الأخبار مشكلة اختراق أو تسريب بيانات مرتبطة بخدمات مؤسسة حكومية، وتعطّل بعض المنصات الرقمية، إلى جانب انقطاع كهرباء بباريس يعيد ملف البنية التحتية إلى الواجهة.</p>
-<p>ببريطانيا، بشوف ملفاً مصرفياً وتقنياً يسبب صعوبات بدخول بعض العملاء إلى حساباتهم وبإجراء التحويلات. لندن بتشهد مراجعة واسعة لإجراءات الحماية الرقمية والأنظمة المصرفية.</p>
+    <div class="article-card">
+      <h2 data-i18n="introTitle">ماذا ينتظر العالم في 2027؟</h2>
+      <p data-i18n="introText">
+        عام 2027 يحمل مجموعة من الملفات التي تستحق المتابعة.
+        من التكنولوجيا والاقتصاد إلى السياسة والمجتمع،
+        رح نفتح مواضيع ونقرأ أبرز التطورات من منظور توقعات إلياس الشخصية.
+      </p>
+      <button class="gold-button" id="discoverBtn" data-i18n="discover">
+        اكتشف توقعات 2027
+      </button>
+    </div>
+  </section>
 
-<h3>الولايات المتحدة وكندا</h3>
-<p>بالولايات المتحدة، بيبرز ملف بيانات شركة كبيرة بنيويورك، مع تساؤلات حول الخصوصية وحماية معلومات العملاء. وبواشنطن، بتزيد الاجتماعات الحكومية مع شركات التكنولوجيا لمناقشة الأمن الرقمي ومسؤولية الشركات عن البيانات.</p>
-<p>بكاليفورنيا، بيظهر عطل تقني عند شركة تكنولوجيا كبيرة، وبتتأثر تطبيقات وخدمات بيستخدمها ملايين الأشخاص. وبكندا، بتظهر مشكلة اتصالات بتورونتو وبتعيد النقاش حول الاعتماد الكبير على الشبكات الرقمية.</p>
+  <!-- المقال الأول -->
+  <article class="article-card" id="article1">
+    <div class="eyebrow" data-i18n="articleOneLabel">التوقع الأول • التكنولوجيا والاقتصاد</div>
+    <h2 data-i18n="a1title">
+      2027… سنة الاختراقات الإلكترونية وأزمات الكهرباء والاضطرابات المصرفية
+    </h2>
+    <p class="article-intro" data-i18n="a1intro">
+      بشوف إن عام 2027 رح يسلّط الضوء على هشاشة الأنظمة الرقمية،
+      وأهمية الكهرباء والاتصالات والمصارف بحياة العالم اليومية.
+    </p>
 
-<h3>إيطاليا وإسبانيا وسويسرا وهولندا</h3>
-<p>بإيطاليا، بيكون في انقطاع كهرباء بميلانو واضطراب ببعض الخدمات بروما. بإسبانيا، بتظهر مشاكل بالدفع الإلكتروني بمدريد وبرشلونة، وبتتجه الأنظار إلى حماية المعاملات الرقمية.</p>
-<p>بسويسرا، بيبرز اضطراب مصرفي بزيورخ، وبهولندا بتظهر مشكلة بمركز بيانات بأمستردام، مع اهتمام بمدى جاهزية مراكز البيانات لاستيعاب الضغط والأعطال.</p>
+    <div data-lang-content="ar">
+      <h3>ألمانيا وفرنسا وبريطانيا</h3>
+      <p>بألمانيا، بتظهر مؤشرات على انقطاع كهرباء واسع ببرلين، مع عطل بإدارة أو توزيع الكهرباء، وبترافق التطورات مع اضطراب مصرفي بفرانكفورت يفتح نقاشاً حول حماية الأنظمة المالية واستمرارية الخدمات.</p>
+      <p>بفرنسا، بتتصدر الأخبار مشكلة اختراق أو تسريب بيانات مرتبطة بخدمات مؤسسة حكومية، وتعطّل بعض المنصات الرقمية، إلى جانب انقطاع كهرباء بباريس يعيد ملف البنية التحتية إلى الواجهة.</p>
+      <p>ببريطانيا، بشوف ملفاً مصرفياً وتقنياً يسبب صعوبات بدخول بعض العملاء إلى حساباتهم وبإجراء التحويلات. لندن بتشهد مراجعة واسعة لإجراءات الحماية الرقمية والأنظمة المصرفية.</p>
 
-<h3>اليابان وكوريا الجنوبية والصين والهند</h3>
-<p>باليابان، بيظهر ملف اختراق أو تسريب مرتبط بشركة صناعية بطوكيو، مع انقطاع كهرباء بأوساكا. بكوريا الجنوبية، بتبرز مشكلة اتصالات بسيول، وبالصين بيظهر خلل رقمي بشنغهاي يلفت الانتباه إلى حجم الاعتماد على الخدمات الذكية.</p>
-<p>بالهند، بتكون نيودلهي أمام ملف انقطاع كهرباء، بينما بتظهر مشاكل مصرفية بمومباي تتعلق بالخدمات والتحويلات الإلكترونية.</p>
+      <div class="article-divider"></div>
+      <h3>الولايات المتحدة وكندا</h3>
+      <p>بالولايات المتحدة، بيبرز ملف بيانات شركة كبيرة بنيويورك، مع تساؤلات حول الخصوصية وحماية معلومات العملاء. وبواشنطن، بتزيد الاجتماعات الحكومية مع شركات التكنولوجيا لمناقشة الأمن الرقمي ومسؤولية الشركات عن البيانات.</p>
+      <p>بكاليفورنيا، بيظهر عطل تقني عند شركة تكنولوجيا كبيرة، وبتتأثر تطبيقات وخدمات بيستخدمها ملايين الأشخاص. وبكندا، بتظهر مشكلة اتصالات بتورونتو وبتعيد النقاش حول الاعتماد الكبير على الشبكات الرقمية.</p>
 
-<h3>الخليج وتركيا ومصر ولبنان</h3>
-<p>بالإمارات، بتظهر اضطرابات بخدمات مالية ورقمية بدبي، مع تشديد الاهتمام بحماية البيانات بأبوظبي. بالسعودية، بيبرز عطل بخدمات إلكترونية بالرياض، وبقطر بيظهر توقف مؤقت لبعض الخدمات بالدوحة.</p>
-<p>بتركيا، بيكون ملف انقطاع الكهرباء بإسطنبول ومشكلة إلكترونية بأنقرة ضمن المواضيع المطروحة. وبمصر، بتظهر اضطرابات بالدفع الإلكتروني بالقاهرة.</p>
-<p>بلبنان، بشوف إن الإنترنت والاتصالات والكهرباء رح يضلّوا من أبرز الملفات الحساسة، مع مشكلة أو ضغط بالخدمات ببيروت وجبل لبنان، وعودة النقاش حول البنية التحتية والحلول المستدامة.</p>
+      <div class="article-divider"></div>
+      <h3>إيطاليا وإسبانيا وسويسرا وهولندا</h3>
+      <p>بإيطاليا، بيكون في انقطاع كهرباء بميلانو واضطراب ببعض الخدمات بروما. بإسبانيا، بتظهر مشاكل بالدفع الإلكتروني بمدريد وبرشلونة، وبتتجه الأنظار إلى حماية المعاملات الرقمية.</p>
+      <p>بسويسرا، بيبرز اضطراب مصرفي بزيورخ، وبهولندا بتظهر مشكلة بمركز بيانات بأمستردام، مع اهتمام بمدى جاهزية مراكز البيانات لاستيعاب الضغط والأعطال.</p>
 
-<h3>الأسواق المالية والبنوك والشركات</h3>
-<p>الأسواق المالية بنيويورك ولندن وفرانكفورت وطوكيو وهونغ كونغ بتكون تحت المراقبة، خصوصاً مع أي خلل رقمي أو مصرفي بيأثر على التداول والتحويلات والثقة بالأنظمة.</p>
-<p>شركات مثل مايكروسوفت وغوغل وأمازون، إلى جانب شركات الاتصالات والطيران والتجارة الإلكترونية، بتكون أمام اختبارات مرتبطة بحماية البيانات واستمرارية الخدمات. أما المصارف، فبتواجه نقاشات حول أمن الحسابات والتحويلات والاحتيال الرقمي وتأخير المعاملات.</p>
-<p>الخلاصة إن 2027 رح تذكّر العالم قديش صار مرتبط بالأنظمة الرقمية. أي عطل تقني أو كهربائي أو مصرفي رح ينعكس بسرعة على حياة الناس، ورح تكون التكنولوجيا تحت المجهر بشكل أكبر من قبل.</p>
-</div>
+      <div class="article-divider"></div>
+      <h3>اليابان وكوريا الجنوبية والصين والهند</h3>
+      <p>باليابان، بيظهر ملف اختراق أو تسريب مرتبط بشركة صناعية بطوكيو، مع انقطاع كهرباء بأوساكا. بكوريا الجنوبية، بتبرز مشكلة اتصالات بسيول، وبالصين بيظهر خلل رقمي بشنغهاي يلفت الانتباه إلى حجم الاعتماد على الخدمات الذكية.</p>
+      <p>بالهند، بتكون نيودلهي أمام ملف انقطاع كهرباء، بينما بتظهر مشاكل مصرفية بمومباي تتعلق بالخدمات والتحويلات الإلكترونية.</p>
 
-<div data-lang-content="en" hidden>
-<h3>Germany, France and the United Kingdom</h3>
-<p>In Germany, I see attention turning to a major power disruption in Berlin, a fault affecting electricity management or distribution, and banking disruption in Frankfurt. These developments bring infrastructure resilience and financial-system protection into focus.</p>
-<p>In France, a cyber incident or data leak involving a government institution is likely to attract attention. Digital platforms face disruption, while a power outage in Paris brings infrastructure preparedness back into public discussion.</p>
-<p>In the United Kingdom, banking services face a period of technical difficulty. Some customers struggle to access accounts or complete transfers, prompting a review of digital security and banking protections in London.</p>
+      <div class="article-divider"></div>
+      <h3>الخليج وتركيا ومصر ولبنان</h3>
+      <p>بالإمارات، بتظهر اضطرابات بخدمات مالية ورقمية بدبي، مع تشديد الاهتمام بحماية البيانات بأبوظبي. بالسعودية، بيبرز عطل بخدمات إلكترونية بالرياض، وبقطر بيظهر توقف مؤقت لبعض الخدمات بالدوحة.</p>
+      <p>بتركيا، بيكون ملف انقطاع الكهرباء بإسطنبول ومشكلة إلكترونية بأنقرة ضمن المواضيع المطروحة. وبمصر، بتظهر اضطرابات بالدفع الإلكتروني بالقاهرة.</p>
+      <p>بلبنان، بشوف إن الإنترنت والاتصالات والكهرباء رح يضلّوا من أبرز الملفات الحساسة، مع مشكلة أو ضغط بالخدمات ببيروت وجبل لبنان، وعودة النقاش حول البنية التحتية والحلول المستدامة.</p>
 
-<h3>The United States and Canada</h3>
-<p>In the United States, a major company in New York becomes the focus of a data and privacy controversy. In Washington, government officials hold more discussions with technology companies about cybersecurity and responsibility for customer information.</p>
-<p>In California, a technical failure at a major technology company affects applications and services used by millions. In Canada, a communications disruption in Toronto raises questions about reliance on digital networks.</p>
+      <div class="article-divider"></div>
+      <h3>الأسواق المالية والبنوك والشركات</h3>
+      <p>الأسواق المالية بنيويورك ولندن وفرانكفورت وطوكيو وهونغ كونغ بتكون تحت المراقبة، خصوصاً مع أي خلل رقمي أو مصرفي بيأثر على التداول والتحويلات والثقة بالأنظمة.</p>
+      <p>شركات مثل مايكروسوفت وغوغل وأمازون، إلى جانب شركات الاتصالات والطيران والتجارة الإلكترونية، بتكون أمام اختبارات مرتبطة بحماية البيانات واستمرارية الخدمات. أما المصارف، فبتواجه نقاشات حول أمن الحسابات والتحويلات والاحتيال الرقمي وتأخير المعاملات.</p>
+      <p>الخلاصة إن 2027 رح تذكّر العالم قديش صار مرتبط بالأنظمة الرقمية. أي عطل تقني أو كهربائي أو مصرفي رح ينعكس بسرعة على حياة الناس، ورح تكون التكنولوجيا تحت المجهر بشكل أكبر من قبل.</p>
+    </div>
 
-<h3>Italy, Spain, Switzerland and the Netherlands</h3>
-<p>Italy faces a power disruption in Milan and service interruptions in Rome. Spain sees electronic-payment difficulties in Madrid and Barcelona, placing digital transaction security under scrutiny.</p>
-<p>Banking disruption in Zurich draws attention in Switzerland, while a data-centre problem in Amsterdam puts the resilience of digital infrastructure in the Netherlands in the spotlight.</p>
+    <div data-lang-content="en" hidden>
+      <h3>Germany, France and the United Kingdom</h3>
+      <p>In Germany, attention turns to a major power disruption in Berlin, a fault affecting electricity management or distribution, and banking disruption in Frankfurt. These developments bring infrastructure resilience and financial-system protection into focus.</p>
+      <p>In France, a cyber incident or data leak involving a government institution attracts attention. Digital platforms face disruption, while a power outage in Paris brings infrastructure preparedness back into public discussion.</p>
+      <p>In the United Kingdom, banking services face technical difficulties. Some customers struggle to access accounts or complete transfers, prompting a review of digital security and banking protections in London.</p>
 
-<h3>Japan, South Korea, China and India</h3>
-<p>In Japan, a cyber incident or data leak involving an industrial company in Tokyo attracts attention, alongside a power disruption in Osaka. In South Korea, a communications problem in Seoul becomes a major topic. A digital-system failure in Shanghai brings China's dependence on smart services into focus.</p>
-<p>In India, a power disruption in New Delhi is accompanied by banking difficulties in Mumbai, particularly around digital services and transfers.</p>
+      <div class="article-divider"></div>
+      <h3>The United States and Canada</h3>
+      <p>In the United States, a major company in New York becomes the focus of a data and privacy controversy. In Washington, government officials hold more discussions with technology companies about cybersecurity and responsibility for customer information.</p>
+      <p>In California, a technical failure at a major technology company affects applications and services used by millions. In Canada, a communications disruption in Toronto raises questions about reliance on digital networks.</p>
 
-<h3>The Gulf, Türkiye, Egypt and Lebanon</h3>
-<p>In the UAE, financial and digital services in Dubai face disruption, while data protection receives greater attention in Abu Dhabi. Saudi Arabia sees an electronic-services outage in Riyadh, and Qatar experiences a temporary interruption affecting services in Doha.</p>
-<p>In Türkiye, a power disruption in Istanbul and an electronic-system problem in Ankara become prominent issues. Egypt sees electronic-payment disruption in Cairo.</p>
-<p>In Lebanon, internet access, telecommunications and electricity remain sensitive issues. A service disruption or period of pressure in Beirut and Mount Lebanon renews discussion about infrastructure and long-term solutions.</p>
+      <div class="article-divider"></div>
+      <h3>Italy, Spain, Switzerland and the Netherlands</h3>
+      <p>Italy faces a power disruption in Milan and service interruptions in Rome. Spain sees electronic-payment difficulties in Madrid and Barcelona, placing digital transaction security under scrutiny.</p>
+      <p>Banking disruption in Zurich draws attention in Switzerland, while a data-centre problem in Amsterdam puts the resilience of digital infrastructure in the Netherlands in the spotlight.</p>
 
-<h3>Financial markets, banks and major companies</h3>
-<p>Financial markets in New York, London, Frankfurt, Tokyo and Hong Kong remain under close observation, especially when digital or banking disruptions affect trading, transfers and confidence.</p>
-<p>Companies such as Microsoft, Google and Amazon, along with telecommunications, aviation and online-commerce businesses, face tests involving data protection and service continuity. Banks face renewed scrutiny over account security, transfers, digital fraud and transaction delays.</p>
-<p>The central theme of 2027 is the world's growing dependence on digital systems. A technical, electrical or banking failure can quickly affect everyday life, placing technology under an even brighter spotlight.</p>
-</div>
+      <div class="article-divider"></div>
+      <h3>Japan, South Korea, China and India</h3>
+      <p>In Japan, a cyber incident or data leak involving an industrial company in Tokyo attracts attention, alongside a power disruption in Osaka. In South Korea, a communications problem in Seoul becomes a major topic. A digital-system failure in Shanghai brings China's dependence on smart services into focus.</p>
+      <p>In India, a power disruption in New Delhi is accompanied by banking difficulties in Mumbai, particularly around digital services and transfers.</p>
 
-<div data-lang-content="de" hidden>
-<h3>Deutschland, Frankreich und Grossbritannien</h3>
-<p>In Deutschland richtet sich die Aufmerksamkeit auf einen grösseren Stromausfall in Berlin, eine Störung bei der Steuerung oder Verteilung der Elektrizität und Unregelmässigkeiten im Bankensektor in Frankfurt. Dadurch rücken die Widerstandsfähigkeit der Infrastruktur und die Sicherheit des Finanzsystems in den Mittelpunkt.</p>
-<p>In Frankreich sorgt ein möglicher Cybervorfall oder ein Datenleck im Umfeld einer staatlichen Einrichtung für Aufmerksamkeit. Digitale Plattformen sind von Störungen betroffen, während ein Stromausfall in Paris die Vorbereitung der Infrastruktur erneut zum Thema macht.</p>
-<p>In Grossbritannien geraten Bankdienstleistungen unter technischen Druck. Einige Kunden haben Schwierigkeiten beim Zugang zu ihren Konten oder bei Überweisungen. In London werden digitale Sicherheitsmassnahmen und der Schutz des Bankensystems stärker überprüft.</p>
+      <div class="article-divider"></div>
+      <h3>The Gulf, Türkiye, Egypt and Lebanon</h3>
+      <p>In the UAE, financial and digital services in Dubai face disruption, while data protection receives greater attention in Abu Dhabi. Saudi Arabia sees an electronic-services outage in Riyadh, and Qatar experiences a temporary interruption affecting services in Doha.</p>
+      <p>In Türkiye, a power disruption in Istanbul and an electronic-system problem in Ankara become prominent issues. Egypt sees electronic-payment disruption in Cairo.</p>
+      <p>In Lebanon, internet access, telecommunications and electricity remain sensitive issues. A service disruption or period of pressure in Beirut and Mount Lebanon renews discussion about infrastructure and long-term solutions.</p>
 
-<h3>Die Vereinigten Staaten und Kanada</h3>
-<p>In den Vereinigten Staaten rückt ein grosser Datenskandal rund um ein Unternehmen in New York in den Mittelpunkt. In Washington nehmen Gespräche zwischen Regierungsstellen und Technologieunternehmen über Cybersicherheit und den Umgang mit Kundendaten zu.</p>
-<p>In Kalifornien führt eine technische Störung bei einem grossen Technologieunternehmen zu Problemen bei Anwendungen und Diensten, die Millionen Menschen nutzen. In Kanada lenkt eine Kommunikationsstörung in Toronto die Aufmerksamkeit auf die Abhängigkeit von digitalen Netzen.</p>
+      <div class="article-divider"></div>
+      <h3>Financial markets, banks and major companies</h3>
+      <p>Financial markets in New York, London, Frankfurt, Tokyo and Hong Kong remain under close observation, especially when digital or banking disruptions affect trading, transfers and confidence.</p>
+      <p>Companies such as Microsoft, Google and Amazon, along with telecommunications, aviation and online-commerce businesses, face tests involving data protection and service continuity. Banks face renewed scrutiny over account security, transfers, digital fraud and transaction delays.</p>
+      <p>The central theme of 2027 is the world's growing dependence on digital systems. A technical, electrical or banking failure can quickly affect everyday life, placing technology under an even brighter spotlight.</p>
+    </div>
 
-<h3>Italien, Spanien, die Schweiz und die Niederlande</h3>
-<p>Italien erlebt eine Stromstörung in Mailand und Unterbrechungen einzelner Dienstleistungen in Rom. In Spanien treten Probleme beim elektronischen Bezahlen in Madrid und Barcelona auf. Die Sicherheit digitaler Transaktionen wird stärker diskutiert.</p>
-<p>In Zürich sorgt eine Störung im Bankensektor für Aufmerksamkeit. In Amsterdam rückt ein Problem in einem Rechenzentrum die Belastbarkeit der digitalen Infrastruktur der Niederlande in den Fokus.</p>
+    <div data-lang-content="de" hidden>
+      <h3>Deutschland, Frankreich und Grossbritannien</h3>
+      <p>In Deutschland richtet sich die Aufmerksamkeit auf einen grösseren Stromausfall in Berlin, eine Störung bei der Steuerung oder Verteilung der Elektrizität und Unregelmässigkeiten im Bankensektor in Frankfurt. Dadurch rücken die Widerstandsfähigkeit der Infrastruktur und die Sicherheit des Finanzsystems in den Mittelpunkt.</p>
+      <p>In Frankreich sorgt ein möglicher Cybervorfall oder ein Datenleck im Umfeld einer staatlichen Einrichtung für Aufmerksamkeit. Digitale Plattformen sind von Störungen betroffen, während ein Stromausfall in Paris die Vorbereitung der Infrastruktur erneut zum Thema macht.</p>
+      <p>In Grossbritannien geraten Bankdienstleistungen unter technischen Druck. Einige Kunden haben Schwierigkeiten beim Zugang zu ihren Konten oder bei Überweisungen. In London werden digitale Sicherheitsmassnahmen und der Schutz des Bankensystems stärker überprüft.</p>
 
-<h3>Japan, Südkorea, China und Indien</h3>
-<p>In Japan zieht ein Cybervorfall oder Datenleck bei einem Industrieunternehmen in Tokio Aufmerksamkeit auf sich. Gleichzeitig steht Osaka im Zusammenhang mit einer Stromstörung im Blickpunkt. In Südkorea wird eine Kommunikationsstörung in Seoul zu einem wichtigen Thema. In Shanghai lenkt eine digitale Systemstörung die Aufmerksamkeit auf Chinas Abhängigkeit von intelligenten Diensten.</p>
-<p>In Indien steht Neu-Delhi im Zusammenhang mit einer Stromstörung im Mittelpunkt. Gleichzeitig treten in Mumbai Probleme bei Bankdienstleistungen und digitalen Überweisungen auf.</p>
+      <div class="article-divider"></div>
+      <h3>Die Vereinigten Staaten und Kanada</h3>
+      <p>In den Vereinigten Staaten rückt ein grosser Datenskandal rund um ein Unternehmen in New York in den Mittelpunkt. In Washington nehmen Gespräche zwischen Regierungsstellen und Technologieunternehmen über Cybersicherheit und den Umgang mit Kundendaten zu.</p>
+      <p>In Kalifornien führt eine technische Störung bei einem grossen Technologieunternehmen zu Problemen bei Anwendungen und Diensten, die Millionen Menschen nutzen. In Kanada lenkt eine Kommunikationsstörung in Toronto die Aufmerksamkeit auf die Abhängigkeit von digitalen Netzen.</p>
 
-<h3>Golfregion, Türkei, Ägypten und Libanon</h3>
-<p>In den Vereinigten Arabischen Emiraten kommt es zu Störungen bei Finanz- und Digitaldiensten in Dubai. In Abu Dhabi gewinnt der Schutz persönlicher Daten an Bedeutung. In Saudi-Arabien steht ein Ausfall elektronischer Dienstleistungen in Riad im Raum. Katar erlebt eine vorübergehende Unterbrechung einzelner Dienste in Doha.</p>
-<p>In der Türkei werden eine Stromstörung in Istanbul und ein elektronisches Problem in Ankara zu wichtigen Themen. In Ägypten treten Schwierigkeiten beim elektronischen Bezahlen in Kairo auf.</p>
-<p>Im Libanon bleiben Internet, Telekommunikation und Stromversorgung besonders sensible Themen. Eine Störung oder stärkere Belastung der Dienste in Beirut und im Libanongebirge bringt die Diskussion über Infrastruktur und nachhaltige Lösungen zurück.</p>
+      <div class="article-divider"></div>
+      <h3>Italien, Spanien, die Schweiz und die Niederlande</h3>
+      <p>Italien erlebt eine Stromstörung in Mailand und Unterbrechungen einzelner Dienstleistungen in Rom. In Spanien treten Probleme beim elektronischen Bezahlen in Madrid und Barcelona auf. Die Sicherheit digitaler Transaktionen wird stärker diskutiert.</p>
+      <p>In Zürich sorgt eine Störung im Bankensektor für Aufmerksamkeit. In Amsterdam rückt ein Problem in einem Rechenzentrum die Belastbarkeit der digitalen Infrastruktur der Niederlande in den Fokus.</p>
 
-<h3>Finanzmärkte, Banken und Unternehmen</h3>
-<p>Die Finanzmärkte in New York, London, Frankfurt, Tokio und Hongkong stehen unter genauer Beobachtung. Besonders wichtig werden digitale oder bankbezogene Störungen, die Handel, Überweisungen und Vertrauen beeinflussen.</p>
-<p>Unternehmen wie Microsoft, Google und Amazon sowie Telekommunikations-, Luftfahrt- und Onlinehandelsunternehmen stehen vor Herausforderungen beim Datenschutz und bei der Aufrechterhaltung ihrer Dienste. Banken geraten wegen Kontosicherheit, Überweisungen, digitalem Betrug und Verzögerungen stärker unter Druck.</p>
-<p>Das zentrale Thema des Jahres 2027 ist die zunehmende Abhängigkeit der Welt von digitalen Systemen. Technische, elektrische oder bankbezogene Störungen können den Alltag rasch beeinflussen. Die Technologie steht deshalb stärker denn je unter Beobachtung.</p>
-</div>
-</article>
+      <div class="article-divider"></div>
+      <h3>Japan, Südkorea, China und Indien</h3>
+      <p>In Japan zieht ein Cybervorfall oder Datenleck bei einem Industrieunternehmen in Tokio Aufmerksamkeit auf sich. Gleichzeitig steht Osaka im Zusammenhang mit einer Stromstörung im Blickpunkt. In Südkorea wird eine Kommunikationsstörung in Seoul zu einem wichtigen Thema. In Shanghai lenkt eine digitale Systemstörung die Aufmerksamkeit auf Chinas Abhängigkeit von intelligenten Diensten.</p>
+      <p>In Indien steht Neu-Delhi im Zusammenhang mit einer Stromstörung im Mittelpunkt. Gleichzeitig treten in Mumbai Probleme bei Bankdienstleistungen und digitalen Überweisungen auf.</p>
 
-<article class="section" id="article2">
-<h2 data-i18n="a2title">توقعات 2027 – سنة الفضائح والصدمات والانقلابات بالموازين</h2>
-<p class="article-intro" data-i18n="a2intro">بشوف إن 2027 رح تكون سنة انكشاف ملفات قديمة وجديدة، وصراعات على الحقيقة والمعلومات والنفوذ. رح نشهد مفاجآت سياسية واقتصادية واجتماعية، وملفات رح ترجع إلى الواجهة بعد فترة طويلة من الغموض.</p>
+      <div class="article-divider"></div>
+      <h3>Golfregion, Türkei, Ägypten und Libanon</h3>
+      <p>In den Vereinigten Arabischen Emiraten kommt es zu Störungen bei Finanz- und Digitaldiensten in Dubai. In Abu Dhabi gewinnt der Schutz persönlicher Daten an Bedeutung. In Saudi-Arabien steht ein Ausfall elektronischer Dienstleistungen in Riad im Raum. Katar erlebt eine vorübergehende Unterbrechung einzelner Dienste in Doha.</p>
+      <p>In der Türkei werden eine Stromstörung in Istanbul und ein elektronisches Problem in Ankara zu wichtigen Themen. In Ägypten treten Schwierigkeiten beim elektronischen Bezahlen in Kairo auf.</p>
+      <p>Im Libanon bleiben Internet, Telekommunikation und Stromversorgung besonders sensible Themen. Eine Störung oder stärkere Belastung der Dienste in Beirut und im Libanongebirge bringt die Diskussion über Infrastruktur und nachhaltige Lösungen zurück.</p>
 
-<div data-lang-content="ar">
-<h3>الملفات الدولية والفضائح السياسية</h3>
-<p>رح نشهد فتح ملفات دولية حساسة، واتفاقات ومصالح مشتركة بتظهر تفاصيلها إلى العلن. شخصيات نافذة رح تواجه تسريبات ووثائق وتسجيلات تثير أسئلة كبيرة حول القرارات والعلاقات والنفوذ. بعض الملفات رح تنتقل من مرحلة الاتهامات إلى التحقيق والمحاسبة.</p>
-<p>رح يكون في ضغط سياسي واقتصادي على حكومات، مع قرارات مفاجئة وتغييرات بالمواقف. والشارع رح يكون حاضر من خلال احتجاجات مرتبطة بغلاء المعيشة والضرائب والبطالة وتراجع القدرة الشرائية.</p>
+      <div class="article-divider"></div>
+      <h3>Finanzmärkte, Banken und Unternehmen</h3>
+      <p>Die Finanzmärkte in New York, London, Frankfurt, Tokio und Hongkong stehen unter genauer Beobachtung. Besonders wichtig werden digitale oder bankbezogene Störungen, die Handel, Überweisungen und Vertrauen beeinflussen.</p>
+      <p>Unternehmen wie Microsoft, Google und Amazon sowie Telekommunikations-, Luftfahrt- und Onlinehandelsunternehmen stehen vor Herausforderungen beim Datenschutz und bei der Aufrechterhaltung ihrer Dienste. Banken geraten wegen Kontosicherheit, Überweisungen, digitalem Betrug und Verzögerungen stärker unter Druck.</p>
+      <p>Das zentrale Thema des Jahres 2027 ist die zunehmende Abhängigkeit der Welt von digitalen Systemen. Technische, elektrische oder bankbezogene Störungen können den Alltag rasch beeinflussen. Die Technologie steht deshalb stärker denn je unter Beobachtung.</p>
+    </div>
+  </article>
 
-<h3>الأموال والصفقات والاقتصاد</h3>
-<p>ملفات الأموال المهرّبة والصفقات المشبوهة رح ترجع بقوة إلى الواجهة، مع قضايا قضائية وتحقيقات تتعلق بمصالح مالية وشركات وشخصيات معروفة. بشوف إن بعض الأسماء رح تواجه أسئلة صعبة حول مصادر الأموال وطريقة إدارة الصفقات.</p>
-<p>رح يكون في ضغط على الأسواق بسبب الديون والاستثمارات وتكاليف المعيشة. بعض الشركات رح تعيد تنظيم أعمالها، ورح تظهر مفاجآت بقطاع المال والأعمال، مع تغييرات بإدارات ومشاريع وشراكات كبيرة.</p>
+  <!-- المقال الثاني -->
+  <article class="article-card" id="article2">
+    <div class="eyebrow" data-i18n="articleTwoLabel">التوقع الثاني • السياسة والمجتمع</div>
+    <h2 data-i18n="a2title">
+      توقعات 2027 – سنة الفضائح والصدمات والانقلابات بالموازين
+    </h2>
+    <p class="article-intro" data-i18n="a2intro">
+      بشوف إن 2027 رح تكون سنة انكشاف ملفات قديمة وجديدة،
+      وصراعات على الحقيقة والمعلومات والنفوذ.
+    </p>
 
-<h3>التكنولوجيا والذكاء الاصطناعي والخصوصية</h3>
-<p>شركات التكنولوجيا رح تكون تحت المجهر بسبب جمع بيانات المستخدمين وتحليل سلوكهم. النقاش حول المراقبة والخصوصية والهواتف الذكية رح يكبر، ورح تطلع أسئلة حول كمية المعلومات اللي بتجمعها التطبيقات وكيف بتستخدمها.</p>
-<p>الذكاء الاصطناعي رح يكون محور صراع على المعلومات والتأثير والقرارات. رح نشهد نقاشات حول استخدامه بالإعلام والتعليم والعمل، وحول المحتوى المفبرك والحسابات الوهمية والتلاعب بالرأي العام.</p>
-<p>رح تتزايد أزمة الثقة بالإعلام، خصوصاً مع انتشار مقاطع مصورة وتسجيلات صوتية بيصعب التحقق منها. الحقيقة رح تحتاج تدقيق ومقارنة بين مصادر متعددة، ورح يكون في ضغط أكبر على المنصات الرقمية لتوضيح مسؤوليتها.</p>
+    <div data-lang-content="ar">
+      <h3>الملفات الدولية والفضائح السياسية</h3>
+      <p>رح نشهد فتح ملفات دولية حساسة، واتفاقات ومصالح مشتركة بتظهر تفاصيلها إلى العلن. شخصيات نافذة رح تواجه تسريبات ووثائق وتسجيلات تثير أسئلة كبيرة حول القرارات والعلاقات والنفوذ. بعض الملفات رح تنتقل من مرحلة الاتهامات إلى التحقيق والمحاسبة.</p>
+      <p>رح يكون في ضغط سياسي واقتصادي على حكومات، مع قرارات مفاجئة وتغييرات بالمواقف. والشارع رح يكون حاضر من خلال احتجاجات مرتبطة بغلاء المعيشة والضرائب والبطالة وتراجع القدرة الشرائية.</p>
 
-<h3>النفط والغاز والحروب والتجارة</h3>
-<p>ملفات النفط والغاز والممرات البحرية رح تضل من أبرز عناصر التوتر الدولي. أسعار الطاقة والتجارة وسلاسل الإمداد رح تتأثر بالقرارات السياسية والمنافسة بين الدول.</p>
-<p>ملفات الحروب والتسليح والصفقات والتقنيات العسكرية رح تبقى حاضرة بالنقاشات الدولية، مع اهتمام أكبر بالاتفاقات والإنفاق والرقابة والمحاسبة. وبنفس الوقت، رح تتصاعد الأسئلة حول حرية التعبير والرقابة على الإنترنت والمنصات.</p>
+      <div class="article-divider"></div>
+      <h3>الأموال والصفقات والاقتصاد</h3>
+      <p>ملفات الأموال المهرّبة والصفقات المشبوهة رح ترجع بقوة إلى الواجهة، مع قضايا قضائية وتحقيقات تتعلق بمصالح مالية وشركات وشخصيات معروفة. بشوف إن بعض الأسماء رح تواجه أسئلة صعبة حول مصادر الأموال وطريقة إدارة الصفقات.</p>
+      <p>رح يكون في ضغط على الأسواق بسبب الديون والاستثمارات وتكاليف المعيشة. بعض الشركات رح تعيد تنظيم أعمالها، ورح تظهر مفاجآت بقطاع المال والأعمال، مع تغييرات بإدارات ومشاريع وشراكات كبيرة.</p>
 
-<h3>الهجرة والهوية والحقوق والمجتمع</h3>
-<p>الهجرة والهوية والحقوق رح تكون ملفات حساسة بعدة دول. رح نشهد نقاشات حادة حول الاندماج والحدود والحقوق المدنية والانقسام الاجتماعي، مع مطالبات بتغييرات بالقوانين والسياسات.</p>
-<p>المياه والمعادن والطاقة والثروات الطبيعية رح تتحول إلى نقاط خلاف ومفاوضات، خصوصاً مع ارتفاع أهمية الموارد وتأثيرها على الاقتصاد والأمن الغذائي.</p>
+      <div class="article-divider"></div>
+      <h3>التكنولوجيا والذكاء الاصطناعي والخصوصية</h3>
+      <p>شركات التكنولوجيا رح تكون تحت المجهر بسبب جمع بيانات المستخدمين وتحليل سلوكهم. النقاش حول المراقبة والخصوصية والهواتف الذكية رح يكبر، ورح تطلع أسئلة حول كمية المعلومات اللي بتجمعها التطبيقات وكيف بتستخدمها.</p>
+      <p>الذكاء الاصطناعي رح يكون محور صراع على المعلومات والتأثير والقرارات. رح نشهد نقاشات حول استخدامه بالإعلام والتعليم والعمل، وحول المحتوى المفبرك والحسابات الوهمية والتلاعب بالرأي العام.</p>
+      <p>رح تتزايد أزمة الثقة بالإعلام، خصوصاً مع انتشار مقاطع مصورة وتسجيلات صوتية بيصعب التحقق منها. الحقيقة رح تحتاج تدقيق ومقارنة بين مصادر متعددة، ورح يكون في ضغط أكبر على المنصات الرقمية لتوضيح مسؤوليتها.</p>
 
-<h3>المشاهير والإعلام والشركات الكبرى</h3>
-<p>رح تظهر فضائح مرتبطة بمشاهير وعقود ومصالح تجارية وحملات مدفوعة. بعض العلاقات بين المال والإعلام والشركات رح تكون موضع تساؤل، ورح نشهد مواجهة بين شركات عملاقة وحكومات حول النفوذ والضرائب والبيانات.</p>
-<p>التكنولوجيا بالمدارس والجامعات رح تفتح ملفات الغش والشهادات والأبحاث، مع نقاشات حول حدود استخدام الذكاء الاصطناعي وحقوق الطلاب والباحثين.</p>
+      <div class="article-divider"></div>
+      <h3>النفط والغاز والحروب والتجارة</h3>
+      <p>ملفات النفط والغاز والممرات البحرية رح تضل من أبرز عناصر التوتر الدولي. أسعار الطاقة والتجارة وسلاسل الإمداد رح تتأثر بالقرارات السياسية والمنافسة بين الدول.</p>
+      <p>ملفات الحروب والتسليح والصفقات والتقنيات العسكرية رح تبقى حاضرة بالنقاشات الدولية، مع اهتمام أكبر بالاتفاقات والإنفاق والرقابة والمحاسبة. وبنفس الوقت، رح تتصاعد الأسئلة حول حرية التعبير والرقابة على الإنترنت والمنصات.</p>
 
-<h3>البيئة والطاقة والغذاء</h3>
-<p>التلوث والأضرار الصناعية رح يرجعوا إلى الواجهة، مع قضايا تتعلق بالمسؤولية والتعويضات والرقابة. وبشوف إن الأحداث المناخية القاسية، مثل الفيضانات والحرائق وموجات الحر، رح تفرض تحديات على مدن ومناطق مختلفة.</p>
-<p>الأمن الغذائي رح يكون ملفاً مهماً، مع قيود تجارية وقرارات تتعلق بمنع التصدير أو تنظيمه. والطاقة النووية رح تكون موضع نقاش حول السلامة والتخزين والنفايات والمسؤولية طويلة الأمد.</p>
+      <div class="article-divider"></div>
+      <h3>الهجرة والهوية والحقوق والمجتمع</h3>
+      <p>الهجرة والهوية والحقوق رح تكون ملفات حساسة بعدة دول. رح نشهد نقاشات حادة حول الاندماج والحدود والحقوق المدنية والانقسام الاجتماعي، مع مطالبات بتغييرات بالقوانين والسياسات.</p>
+      <p>المياه والمعادن والطاقة والثروات الطبيعية رح تتحول إلى نقاط خلاف ومفاوضات، خصوصاً مع ارتفاع أهمية الموارد وتأثيرها على الاقتصاد والأمن الغذائي.</p>
 
-<h3>العدالة والبيانات والأنظمة المالية</h3>
-<p>رح يبرز ملف قضائي دولي يثير نقاشاً حول المحاسبة والعدالة وتطبيق القانون على أصحاب النفوذ. الأنظمة المالية الرقمية رح تواجه أسئلة حول تجميد الحسابات والرقابة على التحويلات وحقوق المستخدمين.</p>
-<p>الأبحاث العلمية والجينات والبيانات البيولوجية رح تكون ضمن الملفات الحساسة، خصوصاً من ناحية الخصوصية والموافقة على استخدام البيانات وحدود التجارب والأبحاث.</p>
-<p>الهجرة الرقمية والهوية الإلكترونية وربط الخدمات الرقمية رح تطرح أسئلة عن سهولة الوصول إلى الخدمات وعن حماية معلومات الأفراد. ورح يكون في اهتمام أكبر بالحسابات الوهمية والحملات المنظمة اللي بتحاول التأثير على الرأي العام.</p>
+      <div class="article-divider"></div>
+      <h3>المشاهير والإعلام والشركات الكبرى</h3>
+      <p>رح تظهر فضائح مرتبطة بمشاهير وعقود ومصالح تجارية وحملات مدفوعة. بعض العلاقات بين المال والإعلام والشركات رح تكون موضع تساؤل، ورح نشهد مواجهة بين شركات عملاقة وحكومات حول النفوذ والضرائب والبيانات.</p>
+      <p>التكنولوجيا بالمدارس والجامعات رح تفتح ملفات الغش والشهادات والأبحاث، مع نقاشات حول حدود استخدام الذكاء الاصطناعي وحقوق الطلاب والباحثين.</p>
 
-<h3>السؤال الأكبر في 2027</h3>
-<p>من يقول الحقيقة؟ ومن يخفي المعلومات؟ هيدا السؤال رح يرافق ملفات كثيرة خلال السنة. بشوف إن مؤسسات وشركات وأنظمة رح تواجه اختباراً صعباً للثقة، ورح تنكشف تفاصيل كانت بعيدة عن اهتمام الناس.</p>
-<p>2027، بحسب قراءتي الشخصية، سنة سقوط أقنعة ومراجعة حسابات، سنة بتتغيّر فيها موازين وبتصير فيها الشفافية والمحاسبة والخصوصية من أهم عناوين المرحلة.</p>
-</div>
+      <div class="article-divider"></div>
+      <h3>البيئة والطاقة والغذاء</h3>
+      <p>التلوث والأضرار الصناعية رح يرجعوا إلى الواجهة، مع قضايا تتعلق بالمسؤولية والتعويضات والرقابة. وبشوف إن الأحداث المناخية القاسية، مثل الفيضانات والحرائق وموجات الحر، رح تفرض تحديات على مدن ومناطق مختلفة.</p>
+      <p>الأمن الغذائي رح يكون ملفاً مهماً، مع قيود تجارية وقرارات تتعلق بمنع التصدير أو تنظيمه. والطاقة النووية رح تكون موضع نقاش حول السلامة والتخزين والنفايات والمسؤولية طويلة الأمد.</p>
 
-<div data-lang-content="en" hidden>
-<h3>International files and political scandals</h3>
-<p>In 2027, sensitive international files, agreements and shared interests come back into public view. Leaks, documents and recordings involving influential figures raise difficult questions about decisions, relationships and power. Some controversies move from public accusations towards formal investigations and accountability.</p>
-<p>Governments face political and economic pressure, unexpected decisions and changing positions. Public demonstrations remain an important feature, especially around the cost of living, taxes, unemployment and declining purchasing power.</p>
+      <div class="article-divider"></div>
+      <h3>العدالة والبيانات والأنظمة المالية</h3>
+      <p>رح يبرز ملف قضائي دولي يثير نقاشاً حول المحاسبة والعدالة وتطبيق القانون على أصحاب النفوذ. الأنظمة المالية الرقمية رح تواجه أسئلة حول تجميد الحسابات والرقابة على التحويلات وحقوق المستخدمين.</p>
+      <p>الأبحاث العلمية والجينات والبيانات البيولوجية رح تكون ضمن الملفات الحساسة، خصوصاً من ناحية الخصوصية والموافقة على استخدام البيانات وحدود التجارب والأبحاث.</p>
+      <p>الهجرة الرقمية والهوية الإلكترونية وربط الخدمات الرقمية رح تطرح أسئلة عن سهولة الوصول إلى الخدمات وعن حماية معلومات الأفراد. ورح يكون في اهتمام أكبر بالحسابات الوهمية والحملات المنظمة اللي بتحاول التأثير على الرأي العام.</p>
 
-<h3>Money, deals and the economy</h3>
-<p>Cases involving hidden funds, suspicious deals and financial interests return to the spotlight. Court proceedings and investigations bring renewed attention to companies, well-known figures and the origins of money. Some individuals face difficult questions about financial arrangements and business decisions.</p>
-<p>Markets face pressure from debt, investment uncertainty and living costs. Some companies reorganise their operations, while major changes in management, projects and partnerships create surprises in business and finance.</p>
+      <div class="article-divider"></div>
+      <h3>السؤال الأكبر في 2027</h3>
+      <p>من يقول الحقيقة؟ ومن يخفي المعلومات؟ هيدا السؤال رح يرافق ملفات كثيرة خلال السنة. بشوف إن مؤسسات وشركات وأنظمة رح تواجه اختباراً صعباً للثقة، ورح تنكشف تفاصيل كانت بعيدة عن اهتمام الناس.</p>
+      <p>2027، بحسب قراءتي الشخصية، سنة سقوط أقنعة ومراجعة حسابات، سنة بتتغيّر فيها موازين وبتصير فيها الشفافية والمحاسبة والخصوصية من أهم عناوين المرحلة.</p>
+    </div>
 
-<h3>Technology, artificial intelligence and privacy</h3>
-<p>Technology companies face greater scrutiny over the collection of personal data and the analysis of user behaviour. Debate around surveillance, privacy and smartphones grows, with questions about how much information applications collect and how it is used.</p>
-<p>Artificial intelligence becomes a major arena of competition over information, influence and decision-making. Its use in media, education and work attracts debate, especially around fabricated content, fake accounts and attempts to manipulate public opinion.</p>
-<p>Trust in media faces another test as fabricated videos and audio recordings spread. Verification becomes increasingly important, and digital platforms face stronger pressure to explain their responsibilities.</p>
+    <div data-lang-content="en" hidden>
+      <h3>International files and political scandals</h3>
+      <p>Sensitive international files, agreements and shared interests return to public view. Leaks, documents and recordings involving influential figures raise difficult questions about decisions, relationships and power. Some controversies move from public accusations towards formal investigations and accountability.</p>
+      <p>Governments face political and economic pressure, unexpected decisions and changing positions. Public demonstrations remain important, especially around the cost of living, taxes, unemployment and declining purchasing power.</p>
 
-<h3>Oil, gas, conflict and trade</h3>
-<p>Oil, gas and maritime routes remain important sources of international tension. Energy prices, trade and supply chains are influenced by political decisions and competition between countries.</p>
-<p>War-related issues, arms agreements, military technology and spending remain part of international debate. At the same time, freedom of expression, online censorship and the power of digital platforms become increasingly important topics.</p>
+      <div class="article-divider"></div>
+      <h3>Money, deals and the economy</h3>
+      <p>Cases involving hidden funds, suspicious deals and financial interests return to the spotlight. Court proceedings and investigations bring renewed attention to companies, well-known figures and the origins of money. Some individuals face difficult questions about financial arrangements and business decisions.</p>
+      <p>Markets face pressure from debt, investment uncertainty and living costs. Some companies reorganise their operations, while changes in management, projects and partnerships create surprises in business and finance.</p>
 
-<h3>Migration, identity, rights and society</h3>
-<p>Migration, identity and civil rights remain sensitive issues in several countries. Public debate focuses on integration, borders, social divisions and demands for changes to laws and policies.</p>
-<p>Water, minerals, energy and natural resources become important subjects of negotiation and disagreement as their economic and strategic value increases.</p>
+      <div class="article-divider"></div>
+      <h3>Technology, artificial intelligence and privacy</h3>
+      <p>Technology companies face greater scrutiny over the collection of personal data and the analysis of user behaviour. Debate around surveillance, privacy and smartphones grows, with questions about how much information applications collect and how it is used.</p>
+      <p>Artificial intelligence becomes a major arena of competition over information, influence and decision-making. Its use in media, education and work attracts debate, especially around fabricated content, fake accounts and attempts to manipulate public opinion.</p>
+      <p>Trust in media faces another test as fabricated videos and audio recordings spread. Verification becomes increasingly important, and digital platforms face stronger pressure to explain their responsibilities.</p>
 
-<h3>Celebrities, media and major corporations</h3>
-<p>Scandals involving celebrities, contracts, commercial interests and paid campaigns attract attention. Connections between money, media and corporate influence come under scrutiny. Large corporations face governments over influence, taxes and personal data.</p>
-<p>The use of technology in schools and universities raises questions about cheating, qualifications and research integrity. Institutions debate the limits of artificial intelligence and the rights of students and researchers.</p>
+      <div class="article-divider"></div>
+      <h3>Oil, gas, conflict and trade</h3>
+      <p>Oil, gas and maritime routes remain important sources of international tension. Energy prices, trade and supply chains are influenced by political decisions and competition between countries.</p>
+      <p>War-related issues, arms agreements, military technology and spending remain part of international debate. Freedom of expression, online censorship and the power of digital platforms become increasingly important topics.</p>
 
-<h3>Environment, energy and food</h3>
-<p>Pollution and industrial damage return to the headlines, with questions about responsibility, compensation and oversight. Extreme weather events, including floods, fires and heatwaves, place pressure on different cities and regions.</p>
-<p>Food security becomes a major issue as trade restrictions and export controls affect supply. Nuclear energy also attracts debate about safety, storage, waste and long-term responsibility.</p>
+      <div class="article-divider"></div>
+      <h3>Migration, identity, rights and society</h3>
+      <p>Migration, identity and civil rights remain sensitive issues in several countries. Public debate focuses on integration, borders, social divisions and demands for changes to laws and policies.</p>
+      <p>Water, minerals, energy and natural resources become important subjects of negotiation and disagreement as their economic and strategic value increases.</p>
 
-<h3>Justice, data and digital finance</h3>
-<p>An international legal case becomes a major subject of discussion about accountability, justice and the application of law to powerful figures. Digital financial systems face questions about frozen accounts, transfer monitoring and customer rights.</p>
-<p>Scientific research, genetics and biological data become sensitive subjects, particularly around privacy, consent and the limits of research.</p>
-<p>Digital migration, electronic identity and connected public services raise questions about access and personal-data protection. Fake accounts and organised campaigns designed to influence public opinion receive more attention.</p>
+      <div class="article-divider"></div>
+      <h3>Celebrities, media and major corporations</h3>
+      <p>Scandals involving celebrities, contracts, commercial interests and paid campaigns attract attention. Connections between money, media and corporate influence come under scrutiny. Large corporations face governments over influence, taxes and personal data.</p>
+      <p>The use of technology in schools and universities raises questions about cheating, qualifications and research integrity. Institutions debate the limits of artificial intelligence and the rights of students and researchers.</p>
 
-<h3>The big question of 2027</h3>
-<p>Who is telling the truth, and who is hiding information? This question follows many of the year's major issues. Institutions, corporations and political systems face a difficult test of public trust, while details that were once outside public attention come into view.</p>
-<p>In my personal reading, 2027 is a year of masks coming off and accounts being reviewed. It is a year of changing balances, with transparency, accountability and privacy becoming defining issues.</p>
-</div>
+      <div class="article-divider"></div>
+      <h3>Environment, energy and food</h3>
+      <p>Pollution and industrial damage return to the headlines, with questions about responsibility, compensation and oversight. Extreme weather events, including floods, fires and heatwaves, place pressure on different cities and regions.</p>
+      <p>Food security becomes a major issue as trade restrictions and export controls affect supply. Nuclear energy also attracts debate about safety, storage, waste and long-term responsibility.</p>
 
-<div data-lang-content="de" hidden>
-<h3>Internationale Themen und politische Skandale</h3>
-<p>Im Jahr 2027 geraten sensible internationale Akten, Vereinbarungen und gemeinsame Interessen erneut in die Öffentlichkeit. Enthüllungen, Dokumente und Aufnahmen über einflussreiche Persönlichkeiten werfen schwierige Fragen zu Entscheidungen, Beziehungen und Macht auf. Einige Kontroversen führen von öffentlichen Vorwürfen zu offiziellen Untersuchungen und möglichen Konsequenzen.</p>
-<p>Regierungen geraten unter politischen und wirtschaftlichen Druck. Unerwartete Entscheidungen und veränderte Positionen prägen die Debatte. Proteste bleiben wichtig, insbesondere wegen steigender Lebenshaltungskosten, Steuern, Arbeitslosigkeit und sinkender Kaufkraft.</p>
+      <div class="article-divider"></div>
+      <h3>Justice, data and digital finance</h3>
+      <p>An international legal case becomes a major subject of discussion about accountability, justice and the application of law to powerful figures. Digital financial systems face questions about frozen accounts, transfer monitoring and customer rights.</p>
+      <p>Scientific research, genetics and biological data become sensitive subjects, particularly around privacy, consent and the limits of research.</p>
+      <p>Digital migration, electronic identity and connected public services raise questions about access and personal-data protection. Fake accounts and organised campaigns designed to influence public opinion receive more attention.</p>
 
-<h3>Geld, Geschäfte und Wirtschaft</h3>
-<p>Versteckte Gelder, verdächtige Geschäfte und finanzielle Interessen rücken erneut ins Zentrum. Gerichtsverfahren und Untersuchungen lenken die Aufmerksamkeit auf Unternehmen, bekannte Persönlichkeiten und die Herkunft von Vermögen. Einige Beteiligte müssen schwierige Fragen zu Geldflüssen und Geschäftsentscheidungen beantworten.</p>
-<p>Die Märkte stehen wegen Schulden, unsicheren Investitionen und hoher Lebenshaltungskosten unter Druck. Unternehmen ordnen ihre Tätigkeiten neu. Veränderungen in Führungsetagen, Projekten und Partnerschaften sorgen für Überraschungen in der Geschäftswelt.</p>
+      <div class="article-divider"></div>
+      <h3>The big question of 2027</h3>
+      <p>Who is telling the truth, and who is hiding information? This question follows many of the year's major issues. Institutions, corporations and political systems face a difficult test of public trust, while details that were once outside public attention come into view.</p>
+      <p>In my personal reading, 2027 is a year of masks coming off and accounts being reviewed. Transparency, accountability and privacy become defining issues.</p>
+    </div>
 
-<h3>Technologie, künstliche Intelligenz und Datenschutz</h3>
-<p>Technologieunternehmen geraten wegen der Sammlung persönlicher Daten und der Analyse des Nutzerverhaltens stärker unter Beobachtung. Die Diskussion über Überwachung, Privatsphäre und Smartphones nimmt zu. Dabei geht es darum, welche Informationen Apps sammeln und wie diese verwendet werden.</p>
-<p>Künstliche Intelligenz wird zu einem wichtigen Feld des Wettbewerbs um Informationen, Einfluss und Entscheidungen. Ihr Einsatz in Medien, Bildung und Arbeitswelt sorgt für Diskussionen, besonders im Zusammenhang mit gefälschten Inhalten, falschen Konten und der Beeinflussung der öffentlichen Meinung.</p>
-<p>Das Vertrauen in die Medien wird erneut auf die Probe gestellt. Gefälschte Videos und Tonaufnahmen verbreiten sich, während die Überprüfung von Inhalten immer wichtiger wird. Digitale Plattformen stehen stärker unter Druck, ihre Verantwortung zu erklären.</p>
+    <div data-lang-content="de" hidden>
+      <h3>Internationale Themen und politische Skandale</h3>
+      <p>Sensible internationale Akten, Vereinbarungen und gemeinsame Interessen geraten erneut in die Öffentlichkeit. Enthüllungen, Dokumente und Aufnahmen über einflussreiche Persönlichkeiten werfen schwierige Fragen zu Entscheidungen, Beziehungen und Macht auf. Einige Kontroversen führen zu offiziellen Untersuchungen und möglicher Rechenschaft.</p>
+      <p>Regierungen geraten unter politischen und wirtschaftlichen Druck. Unerwartete Entscheidungen und veränderte Positionen prägen die Debatte. Proteste bleiben wichtig, insbesondere wegen steigender Lebenshaltungskosten, Steuern, Arbeitslosigkeit und sinkender Kaufkraft.</p>
 
-<h3>Öl, Gas, Konflikte und Handel</h3>
-<p>Öl, Gas und wichtige Seewege bleiben bedeutende Quellen internationaler Spannungen. Energiepreise, Handel und Lieferketten werden von politischen Entscheidungen und dem Wettbewerb zwischen Staaten beeinflusst.</p>
-<p>Fragen rund um Kriege, Rüstungsabkommen, militärische Technologien und Ausgaben bleiben Teil der internationalen Debatte. Gleichzeitig gewinnen Meinungsfreiheit, Internetzensur und die Macht digitaler Plattformen an Bedeutung.</p>
+      <div class="article-divider"></div>
+      <h3>Geld, Geschäfte und Wirtschaft</h3>
+      <p>Versteckte Gelder, verdächtige Geschäfte und finanzielle Interessen rücken erneut ins Zentrum. Gerichtsverfahren und Untersuchungen lenken die Aufmerksamkeit auf Unternehmen, bekannte Persönlichkeiten und die Herkunft von Vermögen. Einige Beteiligte müssen Fragen zu Geldflüssen und Geschäftsentscheidungen beantworten.</p>
+      <p>Die Märkte stehen wegen Schulden, unsicheren Investitionen und hoher Lebenshaltungskosten unter Druck. Unternehmen ordnen ihre Tätigkeiten neu. Veränderungen in Führungsetagen, Projekten und Partnerschaften sorgen für Überraschungen.</p>
 
-<h3>Migration, Identität, Rechte und Gesellschaft</h3>
-<p>Migration, Identität und Bürgerrechte bleiben in mehreren Ländern sensible Themen. Die öffentliche Diskussion dreht sich um Integration, Grenzen, gesellschaftliche Spaltungen und Forderungen nach Änderungen von Gesetzen und politischen Massnahmen.</p>
-<p>Wasser, Rohstoffe, Energie und natürliche Ressourcen werden zu wichtigen Gegenständen von Verhandlungen und Konflikten, da ihre wirtschaftliche und strategische Bedeutung wächst.</p>
+      <div class="article-divider"></div>
+      <h3>Technologie, künstliche Intelligenz und Datenschutz</h3>
+      <p>Technologieunternehmen geraten wegen der Sammlung persönlicher Daten und der Analyse des Nutzerverhaltens stärker unter Beobachtung. Die Diskussion über Überwachung, Privatsphäre und Smartphones nimmt zu. Dabei geht es darum, welche Informationen Apps sammeln und wie diese verwendet werden.</p>
+      <p>Künstliche Intelligenz wird zu einem wichtigen Feld des Wettbewerbs um Informationen, Einfluss und Entscheidungen. Ihr Einsatz in Medien, Bildung und Arbeitswelt sorgt für Diskussionen, besonders im Zusammenhang mit gefälschten Inhalten, falschen Konten und der Beeinflussung der öffentlichen Meinung.</p>
+      <p>Das Vertrauen in die Medien wird erneut auf die Probe gestellt. Gefälschte Videos und Tonaufnahmen verbreiten sich, während die Überprüfung von Inhalten immer wichtiger wird. Digitale Plattformen stehen stärker unter Druck, ihre Verantwortung zu erklären.</p>
 
-<h3>Prominente, Medien und grosse Unternehmen</h3>
-<p>Skandale rund um Prominente, Verträge, geschäftliche Interessen und bezahlte Kampagnen ziehen Aufmerksamkeit auf sich. Verbindungen zwischen Geld, Medien und Unternehmensinteressen werden genauer untersucht. Grosse Konzerne geraten wegen Einfluss, Steuern und persönlicher Daten in Auseinandersetzungen mit Regierungen.</p>
-<p>Der Einsatz von Technologie an Schulen und Universitäten wirft Fragen zu Betrug, Abschlüssen und wissenschaftlicher Integrität auf. Bildungseinrichtungen diskutieren über die Grenzen künstlicher Intelligenz sowie über die Rechte von Studierenden und Forschenden.</p>
+      <div class="article-divider"></div>
+      <h3>Öl, Gas, Konflikte und Handel</h3>
+      <p>Öl, Gas und wichtige Seewege bleiben bedeutende Quellen internationaler Spannungen. Energiepreise, Handel und Lieferketten werden von politischen Entscheidungen und dem Wettbewerb zwischen Staaten beeinflusst.</p>
+      <p>Fragen rund um Kriege, Rüstungsabkommen, militärische Technologien und Ausgaben bleiben Teil der internationalen Debatte. Meinungsfreiheit, Internetzensur und die Macht digitaler Plattformen gewinnen ebenfalls an Bedeutung.</p>
 
-<h3>Umwelt, Energie und Ernährung</h3>
-<p>Umweltverschmutzung und industrielle Schäden rücken erneut in die Schlagzeilen. Dabei geht es um Verantwortung, Entschädigungen und Kontrolle. Extreme Wetterereignisse wie Überschwemmungen, Brände und Hitzewellen stellen verschiedene Städte und Regionen vor grosse Herausforderungen.</p>
-<p>Ernährungssicherheit wird zu einem wichtigen Thema. Handelsbeschränkungen und Exportkontrollen beeinflussen die Versorgung. Auch Kernenergie sorgt für Diskussionen über Sicherheit, Lagerung, Abfälle und langfristige Verantwortung.</p>
+      <div class="article-divider"></div>
+      <h3>Migration, Identität, Rechte und Gesellschaft</h3>
+      <p>Migration, Identität und Bürgerrechte bleiben in mehreren Ländern sensible Themen. Die öffentliche Diskussion dreht sich um Integration, Grenzen, gesellschaftliche Spaltungen und Forderungen nach Änderungen von Gesetzen und politischen Massnahmen.</p>
+      <p>Wasser, Rohstoffe, Energie und natürliche Ressourcen werden zu wichtigen Gegenständen von Verhandlungen und Konflikten, da ihre wirtschaftliche und strategische Bedeutung wächst.</p>
 
-<h3>Justiz, Daten und digitale Finanzsysteme</h3>
-<p>Ein internationaler Rechtsfall wird zu einem wichtigen Thema rund um Rechenschaft, Gerechtigkeit und die Anwendung des Gesetzes auf mächtige Persönlichkeiten. Digitale Finanzsysteme werfen Fragen zu eingefrorenen Konten, der Überwachung von Überweisungen und den Rechten der Nutzer auf.</p>
-<p>Wissenschaftliche Forschung, Genetik und biologische Daten werden zu sensiblen Themen, insbesondere im Hinblick auf Datenschutz, Zustimmung und die Grenzen der Forschung.</p>
-<p>Digitale Migration, elektronische Identität und vernetzte Dienstleistungen werfen Fragen zum Zugang und zum Schutz persönlicher Informationen auf. Gefälschte Konten und organisierte Kampagnen zur Beeinflussung der öffentlichen Meinung erhalten mehr Aufmerksamkeit.</p>
+      <div class="article-divider"></div>
+      <h3>Prominente, Medien und grosse Unternehmen</h3>
+      <p>Skandale rund um Prominente, Verträge, geschäftliche Interessen und bezahlte Kampagnen ziehen Aufmerksamkeit auf sich. Verbindungen zwischen Geld, Medien und Unternehmensinteressen werden genauer untersucht. Grosse Konzerne geraten wegen Einfluss, Steuern und persönlicher Daten in Auseinandersetzungen mit Regierungen.</p>
+      <p>Der Einsatz von Technologie an Schulen und Universitäten wirft Fragen zu Betrug, Abschlüssen und wissenschaftlicher Integrität auf. Bildungseinrichtungen diskutieren über die Grenzen künstlicher Intelligenz sowie über die Rechte von Studierenden und Forschenden.</p>
 
-<h3>Die grosse Frage des Jahres 2027</h3>
-<p>Wer sagt die Wahrheit und wer hält Informationen zurück? Diese Frage begleitet viele wichtige Themen des Jahres. Institutionen, Unternehmen und politische Systeme stehen vor einer schwierigen Vertrauensprüfung. Einzelheiten, die lange ausserhalb der öffentlichen Aufmerksamkeit lagen, kommen ans Licht.</p>
-<p>Nach meiner persönlichen Einschätzung ist 2027 ein Jahr, in dem Masken fallen und Verantwortlichkeiten neu geprüft werden. Es ist ein Jahr veränderter Kräfteverhältnisse, in dem Transparenz, Rechenschaft und Privatsphäre zu zentralen Themen werden.</p>
-</div>
-</article>
+      <div class="article-divider"></div>
+      <h3>Umwelt, Energie und Ernährung</h3>
+      <p>Umweltverschmutzung und industrielle Schäden rücken erneut in die Schlagzeilen. Dabei geht es um Verantwortung, Entschädigungen und Kontrolle. Extreme Wetterereignisse wie Überschwemmungen, Brände und Hitzewellen stellen verschiedene Städte und Regionen vor grosse Herausforderungen.</p>
+      <p>Ernährungssicherheit wird zu einem wichtigen Thema. Handelsbeschränkungen und Exportkontrollen beeinflussen die Versorgung. Auch Kernenergie sorgt für Diskussionen über Sicherheit, Lagerung, Abfälle und langfristige Verantwortung.</p>
 
-<section class="section">
-<h2 data-i18n="finalTitle">كلمة أخيرة</h2>
-<p data-i18n="finalText">هيدي قراءة شخصية لتوقعات عام 2027، هدفها تسليط الضوء على ملفات وأحداث تستحق المتابعة. الأيام وحدها بتكشف شو رح يتحقق، وشو رح ياخد مسار مختلف.</p>
-<p class="article-intro" data-i18n="finalQuestion">برأيكم، أي ملف رح يكون الأبرز بعام 2027؟</p>
-</section>
+      <div class="article-divider"></div>
+      <h3>Justiz, Daten und digitale Finanzsysteme</h3>
+      <p>Ein internationaler Rechtsfall wird zu einem wichtigen Thema rund um Rechenschaft, Gerechtigkeit und die Anwendung des Gesetzes auf mächtige Persönlichkeiten. Digitale Finanzsysteme werfen Fragen zu eingefrorenen Konten, der Überwachung von Überweisungen und den Rechten der Nutzer auf.</p>
+      <p>Wissenschaftliche Forschung, Genetik und biologische Daten werden zu sensiblen Themen, insbesondere im Hinblick auf Datenschutz, Zustimmung und die Grenzen der Forschung.</p>
+      <p>Digitale Migration, elektronische Identität und vernetzte Dienstleistungen werfen Fragen zum Zugang und zum Schutz persönlicher Informationen auf. Gefälschte Konten und organisierte Kampagnen zur Beeinflussung der öffentlichen Meinung erhalten mehr Aufmerksamkeit.</p>
+
+      <div class="article-divider"></div>
+      <h3>Die grosse Frage des Jahres 2027</h3>
+      <p>Wer sagt die Wahrheit und wer hält Informationen zurück? Diese Frage begleitet viele wichtige Themen des Jahres. Institutionen, Unternehmen und politische Systeme stehen vor einer schwierigen Vertrauensprüfung. Einzelheiten, die lange ausserhalb der öffentlichen Aufmerksamkeit lagen, kommen ans Licht.</p>
+      <p>Nach meiner persönlichen Einschätzung ist 2027 ein Jahr, in dem Masken fallen und Verantwortlichkeiten neu geprüft werden. Transparenz, Rechenschaft und Privatsphäre werden zu zentralen Themen.</p>
+    </div>
+  </article>
+
+  <section class="final-card">
+    <h2 data-i18n="finalTitle">كلمة أخيرة</h2>
+    <p data-i18n="finalText">
+      هيدي قراءة شخصية لتوقعات عام 2027، هدفها تسليط الضوء على ملفات وأحداث تستحق المتابعة.
+      الأيام وحدها بتكشف شو رح يتحقق وشو رح ياخد مسار مختلف.
+    </p>
+    <p class="article-intro" data-i18n="finalQuestion">
+      برأيكم، أي ملف رح يكون الأبرز بعام 2027؟
+    </p>
+  </section>
+
 </div>
 </main>
 
 <footer>
-<strong>ELIAS SPIRIT</strong>
-<span>Personal Predictions • 2027</span>
-<p>© 2027 ELIAS SPIRIT. All rights reserved.</p>
+  <strong>ELIAS SPIRIT</strong>
+  <span>Personal Predictions • 2027</span>
+  <p>© 2027 ELIAS SPIRIT. All rights reserved.</p>
 </footer>
 
 <script>
@@ -444,114 +757,221 @@ const translations = {
 ar: {
 dir:"rtl",
 heroTitle:"توقعات إلياس الشخصية لعام 2027",
-heroText:"سنة تحمل معها تحوّلات كبيرة، ملفات تنفتح، مفاجآت عالمية، وتغيّرات بتترك أثرها على التكنولوجيا والاقتصاد والسياسة وحياة الناس.",
-countText:"العدّ التنازلي لفتح الموقع",
-enter:"دخول الموقع",
+heroText:"سنة مختلفة، أسرار تنكشف، تغيّرات عالمية وملفات رح تشغل العالم. أهلاً فيكم برحلة توقعات عام 2027.",
+nameLabel:"أدخل اسم المستخدم للمتابعة",
+placeholder:"اكتب اسمك هنا...",
+start:"ابدأ الرحلة",
+enter:"ادخل إلى التوقعات",
+secondsLeft:"ثانية متبقية",
 disclaimer:"هيدي توقعات إلياس الشخصية، وما بتشكّل معلومات مؤكدة أو ضماناً لوقوع الأحداث.",
-welcomeTitle:"أهلاً بكم في ELIAS SPIRIT",
-welcomeText:"من خلال هالمساحة، منفتح قراءة شخصية لما قد يحمله عام 2027 من أحداث وتحوّلات. التوقعات بتتناول العالم من زاوية سياسية واقتصادية وتكنولوجية واجتماعية، وبتسلّط الضوء على الملفات اللي رح تكون تحت المجهر.",
-welcomeText2:"اقرأوا المقالين التاليين، واكتشفوا أبرز المواضيع اللي بتستحق المتابعة خلال السنة.",
+welcomeTitle:"أهلاً بك في عالم توقعات 2027",
+welcomeText:"رحلتك لاكتشاف أبرز الملفات والأحداث المتوقعة.",
+introTitle:"ماذا ينتظر العالم في 2027؟",
+introText:"عام 2027 يحمل مجموعة من الملفات التي تستحق المتابعة. من التكنولوجيا والاقتصاد إلى السياسة والمجتمع، رح نفتح مواضيع ونقرأ أبرز التطورات من منظور توقعات إلياس الشخصية.",
 discover:"اكتشف توقعات 2027",
+articleOneLabel:"التوقع الأول • التكنولوجيا والاقتصاد",
 a1title:"2027… سنة الاختراقات الإلكترونية وأزمات الكهرباء والاضطرابات المصرفية",
-a1intro:"بشوف إن عام 2027 رح يسلّط الضوء على هشاشة الأنظمة الرقمية، وأهمية الكهرباء والاتصالات والمصارف بحياة العالم اليومية. رح نشهد ملفات تقنية ومالية تفرض نفسها على الحكومات والشركات والناس.",
+a1intro:"بشوف إن عام 2027 رح يسلّط الضوء على هشاشة الأنظمة الرقمية، وأهمية الكهرباء والاتصالات والمصارف بحياة العالم اليومية.",
+articleTwoLabel:"التوقع الثاني • السياسة والمجتمع",
 a2title:"توقعات 2027 – سنة الفضائح والصدمات والانقلابات بالموازين",
-a2intro:"بشوف إن 2027 رح تكون سنة انكشاف ملفات قديمة وجديدة، وصراعات على الحقيقة والمعلومات والنفوذ. رح نشهد مفاجآت سياسية واقتصادية واجتماعية، وملفات رح ترجع إلى الواجهة بعد فترة طويلة من الغموض.",
+a2intro:"بشوف إن 2027 رح تكون سنة انكشاف ملفات قديمة وجديدة، وصراعات على الحقيقة والمعلومات والنفوذ.",
 finalTitle:"كلمة أخيرة",
-finalText:"هيدي قراءة شخصية لتوقعات عام 2027، هدفها تسليط الضوء على ملفات وأحداث تستحق المتابعة. الأيام وحدها بتكشف شو رح يتحقق، وشو رح ياخد مسار مختلف.",
-finalQuestion:"برأيكم، أي ملف رح يكون الأبرز بعام 2027؟"
+finalText:"هيدي قراءة شخصية لتوقعات عام 2027، هدفها تسليط الضوء على ملفات وأحداث تستحق المتابعة. الأيام وحدها بتكشف شو رح يتحقق وشو رح ياخد مسار مختلف.",
+finalQuestion:"برأيكم، أي ملف رح يكون الأبرز بعام 2027؟",
+messages:[
+"كل سنة بتترك وراها أسئلة… بس 2027 رح تفتح ملفات كتيرة.",
+"التكنولوجيا رح تكون من أكبر عناوين السنة، والخصوصية رح تصير موضوع نقاش عالمي.",
+"الاقتصاد والمصارف والطاقة رح يكونوا تحت المجهر.",
+"في ملفات سياسية واجتماعية رح ترجع للواجهة وتثير أسئلة كبيرة.",
+"بقيت لحظات قليلة… استعد لاكتشاف توقعات ELIAS SPIRIT."
+],
+hello:"أهلاً"
 },
 en: {
 dir:"ltr",
 heroTitle:"Elias's Personal Predictions for 2027",
-heroText:"A year of major shifts, unfolding stories, global surprises and changes affecting technology, the economy, politics and everyday life.",
-countText:"Countdown to enter the website",
-enter:"Enter Website",
+heroText:"A different year, secrets coming to light, global changes and stories that will capture the world's attention. Welcome to the 2027 predictions journey.",
+nameLabel:"Enter a username to continue",
+placeholder:"Type your name here...",
+start:"Begin the Journey",
+enter:"Enter the Predictions",
+secondsLeft:"seconds remaining",
 disclaimer:"These are Elias's personal predictions. They are not confirmed information or a guarantee that events will occur.",
-welcomeTitle:"Welcome to ELIAS SPIRIT",
-welcomeText:"This space presents a personal reading of the events and changes that may shape 2027. These predictions explore political, economic, technological and social issues, highlighting subjects likely to attract attention.",
-welcomeText2:"Read the two articles below and discover the major themes to follow throughout the year.",
+welcomeTitle:"Welcome to the World of 2027",
+welcomeText:"Your journey to discover the year's major predicted themes and events.",
+introTitle:"What Awaits the World in 2027?",
+introText:"The year 2027 brings many subjects worth following. From technology and economics to politics and society, explore the main developments through Elias's personal predictions.",
 discover:"Discover 2027 Predictions",
+articleOneLabel:"Prediction One • Technology and Economy",
 a1title:"2027: Cyber Incidents, Power Crises and Banking Disruptions",
-a1intro:"I see 2027 bringing the fragility of digital systems into focus, along with the importance of electricity, communications and banking in everyday life. Technology and financial issues draw the attention of governments, businesses and the public.",
+a1intro:"I see 2027 bringing the fragility of digital systems into focus, along with the importance of electricity, communications and banking in everyday life.",
+articleTwoLabel:"Prediction Two • Politics and Society",
 a2title:"2027 Predictions: A Year of Scandals, Shocks and Shifting Power",
-a2intro:"I see 2027 as a year when old and new files come to light, and when truth, information and influence become contested. Political, economic and social surprises bring long-hidden issues back into public view.",
+a2intro:"I see 2027 as a year when old and new files come to light, and when truth, information and influence become contested.",
 finalTitle:"A Final Word",
 finalText:"This is a personal reading of 2027, intended to highlight issues and events worth following. Only time will reveal what happens and what takes a different course.",
-finalQuestion:"Which issue do you think will define 2027?"
+finalQuestion:"Which issue do you think will define 2027?",
+messages:[
+"Every year leaves questions behind. In 2027, many files return to the spotlight.",
+"Technology will be one of the year's biggest themes, and privacy will become a global debate.",
+"The economy, banking and energy sectors will face close attention.",
+"Political and social issues will return to public discussion and raise major questions.",
+"Just a few moments remain. Get ready to explore ELIAS SPIRIT predictions."
+],
+hello:"Welcome"
 },
 de: {
 dir:"ltr",
 heroTitle:"Elias' persönliche Vorhersagen für 2027",
-heroText:"Ein Jahr grosser Veränderungen, neuer Enthüllungen und weltweiter Überraschungen, die Technologie, Wirtschaft, Politik und Alltag beeinflussen.",
-countText:"Countdown zum Öffnen der Website",
-enter:"Website betreten",
+heroText:"Ein besonderes Jahr, neue Enthüllungen, weltweite Veränderungen und Themen, die die Welt beschäftigen werden. Willkommen auf der Reise durch die Vorhersagen für 2027.",
+nameLabel:"Geben Sie einen Benutzernamen ein",
+placeholder:"Namen hier eingeben...",
+start:"Reise beginnen",
+enter:"Vorhersagen öffnen",
+secondsLeft:"Sekunden verbleibend",
 disclaimer:"Dies sind Elias' persönliche Vorhersagen. Sie sind keine bestätigten Informationen und keine Garantie dafür, dass die Ereignisse eintreten.",
-welcomeTitle:"Willkommen bei ELIAS SPIRIT",
-welcomeText:"Diese Seite bietet eine persönliche Einschätzung zu möglichen Ereignissen und Veränderungen im Jahr 2027. Die Vorhersagen behandeln politische, wirtschaftliche, technologische und gesellschaftliche Themen, die stärker in den Mittelpunkt rücken könnten.",
-welcomeText2:"Lesen Sie die folgenden zwei Artikel und entdecken Sie die wichtigsten Themen des Jahres.",
+welcomeTitle:"Willkommen in der Welt von 2027",
+welcomeText:"Ihre Reise zu den wichtigsten Themen und erwarteten Ereignissen des Jahres.",
+introTitle:"Was erwartet die Welt im Jahr 2027?",
+introText:"Das Jahr 2027 bringt viele Themen, die Aufmerksamkeit verdienen. Von Technologie und Wirtschaft bis zu Politik und Gesellschaft: Entdecken Sie die wichtigsten Entwicklungen aus der persönlichen Sicht von Elias.",
 discover:"Vorhersagen für 2027 entdecken",
+articleOneLabel:"Vorhersage Eins • Technologie und Wirtschaft",
 a1title:"2027: Cybervorfälle, Stromkrisen und Störungen im Bankensektor",
-a1intro:"Ich sehe 2027 als ein Jahr, in dem die Anfälligkeit digitaler Systeme sowie die Bedeutung von Stromversorgung, Kommunikation und Banken stärker sichtbar werden. Technologische und finanzielle Themen beschäftigen Regierungen, Unternehmen und die Öffentlichkeit.",
+a1intro:"Ich sehe 2027 als ein Jahr, in dem die Anfälligkeit digitaler Systeme sowie die Bedeutung von Stromversorgung, Kommunikation und Banken stärker sichtbar werden.",
+articleTwoLabel:"Vorhersage Zwei • Politik und Gesellschaft",
 a2title:"Vorhersagen für 2027: Ein Jahr der Skandale, Schocks und Machtverschiebungen",
-a2intro:"Ich sehe 2027 als ein Jahr, in dem alte und neue Akten ans Licht kommen und Wahrheit, Informationen und Einfluss umkämpft werden. Politische, wirtschaftliche und gesellschaftliche Überraschungen bringen lange verborgene Themen zurück in die Öffentlichkeit.",
+a2intro:"Ich sehe 2027 als ein Jahr, in dem alte und neue Akten ans Licht kommen und Wahrheit, Informationen und Einfluss umkämpft werden.",
 finalTitle:"Ein abschliessendes Wort",
 finalText:"Dies ist eine persönliche Einschätzung für 2027. Sie soll auf Themen und Ereignisse aufmerksam machen, die es zu verfolgen lohnt. Erst die Zeit wird zeigen, was eintritt und was einen anderen Verlauf nimmt.",
-finalQuestion:"Welches Thema wird Ihrer Meinung nach das Jahr 2027 prägen?"
+finalQuestion:"Welches Thema wird Ihrer Meinung nach das Jahr 2027 prägen?",
+messages:[
+"Jedes Jahr hinterlässt Fragen. 2027 rücken viele Themen erneut ins Rampenlicht.",
+"Technologie wird eines der grossen Themen des Jahres. Datenschutz wird weltweit diskutiert.",
+"Wirtschaft, Banken und Energie stehen unter genauer Beobachtung.",
+"Politische und gesellschaftliche Themen kehren zurück und werfen wichtige Fragen auf.",
+"Nur noch wenige Augenblicke. Entdecken Sie jetzt die Vorhersagen von ELIAS SPIRIT."
+],
+hello:"Willkommen"
 }
 };
 
-let currentLang = "ar";
+let currentLang="ar";
+let visitor="";
+let timer=null;
+let messageTimer=null;
+
 function setLanguage(lang) {
-  currentLang = lang;
-  const t = translations[lang];
-  document.documentElement.lang = lang;
-  document.documentElement.dir = t.dir;
-  document.body.dir = t.dir;
+  currentLang=lang;
+  const t=translations[lang];
 
-  document.querySelectorAll("[data-i18n]").forEach(el => {
-    const key = el.dataset.i18n;
-    if (t[key]) el.textContent = t[key];
+  document.documentElement.lang=lang;
+  document.documentElement.dir=t.dir;
+  document.body.dir=t.dir;
+
+  document.querySelectorAll("[data-i18n]").forEach(el=>{
+    const key=el.dataset.i18n;
+    if(t[key]) el.textContent=t[key];
   });
 
-  document.querySelectorAll("[data-lang-content]").forEach(el => {
-    el.hidden = el.dataset.langContent !== lang;
+  document.querySelectorAll("[data-lang-content]").forEach(el=>{
+    el.hidden=el.dataset.langContent!==lang;
   });
 
-  document.querySelectorAll("[data-lang]").forEach(btn => {
-    btn.classList.toggle("active", btn.dataset.lang === lang);
+  document.querySelectorAll("[data-lang]").forEach(btn=>{
+    btn.classList.toggle("active",btn.dataset.lang===lang);
   });
+
+  document.getElementById("visitorName").placeholder=t.placeholder;
+
+  if(visitor) {
+    document.getElementById("welcomeUser").textContent=t.hello+", "+visitor+" ✦";
+  }
+
+  if(document.getElementById("waitingBox").hidden===false) {
+    showWaitingMessage();
+  }
 }
-document.querySelectorAll("[data-lang]").forEach(btn => {
-  btn.addEventListener("click", () => setLanguage(btn.dataset.lang));
+
+document.querySelectorAll("[data-lang]").forEach(btn=>{
+  btn.addEventListener("click",()=>setLanguage(btn.dataset.lang));
 });
 
-let remaining = 20;
-const countdown = document.getElementById("countdown");
-const enterBtn = document.getElementById("enterBtn");
+function showWaitingMessage() {
+  const messages=translations[currentLang].messages;
+  const elapsed=15-Number(document.getElementById("countdown").textContent);
+  const index=Math.min(4,Math.max(0,Math.floor(elapsed/3)));
+  document.getElementById("waitingMessage").textContent=messages[index];
+}
 
-const timer = setInterval(() => {
-  remaining--;
-  countdown.textContent = remaining;
-  if (remaining <= 0) {
-    clearInterval(timer);
-    countdown.textContent = "00";
-    enterBtn.disabled = false;
+function beginJourney() {
+  const input=document.getElementById("visitorName");
+  visitor=input.value.trim();
+
+  if(!visitor) {
+    input.focus();
+    input.style.borderColor="#e58c78";
+    input.placeholder= currentLang==="ar" ? "من فضلك اكتب اسمك أولاً" :
+      currentLang==="de" ? "Bitte geben Sie zuerst Ihren Namen ein" :
+      "Please enter your name first";
+    return;
   }
-}, 1000);
 
-enterBtn.addEventListener("click", () => {
-  document.getElementById("siteContent").hidden = false;
-  document.getElementById("home").style.minHeight = "auto";
-  document.getElementById("home").style.paddingBottom = "25px";
-  enterBtn.textContent = currentLang === "ar" ? "تم الدخول" :
-                         currentLang === "de" ? "Willkommen" : "Entered";
-  enterBtn.disabled = true;
+  document.getElementById("entryForm").hidden=true;
+  document.getElementById("waitingBox").hidden=false;
+  document.getElementById("welcomeUser").textContent=
+    translations[currentLang].hello+", "+visitor+" ✦";
+
+  let remaining=15;
+  const countdown=document.getElementById("countdown");
+  const progress=document.getElementById("progressFill");
+  const enterBtn=document.getElementById("enterBtn");
+
+  countdown.textContent=remaining;
+  progress.style.width="0%";
+  showWaitingMessage();
+
+  let elapsed=0;
+  messageTimer=setInterval(()=>{
+    elapsed++;
+    showWaitingMessage();
+  },3000);
+
+  timer=setInterval(()=>{
+    remaining--;
+    countdown.textContent=remaining;
+    progress.style.width=((15-remaining)/15*100)+"%";
+
+    if(remaining<=0) {
+      clearInterval(timer);
+      clearInterval(messageTimer);
+      countdown.textContent="00";
+      progress.style.width="100%";
+      enterBtn.disabled=false;
+      document.getElementById("waitingMessage").textContent=
+        currentLang==="ar" ? "اكتملت الرحلة… التوقعات بانتظارك!" :
+        currentLang==="de" ? "Die Vorbereitung ist abgeschlossen. Ihre Vorhersagen warten!" :
+        "The journey is complete. Your predictions are ready!";
+    }
+  },1000);
+}
+
+document.getElementById("startBtn").addEventListener("click",beginJourney);
+document.getElementById("visitorName").addEventListener("keydown",e=>{
+  if(e.key==="Enter") beginJourney();
+});
+
+document.getElementById("enterBtn").addEventListener("click",()=>{
+  document.getElementById("siteContent").hidden=false;
+  document.getElementById("home").style.minHeight="auto";
+  document.getElementById("home").style.paddingBottom="20px";
   document.getElementById("siteContent").scrollIntoView({behavior:"smooth"});
 });
 
-document.getElementById("discoverBtn").addEventListener("click", () => {
+document.getElementById("discoverBtn").addEventListener("click",()=>{
   document.getElementById("article1").scrollIntoView({behavior:"smooth"});
 });
+
+setLanguage("ar");
 </script>
 </body>
 </html>
