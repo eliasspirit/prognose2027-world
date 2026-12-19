@@ -1,345 +1,440 @@
+
+
 ```html
-<!DOCTYPE html>
-<html lang="ar" dir="rtl">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ELIAS SPIRIT | 2027</title>
+<div id="elias-spirit">
 <style>
-:root{--gold:#d9b45e;--light:#f5dfa4;--bg:#08090b;--panel:#141518;--text:#eee9df}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif;line-height:2}
-.hero{
- min-height:390px;padding:100px 20px 60px;text-align:center;
- display:flex;align-items:center;justify-content:center;position:relative;
- background:linear-gradient(#000b,#000d),url("https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1800&q=85") center/cover;
- border-bottom:1px solid #80652f
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Montserrat:wght@400;600;700;800&display=swap');
+
+#elias-spirit{
+ --gold:#e8c879;--white:#f8f3e8;--dark:#050711;
+ background:var(--dark);color:var(--white);
+ font-family:'Cairo',sans-serif;overflow:hidden;
 }
-.brand{color:var(--gold);letter-spacing:7px;font-size:23px;font-weight:bold}
-.hero h1{font-size:clamp(34px,6vw,65px);color:var(--light);line-height:1.4}
-.hero p{color:#e8dfce;font-size:18px}
-.languages{position:absolute;top:15px;left:15px;display:flex;gap:7px;direction:ltr}
-.languages button{background:#111;color:white;border:1px solid var(--gold);border-radius:25px;padding:8px 13px;cursor:pointer}
-.languages button.active{background:var(--gold);color:#111}
-.container{max-width:1100px;margin:auto;padding:25px 20px}
-.notice,.index{background:#17140e;border:1px solid #80652f;border-radius:13px;padding:18px;margin:25px 0}
-.notice{text-align:center;color:#ead8a8}
-.index h2{color:var(--gold)}
-.index a{display:inline-block;color:var(--light);border:1px solid #66512e;border-radius:25px;padding:5px 13px;margin:5px;text-decoration:none}
-.article{background:linear-gradient(145deg,#17181b,#0d0e10);border:1px solid #594725;border-radius:17px;padding:clamp(18px,4vw,38px);margin:35px 0;scroll-margin-top:20px}
-.article h2{color:var(--light);font-size:clamp(25px,4vw,36px);line-height:1.5;margin-top:0}
-.article p{margin:0 0 19px;color:#e8e2d8}
-.article p.lead{color:#f4e4bc;font-size:18px}
-footer{text-align:center;padding:35px;border-top:1px solid #554525;color:#aaa}
-footer strong{display:block;color:var(--gold);font-size:23px;letter-spacing:6px}
-.top{position:fixed;bottom:15px;left:15px;width:43px;height:43px;border-radius:50%;border:1px solid var(--gold);background:#17140e;color:var(--gold);cursor:pointer}
-@media(max-width:600px){.languages{top:8px;left:8px}.languages button{font-size:12px;padding:6px 9px}.article{padding:18px}.article p{font-size:15px}}
+#elias-spirit *{box-sizing:border-box}
+#elias-spirit button{font:inherit;cursor:pointer}
+#elias-spirit .langbar{
+ position:fixed;z-index:9999;top:14px;right:15px;
+ display:flex;gap:6px;padding:8px;
+ background:#080b16ed;border:1px solid #d5b66b;
+ border-radius:30px
+}
+#elias-spirit .langbar button{
+ color:#f5e5bb;background:#141a29;border:1px solid #a88a4d;
+ border-radius:20px;padding:7px 13px;font-size:12px
+}
+#elias-spirit .langbar button.active{
+ background:var(--gold);color:#17120a
+}
+#elias-spirit .hero{
+ min-height:100vh;position:relative;display:flex;
+ align-items:center;justify-content:center;text-align:center;
+ padding:105px 20px 55px;
+ background:#080b19 url('https://images-assets.nasa.gov/image/PIA12348/PIA12348~orig.jpg') center/cover no-repeat;
+}
+#elias-spirit .hero:before,
+#elias-spirit .space:before{
+ content:"";position:absolute;inset:0;
+ background:linear-gradient(180deg,#05071199,#050711e8 75%,#050711)
+}
+#elias-spirit .hero-inner{position:relative;max-width:850px}
+#elias-spirit .eyebrow{
+ color:var(--gold);font:700 12px Montserrat,sans-serif;
+ letter-spacing:5px;margin-bottom:20px
+}
+#elias-spirit h1{
+ color:var(--gold);font:800 clamp(40px,8vw,78px) Montserrat,sans-serif;
+ letter-spacing:3px;margin:0 0 15px;
+ text-shadow:0 0 25px #e8c87966
+}
+#elias-spirit .hero h2{
+ font-size:clamp(20px,3vw,29px);margin:15px 0;color:#fff
+}
+#elias-spirit .hero p{
+ line-height:2;color:#eee5d4;font-size:16px
+}
+#elias-spirit .countdown{
+ width:78px;height:78px;border:2px solid var(--gold);
+ border-radius:50%;display:grid;place-items:center;
+ color:var(--gold);font:700 30px Montserrat,sans-serif;
+ margin:25px auto;box-shadow:0 0 25px #d4ae5b55;
+ animation:glow 1.5s infinite
+}
+@keyframes glow{50%{box-shadow:0 0 42px #d4ae5b99}}
+#elias-spirit .bolt{color:#ffe7a4;font-size:25px;animation:flash 2s infinite}
+@keyframes flash{0%,90%,100%{opacity:.15}92%{opacity:1;text-shadow:0 0 20px white}}
+#elias-spirit .gold-btn{
+ color:#191308;background:linear-gradient(120deg,#f6e5ad,#bd9549);
+ border:1px solid #f4dda0;border-radius:35px;
+ padding:13px 27px;font-weight:800;
+ box-shadow:0 5px 25px #d9b45a33
+}
+#elias-spirit .gold-btn:disabled{opacity:.45;cursor:wait}
+#elias-spirit .note{font-size:12px;color:#d4c9b4;margin-top:22px}
+#elias-spirit .discover{text-align:center;padding:35px 12px;background:#070a13}
+#elias-spirit .space{
+ position:relative;isolation:isolate;padding:85px 18px;
+ background-position:center;background-size:cover;background-attachment:fixed
+}
+#elias-spirit .space:before{z-index:-1;background:#050711e8}
+#elias-spirit .planet1{
+ background-image:url('https://images-assets.nasa.gov/image/PIA18033/PIA18033~orig.jpg')
+}
+#elias-spirit .planet2{
+ background-image:url('https://images-assets.nasa.gov/image/PIA01364/PIA01364~orig.jpg')
+}
+#elias-spirit .planet3{
+ background-image:url('https://images-assets.nasa.gov/image/PIA00407/PIA00407~orig.jpg')
+}
+#elias-spirit .inner{max-width:1000px;margin:auto}
+#elias-spirit .kicker{
+ text-align:center;color:var(--gold);
+ font:700 11px Montserrat,sans-serif;letter-spacing:4px
+}
+#elias-spirit .space h2{
+ color:var(--gold);text-align:center;
+ font-size:clamp(27px,4vw,40px);line-height:1.6
+}
+#elias-spirit .lead{
+ color:#e7dfd0;text-align:center;line-height:2;
+ max-width:800px;margin:0 auto 30px
+}
+#elias-spirit .article{
+ padding:clamp(20px,4vw,38px);
+ background:#0b1020ed;border:1px solid #d4b56866;
+ border-radius:18px;margin:25px auto;
+ box-shadow:0 15px 45px #0009
+}
+#elias-spirit .article h3{color:var(--gold);font-size:22px}
+#elias-spirit .article p{
+ color:#e8e2d7;line-height:2.1;font-size:15px;margin:0 0 15px
+}
+#elias-spirit .article strong{color:#f3d996}
+#elias-spirit .notice{
+ border-inline-start:3px solid var(--gold);
+ background:#d4b56814;padding:15px;margin-top:25px;
+ color:#f0dfb8;line-height:2;font-size:13px
+}
+#elias-spirit .hidden{display:none!important}
+#elias-spirit footer{
+ text-align:center;padding:35px;background:#03050b;
+ border-top:1px solid #d4b56866;color:#cbb77e
+}
+#elias-spirit footer strong{
+ display:block;color:var(--gold);font:700 22px Montserrat,sans-serif;
+ letter-spacing:5px;margin-bottom:10px
+}
+#elias-spirit [dir="ltr"]{text-align:left}
+#elias-spirit [dir="rtl"]{text-align:right}
+@media(max-width:650px){
+ #elias-spirit .langbar{right:50%;transform:translateX(50%)}
+ #elias-spirit .space{background-attachment:scroll;padding:60px 13px}
+}
 </style>
-</head>
-<body>
 
-<header class="hero">
- <div class="languages">
-  <button class="active" onclick="setLanguage('ar',this)">العربية</button>
-  <button onclick="setLanguage('en',this)">English</button>
-  <button onclick="setLanguage('de',this)">Deutsch</button>
+<div class="langbar">
+ <button class="active" data-lang="ar">AR</button>
+ <button data-lang="en">EN</button>
+ <button data-lang="de">DE</button>
+</div>
+
+<!-- المقدمة -->
+<section class="hero">
+ <div class="hero-inner">
+  <div class="eyebrow">WELCOME TO THE WORLD OF ELIAS SPIRIT</div>
+  <h1>ELIAS SPIRIT</h1>
+  <h2 data-i18n="introTitle">توقعات إلياس الشخصية لعام 2027</h2>
+  <p data-i18n="introText">
+   أهلاً بكم في مساحة نقرأ فيها ملامح المرحلة المقبلة، ونتوقف عند أبرز الملفات الدولية والتطورات التقنية والاقتصادية والسياسية التي تستحق المتابعة خلال عام 2027.
+  </p>
+  <div class="bolt">ϟ</div>
+  <div class="countdown" id="timer">20</div>
+  <button class="gold-btn" id="enter" disabled data-i18n="enter">دخول الموقع</button>
+  <p class="note" data-i18n="introNote">
+   هيدي توقعات إلياس الشخصية، وما بتشكّل معلومات مؤكدة أو ضماناً لوقوع الأحداث.
+  </p>
  </div>
- <div>
-  <div class="brand">ELIAS SPIRIT</div>
-  <h1 id="mainTitle">توقعات إلياس الشخصية لعام 2027</h1>
-  <p id="subtitle">سنة الاختراقات الإلكترونية وأزمات الكهرباء والاضطرابات المصرفية والفضائح والصدمات</p>
+</section>
+
+<div class="discover">
+ <button class="gold-btn" id="discover" data-i18n="discover">اكتشف توقعات 2027</button>
+</div>
+
+<!-- المقال الأول -->
+<section class="space planet1" id="article1">
+ <div class="inner">
+  <div class="kicker">ELIAS SPIRIT • 2027</div>
+  <h2 data-i18n="title1">2027… سنة الاختراقات الإلكترونية وأزمات الكهرباء والاضطرابات المصرفية</h2>
+  <p class="lead" data-i18n="lead1">عام تتصدر فيه الملفات الرقمية وأمن المعلومات والطاقة والقطاع المصرفي الاهتمام العالمي.</p>
+
+  <div class="article" data-lang-content="ar" dir="rtl">
+   <h3>توقعات إلياس الشخصية لعام 2027</h3>
+   <p>بشوف إنّ عام 2027 رح يشهد تصاعداً بالملفات الإلكترونية والتقنية، ورح تكون الأنظمة الرقمية تحت ضغط كبير. رح نشهد أحداثاً بتطال مؤسسات وشركات وخدمات بيستخدمها ملايين الأشخاص حول العالم، وبتفتح نقاشاً واسعاً حول أمن البيانات وحماية البنية التحتية.</p>
+   <p><strong>ألمانيا:</strong> بشوف ملف انقطاع الكهرباء ببرلين، مع عطل بإدارة الكهرباء واضطراب بالقطاع المصرفي في فرانكفورت.</p>
+   <p><strong>فرنسا:</strong> رح نشهد ملف اختراق خدمات مؤسسة حكومية، وتعطّل منصات رقمية، إلى جانب انقطاع كهرباء في باريس.</p>
+   <p><strong>بريطانيا:</strong> بشوف خللاً بالخدمات المصرفية وصعوبات بالدخول إلى الحسابات وتنفيذ التحويلات، مع مراجعة إجراءات الحماية في لندن.</p>
+   <p><strong>الولايات المتحدة:</strong> رح نشهد ملف اختراق بيانات شركة في نيويورك، واجتماعات حكومية مع شركات التكنولوجيا في واشنطن.</p>
+   <p><strong>كاليفورنيا:</strong> بشوف عطلاً لدى شركة تكنولوجيا، وتأثّر تطبيقات وخدمات بيستخدمها ملايين الأشخاص.</p>
+   <p><strong>كندا:</strong> رح نشهد ملف خلل بالاتصالات في تورونتو.</p>
+   <p><strong>إيطاليا:</strong> بشوف انقطاع كهرباء في ميلانو واضطراباً ببعض الخدمات في روما.</p>
+   <p><strong>إسبانيا:</strong> رح نشهد مشاكل بالدفع الإلكتروني في مدريد وبرشلونة.</p>
+   <p><strong>سويسرا:</strong> بشوف اضطراباً مصرفياً في زيورخ.</p>
+   <p><strong>هولندا:</strong> رح نشهد مشكلة مرتبطة بمركز بيانات في أمستردام.</p>
+   <p><strong>اليابان:</strong> بشوف ملف اختراق شركة صناعية في طوكيو، وانقطاع كهرباء في أوساكا.</p>
+   <p><strong>كوريا الجنوبية:</strong> رح نشهد مشكلة اتصالات في سيول.</p>
+   <p><strong>الصين:</strong> بشوف خللاً رقمياً في شنغهاي.</p>
+   <p><strong>الهند:</strong> رح نشهد ملف انقطاع كهرباء في نيودلهي ومشاكل مصرفية في مومباي.</p>
+   <p><strong>الإمارات:</strong> بشوف اضطراباً بخدمات مالية ورقمية في دبي، وتشديداً على حماية البيانات في أبوظبي.</p>
+   <p><strong>السعودية:</strong> رح نشهد ملف عطل بخدمات إلكترونية في الرياض.</p>
+   <p><strong>قطر:</strong> بشوف توقفاً مؤقتاً لبعض الخدمات في الدوحة.</p>
+   <p><strong>تركيا:</strong> رح نشهد ملف انقطاع كهرباء في إسطنبول ومشكلة إلكترونية في أنقرة.</p>
+   <p><strong>مصر:</strong> بشوف اضطراباً بخدمات الدفع الإلكتروني في القاهرة.</p>
+   <p><strong>لبنان:</strong> رح نشهد ملفاً مرتبطاً بالإنترنت والاتصالات والكهرباء في بيروت وجبل لبنان، مع عودة النقاش حول البنية التحتية وقدرتها على تحمّل الضغط.</p>
+   <p><strong>الأسواق المالية:</strong> بشوف تركيزاً على أسواق نيويورك ولندن وفرانكفورت وطوكيو وهونغ كونغ، مع متابعة حركة الأموال والثقة بالأنظمة المالية.</p>
+   <p><strong>الشركات والتكنولوجيا:</strong> رح تكون شركات مثل مايكروسوفت وغوغل وأمازون، إلى جانب شركات الاتصالات والطيران والتجارة، تحت مجهر النقاش حول أمن الأنظمة واستمرارية الخدمات.</p>
+   <p><strong>البنوك:</strong> بشوف اهتماماً أكبر بأمن الحسابات والتحويلات، والاحتيال الرقمي، وتأخّر بعض المعاملات، وضرورة تعزيز حماية العملاء.</p>
+   <p>الخلاصة إنّ 2027 رح تضع العالم أمام أسئلة كبيرة حول الاعتماد المتزايد على التكنولوجيا والأنظمة الرقمية. وكلما زاد ارتباط الحياة اليومية بهذه الأنظمة، زادت أهمية حماية البيانات والطاقة والاتصالات والخدمات المالية.</p>
+   <div class="notice">هيدي توقعات إلياس الشخصية، وما بتشكّل معلومات مؤكدة أو ضماناً لوقوع الأحداث.</div>
+  </div>
+
+  <div class="article hidden" data-lang-content="en" dir="ltr">
+   <h3>Elias's Personal Predictions for 2027</h3>
+   <p>I see 2027 bringing increased attention to cyber incidents and technology-related disruptions. Digital systems will face intense scrutiny, and events affecting institutions, companies and services used by millions will raise major questions about data security and critical infrastructure.</p>
+   <p><strong>Germany:</strong> I foresee attention on a power outage in Berlin, an electricity-management disruption and banking-sector turbulence in Frankfurt.</p>
+   <p><strong>France:</strong> A cyber incident affecting a government institution, disruptions to digital platforms and a power outage in Paris will be among the issues to watch.</p>
+   <p><strong>United Kingdom:</strong> Banking-service problems, difficulties accessing accounts and making transfers, and a review of security measures in London will draw attention.</p>
+   <p><strong>United States:</strong> I see a data-breach story involving a company in New York, alongside government meetings with technology companies in Washington.</p>
+   <p><strong>California:</strong> A technology-company disruption will put applications and services used by millions in the spotlight.</p>
+   <p><strong>Canada:</strong> Telecommunications disruption in Toronto will be an issue to watch.</p>
+   <p><strong>Italy:</strong> I foresee a power outage in Milan and disruption to services in Rome.</p>
+   <p><strong>Spain:</strong> Electronic-payment problems in Madrid and Barcelona will attract attention.</p>
+   <p><strong>Switzerland:</strong> Banking-sector disruption in Zurich will be closely watched.</p>
+   <p><strong>Netherlands:</strong> A problem involving a data centre in Amsterdam will raise questions about digital infrastructure.</p>
+   <p><strong>Japan:</strong> I see a cyber incident involving an industrial company in Tokyo and a power outage in Osaka.</p>
+   <p><strong>South Korea:</strong> Telecommunications problems in Seoul will be a key issue.</p>
+   <p><strong>China:</strong> A digital-system disruption in Shanghai will draw attention.</p>
+   <p><strong>India:</strong> I foresee a power outage in New Delhi and banking problems in Mumbai.</p>
+   <p><strong>United Arab Emirates:</strong> Financial and digital-service disruption in Dubai, alongside stronger data-protection measures in Abu Dhabi, will be in focus.</p>
+   <p><strong>Saudi Arabia:</strong> An electronic-services disruption in Riyadh will be an issue to watch.</p>
+   <p><strong>Qatar:</strong> A temporary interruption to some services in Doha will draw attention.</p>
+   <p><strong>Turkey:</strong> I see a power outage in Istanbul and an electronic-system problem in Ankara.</p>
+   <p><strong>Egypt:</strong> Electronic-payment disruption in Cairo will be among the issues to follow.</p>
+   <p><strong>Lebanon:</strong> Internet, telecommunications and electricity issues affecting Beirut and Mount Lebanon will renew debate about infrastructure and its ability to withstand pressure.</p>
+   <p><strong>Financial markets:</strong> New York, London, Frankfurt, Tokyo and Hong Kong will remain under close observation, particularly regarding capital flows and confidence in financial systems.</p>
+   <p><strong>Technology companies:</strong> Microsoft, Google and Amazon, along with telecommunications, aviation and retail companies, will face scrutiny over system security and service continuity.</p>
+   <p><strong>Banks:</strong> Account and transfer security, digital fraud and transaction delays will receive greater attention, reinforcing the need for stronger customer protection.</p>
+   <p>Overall, 2027 will raise important questions about the world's growing dependence on technology and digital systems. As everyday life becomes more connected, protecting data, energy, communications and financial services becomes increasingly important.</p>
+   <div class="notice">These are Elias's personal predictions. They are not confirmed information or a guarantee that any event will occur.</div>
+  </div>
+
+  <div class="article hidden" data-lang-content="de" dir="ltr">
+   <h3>Elias' persönliche Vorhersagen für 2027</h3>
+   <p>Ich sehe 2027 als ein Jahr, in dem Cybervorfälle und technische Störungen stärker in den Mittelpunkt rücken. Digitale Systeme werden intensiv unter die Lupe genommen. Ereignisse, die Institutionen, Unternehmen und von Millionen Menschen genutzte Dienste betreffen, werden wichtige Fragen zur Datensicherheit und kritischen Infrastruktur aufwerfen.</p>
+   <p><strong>Deutschland:</strong> Im Fokus stehen ein Stromausfall in Berlin, eine Störung im Strommanagement und Unruhen im Bankensektor in Frankfurt.</p>
+   <p><strong>Frankreich:</strong> Ein Cybervorfall bei einer staatlichen Einrichtung, Störungen digitaler Plattformen und ein Stromausfall in Paris werden wichtige Themen sein.</p>
+   <p><strong>Großbritannien:</strong> Probleme bei Bankdienstleistungen, Schwierigkeiten beim Kontozugriff und bei Überweisungen sowie eine Überprüfung der Sicherheitsmaßnahmen in London werden Aufmerksamkeit erhalten.</p>
+   <p><strong>USA:</strong> Ich sehe einen Fall eines Datendiebstahls bei einem Unternehmen in New York sowie Regierungsgespräche mit Technologieunternehmen in Washington.</p>
+   <p><strong>Kalifornien:</strong> Eine Störung bei einem Technologieunternehmen wird Anwendungen und Dienste betreffen, die von Millionen Menschen genutzt werden.</p>
+   <p><strong>Kanada:</strong> Eine Störung der Telekommunikation in Toronto wird ein wichtiges Thema sein.</p>
+   <p><strong>Italien:</strong> Im Fokus stehen ein Stromausfall in Mailand und Störungen bei Dienstleistungen in Rom.</p>
+   <p><strong>Spanien:</strong> Probleme beim elektronischen Bezahlen in Madrid und Barcelona werden Aufmerksamkeit erhalten.</p>
+   <p><strong>Schweiz:</strong> Störungen im Bankensektor in Zürich werden genau beobachtet.</p>
+   <p><strong>Niederlande:</strong> Ein Problem in Verbindung mit einem Rechenzentrum in Amsterdam wird Fragen zur digitalen Infrastruktur aufwerfen.</p>
+   <p><strong>Japan:</strong> Ich sehe einen Cybervorfall bei einem Industrieunternehmen in Tokio und einen Stromausfall in Osaka.</p>
+   <p><strong>Südkorea:</strong> Telekommunikationsprobleme in Seoul werden ein zentrales Thema sein.</p>
+   <p><strong>China:</strong> Eine Störung digitaler Systeme in Shanghai wird Aufmerksamkeit auf sich ziehen.</p>
+   <p><strong>Indien:</strong> Im Fokus stehen ein Stromausfall in Neu-Delhi und Probleme im Bankensektor in Mumbai.</p>
+   <p><strong>Vereinigte Arabische Emirate:</strong> Störungen bei Finanz- und Digitaldiensten in Dubai sowie verstärkte Datenschutzmaßnahmen in Abu Dhabi werden im Mittelpunkt stehen.</p>
+   <p><strong>Saudi-Arabien:</strong> Eine Störung elektronischer Dienstleistungen in Riad wird ein Thema sein.</p>
+   <p><strong>Katar:</strong> Eine vorübergehende Unterbrechung bestimmter Dienste in Doha wird Aufmerksamkeit erhalten.</p>
+   <p><strong>Türkei:</strong> Ich sehe einen Stromausfall in Istanbul und ein elektronisches Problem in Ankara.</p>
+   <p><strong>Ägypten:</strong> Störungen beim elektronischen Bezahlen in Kairo werden zu den beobachteten Themen gehören.</p>
+   <p><strong>Libanon:</strong> Probleme mit Internet, Telekommunikation und Stromversorgung in Beirut und im Libanongebirge werden die Diskussion über die Belastbarkeit der Infrastruktur neu entfachen.</p>
+   <p><strong>Finanzmärkte:</strong> New York, London, Frankfurt, Tokio und Hongkong bleiben im Blickpunkt, insbesondere mit Blick auf Kapitalströme und das Vertrauen in Finanzsysteme.</p>
+   <p><strong>Technologieunternehmen:</strong> Microsoft, Google und Amazon sowie Telekommunikations-, Luftfahrt- und Handelsunternehmen werden hinsichtlich Systemsicherheit und Dienstkontinuität stärker geprüft.</p>
+   <p><strong>Banken:</strong> Die Sicherheit von Konten und Überweisungen, digitaler Betrug und Verzögerungen bei Transaktionen werden stärker in den Fokus rücken. Der Schutz der Kunden wird dadurch noch wichtiger.</p>
+   <p>Insgesamt wird 2027 grundlegende Fragen zur wachsenden Abhängigkeit der Welt von Technologie und digitalen Systemen aufwerfen. Je stärker der Alltag vernetzt ist, desto wichtiger wird der Schutz von Daten, Energieversorgung, Kommunikation und Finanzdienstleistungen.</p>
+   <div class="notice">Dies sind Elias' persönliche Vorhersagen. Sie stellen keine bestätigten Informationen und keine Garantie für das Eintreten der Ereignisse dar.</div>
+  </div>
  </div>
-</header>
+</section>
 
-<main class="container">
- <div class="notice" id="notice">هيدي توقعات إلياس الشخصية لعام 2027.</div>
+<!-- المقال الثاني -->
+<section class="space planet2" id="article2">
+ <div class="inner">
+  <div class="kicker">ELIAS SPIRIT • GLOBAL OUTLOOK</div>
+  <h2 data-i18n="title2">توقعات ٢٠٢٧ – سنة الفضائح والصدمات والانقلابات بالموازين</h2>
+  <p class="lead" data-i18n="lead2">ملفات دولية وتسريبات وصراعات مصالح وتحولات اقتصادية وتقنية تضع الثقة والحقيقة تحت الاختبار.</p>
 
- <nav class="index">
-  <h2 id="indexTitle">فهرس التوقعات</h2>
-  <a href="#article1" id="link1">الاختراقات الإلكترونية وأزمات الكهرباء والبنوك</a>
-  <a href="#article2" id="link2">الفضائح والصدمات والانقلابات بالموازين</a>
- </nav>
+  <div class="article" data-lang-content="ar" dir="rtl">
+   <h3>توقعات إلياس الشخصية – الملفات العالمية</h3>
+   <p>بشوف إنّ 2027 رح تكون سنة تتصدر فيها ملفات الفضائح والتسريبات والصدمات السياسية والاقتصادية المشهد الدولي. رح نشهد نقاشات واسعة حول اتفاقات سرية ومصالح مشتركة وملفات قديمة تعود إلى الواجهة.</p>
+   <p>رح يكون في تركيز على تسريبات وتسجيلات ووثائق مرتبطة بشخصيات نافذة ومؤسسات كبيرة. وبشوف إنّ التحدي الأساسي رح يكون التمييز بين المعلومات الصحيحة والمحتوى المزوّر، والتحقق من الأدلة قبل إصدار الأحكام.</p>
+   <p>اقتصادياً، رح نشهد ضغطاً مرتبطاً بالغلاء والديون والقرارات المالية، مع احتجاجات ومطالبات بالمحاسبة. ورح ترجع ملفات الأموال المهرّبة والصفقات المشبوهة والقضايا القضائية إلى الواجهة.</p>
+   <p>شركات التكنولوجيا وجمع بيانات الناس ومراقبة سلوك المستخدمين رح تكون من أبرز الملفات. وبشوف إنّ الذكاء الاصطناعي رح يدخل بقوة في الصراع على المعلومات والتأثير بالرأي العام وطريقة اتخاذ القرارات.</p>
+   <p>الإعلام رح يواجه أزمة ثقة، مع انتشار مواد مصوّرة ومقاطع صوتية مفبركة وحسابات وهمية. ورح يصير التحقق من المصادر والأدلة جزءاً أساسياً من النقاش العام.</p>
+   <p>ملفات النفط والغاز والممرات البحرية والتجارة والأسعار رح تكون حاضرة بقوة، إلى جانب ملفات الحروب والتسليح والصفقات والتقنيات على المستوى السياسي العام.</p>
+   <p>حرية التعبير والرقابة والإنترنت والمنصات الرقمية رح تكون موضع نقاش. ورح تتداخل معها ملفات الهجرة والهوية والحقوق والانقسام الاجتماعي.</p>
+   <p>بشوف إنّ المياه والمعادن والطاقة والثروات الطبيعية رح تتحول إلى ملفات تنافس دولي. ورح تتزايد الأسئلة حول الديون والودائع والاستثمارات والأزمات المالية وإعادة هيكلة الشركات.</p>
+   <p>عالم المشاهير رح يشهد بدوره جدلاً حول العقود والمصالح التجارية والحملات المدفوعة، مع اهتمام أكبر بالعلاقة بين الشهرة والمال والتأثير.</p>
+   <p>رح نشهد نقاشاً حاداً حول نفوذ الشركات العملاقة وعلاقتها بالحكومات، وحول استخدام التكنولوجيا في المدارس والجامعات، والغش والشهادات والأبحاث العلمية.</p>
+   <p>البيئة والتلوث والأضرار الصناعية والأمن الغذائي رح تكون ملفات أساسية، مع نقاشات حول منع التصدير والقيود التجارية وحماية الموارد.</p>
+   <p>الخصوصية رح تكون في قلب الاهتمام، خصوصاً مع الهواتف وتحليل سلوك المستخدمين والهوية الإلكترونية وربط الخدمات الرقمية. وبشوف إنّ الأنظمة المالية الرقمية ورقابة التحويلات وتجميد الحسابات رح تثير أسئلة حول الحقوق والحماية.</p>
+   <p>رح تبرز ملفات تتعلق بالجينات والبيانات البيولوجية والأبحاث العلمية، إلى جانب قضايا السلامة النووية والتخزين والنفايات. وعلى الصعيد المناخي، رح تكون الفيضانات والحرائق وموجات الحر من الملفات التي تستدعي اهتماماً واسعاً.</p>
+   <p>كمان بشوف مفاجآت بعالم المال والأعمال، مع إعادة هيكلة شركات وتحولات في الاستثمارات، وملفات تتعلق بالهجرة الرقمية والهوية الإلكترونية وربط الخدمات ببعضها.</p>
+   <p>التلاعب بالرأي العام عبر الحسابات الوهمية والمحتوى الموجّه رح يكون من أبرز التحديات. ورح يبقى السؤال الأساسي: مين عم يقول الحقيقة، ومين عم يخفي المعلومات؟</p>
+   <p>الخلاصة: بشوف 2027 سنة رح تضع مؤسسات وشركات وأنظمة أمام اختبارات صعبة، ورح تفتح ملفات للمحاسبة والشفافية والعدالة، مع اهتمام أكبر بكشف الحقائق ومراجعة مصادر المعلومات.</p>
+   <div class="notice">هيدي توقعات إلياس الشخصية، وما بتشكّل معلومات مؤكدة أو ضماناً لوقوع الأحداث.</div>
+  </div>
 
- <article class="article" id="article1">
-  <h2 id="title1"></h2>
-  <div id="content1"></div>
- </article>
+  <div class="article hidden" data-lang-content="en" dir="ltr">
+   <h3>Elias's Personal Predictions – Global Issues</h3>
+   <p>I see 2027 bringing scandals, leaks, political shocks and economic upheaval to the forefront of international debate. Discussions will focus on confidential agreements, shared interests and older files returning to public attention.</p>
+   <p>Leaked recordings and documents connected to influential figures and major institutions will attract attention. The central challenge will be distinguishing authentic information from manipulated material and checking evidence before reaching conclusions.</p>
+   <p>Economically, pressure linked to rising living costs, debt and financial decisions will remain significant, alongside protests and demands for accountability. Illicit funds, suspicious deals and court cases will return to the spotlight.</p>
+   <p>Technology companies, personal-data collection and the monitoring of user behaviour will be major issues. Artificial intelligence will become increasingly central to disputes over information, public opinion and decision-making.</p>
+   <p>Media organizations will face a crisis of trust amid fabricated videos, manipulated audio and fake accounts. Checking sources and evidence will become essential to public debate.</p>
+   <p>Oil, gas, maritime routes, trade and prices will remain important international issues, alongside political debates about wars, arms agreements and technology.</p>
+   <p>Freedom of expression, censorship, the internet and digital platforms will face renewed scrutiny, intersecting with migration, identity, rights and social divisions.</p>
+   <p>Water, minerals, energy and natural resources will become areas of international competition. Questions about debt, deposits, investments, financial crises and corporate restructuring will also grow.</p>
+   <p>The world of celebrities will face controversy over contracts, commercial interests and paid campaigns, bringing renewed attention to the relationship between fame, money and influence.</p>
+   <p>Debate will intensify over the influence of major corporations and their relationships with governments. Technology in schools and universities, academic dishonesty, qualifications and research will also be under scrutiny.</p>
+   <p>Environmental damage, pollution, industrial incidents and food security will remain major concerns, alongside export restrictions, trade barriers and resource protection.</p>
+   <p>Privacy will be central, particularly regarding smartphones, user-behaviour analysis, digital identity and connected services. Digital financial systems, transfer monitoring and account freezes will raise questions about rights and protection.</p>
+   <p>Genetics, biological data and scientific research will attract attention, alongside nuclear safety, storage and waste. Floods, fires and heatwaves will also demand broad public attention.</p>
+   <p>I also see surprises in business and finance, including corporate restructuring and investment shifts, as well as developments involving digital migration, electronic identity and interconnected services.</p>
+   <p>Manipulation of public opinion through fake accounts and targeted content will be a major challenge. One question will remain central: Who is telling the truth, and who is hiding information?</p>
+   <p>Overall, I see 2027 testing institutions, companies and systems, bringing renewed attention to accountability, transparency and justice, and increasing the demand for verified facts and reliable sources.</p>
+   <div class="notice">These are Elias's personal predictions. They are not confirmed information or a guarantee that any event will occur.</div>
+  </div>
 
- <article class="article" id="article2">
-  <h2 id="title2"></h2>
-  <div id="content2"></div>
- </article>
-</main>
+  <div class="article hidden" data-lang-content="de" dir="ltr">
+   <h3>Elias' persönliche Vorhersagen – Globale Themen</h3>
+   <p>Ich sehe 2027 als ein Jahr, in dem Skandale, Enthüllungen, politische Schocks und wirtschaftliche Erschütterungen die internationale Debatte prägen werden. Geheime Vereinbarungen, gemeinsame Interessen und ältere Fälle werden erneut in den Mittelpunkt rücken.</p>
+   <p>Enthüllte Aufnahmen und Dokumente mit Bezug zu einflussreichen Persönlichkeiten und großen Institutionen werden Aufmerksamkeit erhalten. Die zentrale Herausforderung wird darin bestehen, echte Informationen von manipulierten Inhalten zu unterscheiden und Beweise sorgfältig zu prüfen.</p>
+   <p>Wirtschaftlich werden steigende Lebenshaltungskosten, Schulden und finanzpolitische Entscheidungen für Druck sorgen. Proteste und Forderungen nach Rechenschaft werden ebenso Thema sein wie verschobene Gelder, verdächtige Geschäfte und Gerichtsverfahren.</p>
+   <p>Technologieunternehmen, die Sammlung persönlicher Daten und die Analyse des Nutzerverhaltens werden wichtige Themen sein. Künstliche Intelligenz wird bei Auseinandersetzungen um Informationen, öffentliche Meinung und Entscheidungsprozesse eine größere Rolle spielen.</p>
+   <p>Die Medien werden angesichts gefälschter Videos, manipulierter Tonaufnahmen und falscher Konten mit einer Vertrauenskrise konfrontiert sein. Die Überprüfung von Quellen und Beweisen wird für die öffentliche Debatte entscheidend sein.</p>
+   <p>Öl, Gas, Seewege, Handel und Preise bleiben wichtige internationale Themen. Dazu kommen politische Debatten über Kriege, Rüstungsabkommen und technologische Entwicklungen.</p>
+   <p>Meinungsfreiheit, Zensur, Internet und digitale Plattformen werden verstärkt diskutiert. Gleichzeitig werden Migration, Identität, Rechte und gesellschaftliche Spaltungen eine wichtige Rolle spielen.</p>
+   <p>Wasser, Rohstoffe, Energie und natürliche Ressourcen werden zu Bereichen internationaler Konkurrenz. Auch Schulden, Bankeinlagen, Investitionen, Finanzkrisen und Unternehmensumstrukturierungen werden stärker in den Blick rücken.</p>
+   <p>In der Welt der Prominenten werden Verträge, geschäftliche Interessen und bezahlte Kampagnen für Kontroversen sorgen. Das Verhältnis zwischen Bekanntheit, Geld und Einfluss wird erneut diskutiert werden.</p>
+   <p>Die Macht großer Unternehmen und ihre Beziehungen zu Regierungen werden intensiver hinterfragt. Auch Technologie an Schulen und Universitäten, akademischer Betrug, Abschlüsse und wissenschaftliche Forschung werden unter Beobachtung stehen.</p>
+   <p>Umweltbelastung, Verschmutzung, industrielle Schäden und Ernährungssicherheit bleiben zentrale Themen. Dazu kommen Exportverbote, Handelsbeschränkungen und der Schutz natürlicher Ressourcen.</p>
+   <p>Datenschutz wird besonders im Zusammenhang mit Smartphones, der Analyse des Nutzerverhaltens, digitaler Identität und vernetzten Dienstleistungen wichtig sein. Digitale Finanzsysteme, die Überwachung von Überweisungen und Kontosperrungen werden Fragen zu Rechten und Schutz aufwerfen.</p>
+   <p>Genetik, biologische Daten und wissenschaftliche Forschung werden Aufmerksamkeit erhalten. Hinzu kommen Fragen der nuklearen Sicherheit, Lagerung und Entsorgung. Überschwemmungen, Brände und Hitzewellen werden ebenfalls breite Aufmerksamkeit erfordern.</p>
+   <p>Auch in der Finanz- und Geschäftswelt sehe ich Überraschungen, darunter Unternehmensumstrukturierungen und Veränderungen bei Investitionen. Digitale Migration, elektronische Identität und die Vernetzung von Dienstleistungen werden weitere Themen sein.</p>
+   <p>Die Manipulation der öffentlichen Meinung durch gefälschte Konten und gezielte Inhalte wird eine große Herausforderung darstellen. Eine Frage bleibt zentral: Wer sagt die Wahrheit und wer hält Informationen zurück?</p>
+   <p>Insgesamt sehe ich 2027 als eine Prüfung für Institutionen, Unternehmen und Systeme. Rechenschaft, Transparenz und Gerechtigkeit werden stärker eingefordert, ebenso wie überprüfte Fakten und zuverlässige Informationsquellen.</p>
+   <div class="notice">Dies sind Elias' persönliche Vorhersagen. Sie stellen keine bestätigten Informationen und keine Garantie für das Eintreten der Ereignisse dar.</div>
+  </div>
+ </div>
+</section>
+
+<section class="space planet3">
+ <div class="inner">
+  <div class="kicker">ELIAS SPIRIT</div>
+  <h2 data-i18n="closingTitle">الحقيقة تبقى أهم من التوقع</h2>
+  <p class="lead" data-i18n="closingText">تابعوا الملفات، دققوا بالمعلومات، ولا تعتبروا أي توقع خبراً مؤكداً.</p>
+ </div>
+</section>
 
 <footer>
  <strong>ELIAS SPIRIT</strong>
- <span id="footerText">توقعات إلياس الشخصية لعام 2027</span>
+ <span data-i18n="footer">توقعات إلياس الشخصية • 2027</span>
 </footer>
-<button class="top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+</div>
 
 <script>
-const data={
+(function(){
+const root=document.getElementById('elias-spirit');
+if(!root)return;
+
+const translations={
 ar:{
-main:"توقعات إلياس الشخصية لعام 2027",
-sub:"سنة الاختراقات الإلكترونية وأزمات الكهرباء والاضطرابات المصرفية والفضائح والصدمات",
-notice:"هيدي توقعات إلياس الشخصية لعام 2027.",
-index:"فهرس التوقعات",
-link1:"الاختراقات الإلكترونية وأزمات الكهرباء والبنوك",
-link2:"الفضائح والصدمات والانقلابات بالموازين",
-footer:"توقعات إلياس الشخصية لعام 2027",
+introTitle:"توقعات إلياس الشخصية لعام 2027",
+introText:"أهلاً بكم في مساحة نقرأ فيها ملامح المرحلة المقبلة، ونتوقف عند أبرز الملفات الدولية والتطورات التقنية والاقتصادية والسياسية التي تستحق المتابعة خلال عام 2027.",
+enter:"دخول الموقع",
+introNote:"هيدي توقعات إلياس الشخصية، وما بتشكّل معلومات مؤكدة أو ضماناً لوقوع الأحداث.",
+discover:"اكتشف توقعات 2027",
 title1:"2027… سنة الاختراقات الإلكترونية وأزمات الكهرباء والاضطرابات المصرفية",
+lead1:"عام تتصدر فيه الملفات الرقمية وأمن المعلومات والطاقة والقطاع المصرفي الاهتمام العالمي.",
 title2:"توقعات ٢٠٢٧ – سنة الفضائح والصدمات والانقلابات بالموازين",
-a1:[
-"بسنة 2027، منشوف العالم عم يواجه أحداث إلكترونية وتقنية بتأثر على حياة الناس وعلى عمل المؤسسات والشركات. منسمع عن اختراقات لأنظمة معلومات، وتعطّل خدمات رقمية، وانقطاع كهرباء بمدن كبيرة، ومشاكل بتصيب البنوك وشركات الاتصالات ومراكز البيانات.",
-"بألمانيا، منشوف انقطاع كهرباء واسع بمدينة برلين، وبتتأث ر حركة النقل والإنارة وبعض الخدمات العامة. ومنسمع عن تحقيقات بعد عطل تقني كبير بأنظمة إدارة الكهرباء. وبمدينة فرانكفورت، منشوف اضطراب بخدمات عدد من المؤسسات المالية، وتأخير ببعض العمليات المصرفية الإلكترونية.",
-"وبفرنسا، منشوف اختراق إلكتروني بيأثر على خدمات مؤسسة حكومية، وبتحدث حالة استنفار عند الفرق التقنية. ومنسمع عن تعطل منصات رقمية لفترة، وعن مراجعة أنظمة الحماية بمؤسسات عامة وشركات خاصة. وبباريس، منشوف انقطاع كهرباء بأحياء مختلفة، وبتتأثر حركة المترو وبعض الخدمات التجارية.",
-"وببريطانيا، منسمع عن خلل إلكتروني كبير بيصيب خدمات مصرفية، وبيواجه عدد من الزبائن صعوبة بالدخول لحساباتهم أو تنفيذ التحويلات. ومنشوف بنوك عم تعلن عن تأخير مؤقت بالخدمات الرقمية، وبتصير حالة ضغط على مراكز خدمة الزبائن. وبمدينة لندن، منشوف شركات مالية عم تراجع أنظمة الحماية والنسخ الاحتياطية.",
-"وبالولايات المتحدة، منشوف اختراق إلكتروني ضمن هالتصوّر بيأثر على بيانات شركة كبيرة مقرّها بنيويورك. ومنسمع عن تعليق بعض الخدمات الرقمية، وبتبدأ مراجعة داخلية واسعة للأنظمة. وبواشنطن، منشوف اجتماعات بين مسؤولين حكوميين وممثلين عن شركات التكنولوجيا لمناقشة حماية البيانات والبنية التحتية الرقمية.",
-"وبولاية كاليفورنيا، منشوف شركة تكنولوجيا كبيرة عم تواجه عطل بخدماتها، وبتتأثر تطبيقات ومنصات بيستخدمها ملايين الأشخاص. ومنسمع عن تأخير بإصدار تحديثات وخدمات جديدة، وعن ضغط كبير على فرق الدعم التقني.",
-"وبكندا، منشوف خلل بأنظمة الاتصالات بمدينة تورونتو، وبتتأثر خدمات الإنترنت والاتصالات ببعض المناطق. ومنسمع عن مراجعة أمنية لأنظمة شركات الاتصالات، وبتصي ر اجتماعات طارئة بين مسؤولين وشركات خاصة.",
-"وبإيطاليا، منشوف انقطاع كهرباء بمدينة ميلانو، وبتتأثر المحلات والمكاتب وبعض وسائل النقل. ومنسمع عن عطل تقني بمركز توزيع الكهرباء، وبتبدأ عمليات إعادة الخدمة تدريجياً. وبروما، منشوف اضطراب بخدمات إلكترونية تابعة لمؤسسات عامة.",
-"وبإسبانيا، منشوف مشكلة واسعة بخدمات الدفع الإلكتروني بمدريد وبرشلونة، وبيواجه الزبائن صعوبة باستخدام البطاقات المصرفية ببعض المتاجر. ومنسمع عن توقف مؤقت بخدمات عدد من البنوك، وبتصير عمليات تدقيق تقنية واسعة.",
-"وبسويسرا، منشوف اضطراب بخدمات مصرفية بمدينة زيورخ، وبتتأثر بعض التحويلات الإلكترونية. ومنسمع عن مراجعة أنظمة الحماية الرقمية بمؤسسات مالية، وبتزيد الإجراءات الأمنية داخل مراكز البيانات.",
-"وبهولندا، منشوف مشكلة تقنية بمركز بيانات كبير بأمستردام، وبتتأثر خدمات عدد من المواقع والتطبيقات. ومنسمع عن شركات عم تعلن عن توقف مؤقت بخدماتها، وبتصير فرق الدعم التقني بحالة استنفار لإعادة الأنظمة للعمل.",
-"وباليابان، منشوف اختراق إلكتروني بيأثر على شركة صناعية كبيرة بطوكيو، وبتتوقف بعض الخدمات الإدارية الرقمية. ومنسمع عن تحقيقات تقنية، وعن مراجعة أنظمة حماية المعلومات. وبمدينة أوساكا، منشوف انقطاع كهرباء بمناطق سكنية وتجارية بعد عطل تقني بالشبكة.",
-"وبكوريا الجنوبية، منشوف مشكلة كبيرة بخدمات شركة اتصالات بسيول، وبيواجه المستخدمون انقطاع بالإنترنت وخدمات الهاتف لفترة. ومنسمع عن اجتماعات طارئة بين الشركة والجهات الرسمية، وبتصير مراجعة شاملة لأنظمة التشغيل والحماية.",
-"وبالصين، منشوف خلل تقني بيأثر على خدمات رقمية بمدينة شنغهاي، وبتتأث ر عمليات الدفع الإلكتروني ببعض المناطق التجارية. ومنسمع عن شركات عم تعلّق خدمات لفترة قصيرة، وبتصير إجراءات إضافية لحماية بيانات المستخدمين.",
-"وبالهند، منشوف انقطاع كهرباء بمناطق من نيودلهي، وبتتأثر المكاتب والمحال وحركة النقل. ومنسمع عن عطل تقني واسع بأنظمة إدارة الطاقة، وبتصير عمليات إعادة تشغيل تدريجية للشبكة. وبمدينة مومباي، منشوف ضغط على الخدمات المصرفية الإلكترونية بعد مشكلة تقنية بتصيب عدد من المؤسسات.",
-"وبالإمارات، منشوف اضطراب بخدمات رقمية ومالية بدبي، ومنسمع عن مراجعة أمنية لأنظمة عدد من الشركات. وبتصير اجتماعات بين مؤسسات مالية وشركات تكنولوجيا لمتابعة الوضع. وبأبوظبي، منشوف تشديد على حماية مراكز البيانات والخدمات الحكومية الرقمية.",
-"وبالسعودية، منشوف عطل تقني بيأثر على خدمات إلكترونية بمدينة الرياض، وبتتأخر بعض المعاملات الرقمية. ومنسمع عن شركات عم تعلن عن صيانة طارئة لأنظمتها، وبتصير مراجعة للبنية التحتية التقنية.",
-"وبقطر، منشوف توقف مؤقت لبعض الخدمات الإلكترونية بالدوحة، وبتتأثر عمليات الدفع والحجوزات الرقمية. ومنسمع عن استنفار تقني بمؤسسات وشركات مختلفة، وبتبدأ مراجعة الأنظمة للتأكد من سلامة البيانات.",
-"وبتركيا، منشوف انقطاع كهرباء بمناطق من إسطنبول، وبتتأثر حركة المترو والمراكز التجارية. ومنسمع عن خلل بأنظمة التحكم بالشبكة، وبتصير مراجعة تقنية واسعة. وبأنقرة، منشوف تحقيقات بعد مشكلة إلكترونية بتصيب خدمات مؤسسة عامة.",
-"وبمصر، منشوف اضطراب بخدمات الدفع الإلكتروني بالقاهرة، وبيواجه عدد من الزبائن صعوبة باستخدام التطبيقات المصرفية. ومنسمع عن مراجعة تقنية بالبنوك، وبتتأخر بعض المعاملات والتحويلات لفترة.",
-"وبلبنان، منشوف مشكلة كبيرة بخدمات الإنترنت والاتصالات، وبتتأث ر معها معاملات إلكترونية وخدمات مصرفية. ومنسمع عن انقطاع كه رباء بمناطق من بيروت وجبل لبنان، وبتصير حالة ضغط على المولدات والخدمات البديلة. وبنفس الوقت، منشوف مؤسسات مالية عم تعلن عن صيانة وتحديثات لأنظمتها الرقمية.",
-"أما الأسواق المالية، فرح يكون إلها حضور كبير ضمن توقعات هالسنة.",
-"بنيويورك، منشوف اضطراب مفاجئ بتداولات الأسواق بعد عطل تقني بمنصة مالية كبيرة. ومنسمع عن تأخير بتحديث بعض البيانات، وبتصير حالة ترقبّ بين المستثمرين والشركات. وبتنزل بيانات توضيحية من المؤسسات المعنية لشرح طبيعة الخلل.",
-"بلندن، منشوف شركات مالية عم تواجه صعوبات تقنية بخدمات التداول، وبتتأخر بعض العمليات الإلكترونية. وبفرانكفورت، منشوف مراجعات لأنظمة عدد من المؤسسات المالية بعد مشاكل بالخدمات الرقمية.",
-"وبطوكيو، منشوف شركات مدرجة عم تعلن عن مراجعة أنظمة المعلومات بعد حادث إلكتروني، وبتتأثر عمليات داخلية ببعض المؤسسات. وبهونغ كونغ، منسمع عن اضطراب بخدمات منصة مالية، وبتصير إجراءات إضافية للتأكد من سلامة البيانات.",
-"وبقطاع الشركات، منشوف شركات عالمية عم تواجه سنة صعبة من الناحية التقنية والتشغيلية. منسمع عن توقف خدمات، وتأجيل إطلاق منتجات، وإغلاق مؤقت لبعض الفروع بعد أعطال إلكترونية.",
-"ومنشوف شركات التكنولوجيا الكبرى، متل مايكروسوفت وغوغل وأمازون، ضمن مشهد عالمي فيه اهتمام أكبر بحماية الخدمات السحابية ومراكز البيانات. وبتصير مراجعات تقنية وتحديثات أمنية، وبتزيد أهمية استمرارية الخدمات الرقمية عند الشركات والمؤسسات.",
-"وبنشوف كمان شركات اتصالات عم تواجه ضغط بسبب أعطال بالشبكات، وشركات طيران عم تتأثر بأنظمة الحجز، ومؤسسات تجارية عم تواجه مشاكل بأنظمة الدفع والفواتير.",
-"أما البنوك، فمنشوف اهتمام أكبر بأمن الحسابات والتحويلات الإلكترونية. ومنسمع عن محاولات احتيال رقمية واختراقات افتراضية لأنظمة مؤسسات مالية، وبتصير حملات تنبيه للزبائن وتحديثات على تطبيقات المصارف.",
-"وبعدد من المدن، منشوف زبائن عم يواجهوا تأخير بالخدمات المصرفية، وبتتأجل تحويلات لفترات قصيرة، وبتصدر بيانات عن البنوك لتوضيح أسباب الأعطال.",
-"وبنهاية 2027، منشوف إنو العالم صار أكتر ارتباطاً بالأنظمة الرقمية، وأي عطل كبير بشركة أو بنك أو شبكة كهرباء بيترك أثره بسرعة على ملايين الأشخاص. ومنسمع عن اجتماعات طارئة، وتحقيقات تقنية، وتحديثات أمنية، وإجراءات جديدة لحماية المعلومات والخدمات.",
-"هيدي سنة بتكون فيها التكنولوجيا تحت المجهر، والبنوك والشركات ومراكز البيانات قدّام تحديات كبيرة ضمن هالتصوّر الدرامي."
-],
-a2:[
-"رح تكون سنة ٢٠٢٧ سنة مليانة مفاجآت، وفي ملفات رح تنفتح بطريقة بتعمل ضجة كبيرة، وأمور كان ممنوع ينحكى فيها رح تصير حديث الناس. رح نشهد أحداث بتخلّي العالم يشكّ بكل شي كان مصدّقه، ورح يكون في أسئلة أكبر من الأجوبة.",
-"رح يكون في فضيحة دولية من العيار الثقيل، مرتبطة باتفاقات سرّية ومصالح مشتركة بين جهات كانت تظهر قدّام العالم وكأنها على خلاف. والمفاجأة إنو أطراف كانت بعيدة عن الشبهات ممكن تنذكر بهالقضية.",
-"رح نشهد تسريبات محرجة لشخصيات نافذة، ورح يكون في تسجيلات ووثائق رح تعمل بلبلة، بس مش كل شي رح ينتشر رح يكون صحيح، ورح يصير في معركة كبيرة لإثبات الحقيقة وكشف التزوير.",
-"رح يكون في دولة رح تتعرّض لضغط اقتصادي وسياسي كبير، ورح نشهد قرارات مفاجئة بتقلب حسابات الناس، وممكن نشوف احتجاجات واسعة بسبب الغلاء وتراجع القدرة الشرائية.",
-"رح ينفتح ملف الأموال المهرّبة والصفقات المشبوهة، ورح نشهد اتهامات متبادلة بين شخصيات كانت تجمعها مصالح قوية. وفي احتمال إنو بعض الملفات توصل إلى المحاكم وتتحول لقضايا رأي عام.",
-"رح يكون في جدل عالمي حول شركات التكنولوجيا، خصوصاً بعد انكشاف أساليب جديدة لجمع بيانات الناس ومراقبة نشاطهم. ورح ينطرح سؤال خطير: هل صار الإنسان مكشوف أكتر مما بيتخيّل؟",
-"رح نشهد أزمة ثقة بالإعلام، لأنو ممكن تنتشر مواد مصوّرة ومقاطع صوتية مفبركة بطريقة احترافية، وتكون كافية لتفجير خلافات سياسية واجتماعية قبل ما تنكشف حقيقتها.",
-"رح يكون في صراع كبير على الذكاء الاصطناعي، ومش بس على مين بيطوّره، بل على مين بيملك المعلومات، ومين بيقدر يتحكم بالقرارات اللي بتأثر على حياة ملايين البشر.",
-"رح نشهد توتراً بين دول بسبب النفط والغاز والممرات البحرية، وممكن تتحول حركة السفن والتجارة إلى ورقة ضغط، وتنعكس الأزمة على أسعار المحروقات والمواد الأساسية.",
-"رح يكون في ملف دولي حساس متعلق بالحروب والتسليح، ورح تنفتح أسئلة عن صفقات ومعدات وتقنيات وصلت إلى جهات ما كان مفروض توصلها. وهالملف ممكن يعمل إحراج لأكتر من طرف.",
-"رح نشهد أزمة كبيرة حول حرية التعبير، وفي دول ممكن تفرض قيود جديدة على الإنترنت والمنصات الرقمية، بحجة حماية الأمن ومواجهة الأخبار الكاذبة. بس هالقرارات رح تفتح نقاشاً حاداً حول الرقابة وحدود الحريات.",
-"رح يكون في انقسام اجتماعي أكبر حول الهجرة والهوية والحقوق، ورح نشهد احتجاجات ومواجهات سياسية بسبب قرارات جديدة، خصوصاً لما تتداخل المخاوف الاقتصادية مع الاختلافات الاجتماعية.",
-"رح ينفتح جدل حساس حول الثروات الطبيعية، ومين إلو الحق يستفيد منها، خصوصاً المياه والمعادن والطاقة. ورح نشهد خلافات بين دول ومجتمعات محلية بسبب مشاريع استثمارية كبيرة.",
-"رح يكون في أزمة مالية ممكن تكشف ضعف مؤسسات كانت تعُتبر قوية، ورح نشهد أسئلة حول الديون والودائع والاستثمارات، ومخاوف من تأثير أي انهيار مالي على حياة الناس.",
-"رح يكون في فضيحة مرتبطة بعالم المشاهير، مش بس من الناحية الشخصية، بل ممكن تتعلق بعقود مالية أو مصالح تجارية أو حملات إعلامية مدفوعة. ورح يصير في انقسام بين جمهور يطالب بالمحاسبة وجمهور يعتبر إنو في استهداف.",
-"رح نشهد مواجهة بين شركات عملاقة وحكومات، والموضوع رح يتجاوز المنافسة التجارية ليصل إلى سؤال مين عنده سلطة أكبر: الدولة أو الشركة اللي بتتحكم بخدمات بيستعملها ملايين الناس؟",
-"رح يكون في جدل حول استخدام التكنولوجيا في المدارس والجامعات، وممكن تنكشف حالات غش وتلاعب بالشهادات والأبحاث، ورح يصير في تشكيك بطرق التقييم والتعليم التقليدية.",
-"رح نشهد ملفات بيئية خطيرة ترجع إلى الواجهة، مع اتهامات بإخفاء معلومات عن تلوث أو أضرار صناعية. وفي مناطق ممكن يطالب سكانها بتحقيقات ومحاسبة بعد ظهور معلومات جديدة.",
-"رح يكون في توتر حول الأمن الغذائي، وممكن نشهد قرارات بمنع تصدير بعض المواد الأساسية أو فرض قيود على التجارة، وهالشي رح يثير غضب دول تعتمد على الاستيراد.",
-"رح نشهد جدلاً كبيراً حول الخصوصية والهواتف الذكية، وممكن تطلع معلومات عن طرق جديدة لتحليل سلوك المستخدمين والتنبؤ بتحركاتهم واهتماماتهم، من دون ما يكونوا واعيين بحجم البيانات اللي عم يشاركوها.",
-"رح يكون في ملف قضائي دولي يثير انقساماً واسعاً، لأنو رح تتعارض فيه مصالح الدول مع حقوق الأفراد، ورح نشهد نقاشات حادة حول المحاسبة والعدالة وتطبيق القوانين على الجميع.",
-"رح نشهد أزمة ثقة بالأنظمة المالية الرقمية، وممكن يصير في نقاش كبير حول تجميد الحسابات والرقابة على التحويلات، وحدود سيطرة المؤسسات على أموال الأفراد.",
-"رح يكون في جدل عالمي حول الأبحاث العلمية والتجارب الجديدة، خصوصاً بالجينات والبيانات البيولوجية، ورح تنطرح أسئلة عن الخط الأحمر بين التقدم العلمي والتدخل بحياة الإنسان.",
-"رح نشهد أحداث مناخية قاسية، وفي مناطق رح تواجه فيضانات وحرائق وموجات حرّ غير اعتيادية، ورح ترجع الاتهامات بالتقصير والإهمال إلى الواجهة بعد كل كارثة.",
-"ورح يكون في صراع كبير حول مستقبل الطاقة النووية، بين جهات بتعتبرها ضرورة اقتصادية وجهات بتخاف من مخاطرها، ورح يرجع ملف السلامة والتخزين والنفايات النووية إلى دائرة الجدل.",
-"رح نشهد مفاجآت بعالم المال والأعمال، وممكن أسماء تجارية كبيرة تواجه تغييرات جذرية أو خسائر أو إعادة هيكلة، ورح يكون في كلام عن نهاية نماذج اقتصادية كانت مسيطرة لسنوات.",
-"رح يكون في ملف متعلق بالهجرة الرقمية والهوية الإلكترونية، وممكن نشهد نقاشات حول ربط الخدمات الأساسية بالأنظمة الرقمية، ومخاوف من استبعاد أشخاص ما عندهم القدرة أو الوسائل لاستخدامها.",
-"رح نشهد قضية عالمية بتتعلق بالتلاعب بالرأي العام، ورح يصير في اتهامات باستخدام حملات منظمة وحسابات وهمية للتأثير على النقاشات العامة، وهالشي رح يفتح مواجهة حول مصداقية المنصات.",
-"ورح يكون في سؤال رح يرافق العالم طول السنة: مين عم يقول الحقيقة؟ ومين عم يخفي المعلومات؟ ومين عنده مصلحة إنو الناس تصدّق رواية معيّنة؟",
-"والأخطر إنو سنة ٢٠٢٧ ممكن تكون سنة سقوط الأقنعة، مش بالضرورة سقوط أشخاص، بل سقوط صورة كاملة عن مؤسسات وشركات وأنظمة كان العالم يتعامل معها على أساس إنو ما فيها خلل."
-]
+lead2:"ملفات دولية وتسريبات وصراعات مصالح وتحولات اقتصادية وتقنية تضع الثقة والحقيقة تحت الاختبار.",
+closingTitle:"الحقيقة تبقى أهم من التوقع",
+closingText:"تابعوا الملفات، دققوا بالمعلومات، ولا تعتبروا أي توقع خبراً مؤكداً.",
+footer:"توقعات إلياس الشخصية • 2027"
 },
 en:{
-main:"Elias's Personal Predictions for 2027",
-sub:"A year of cyberattacks, electricity crises, banking disruptions, scandals and shocks",
-notice:"These are Elias's personal predictions for 2027.",
-index:"Predictions Index",
-link1:"Cyberattacks, electricity and banking crises",
-link2:"Scandals, shocks and shifts in the balance of power",
-footer:"Elias's Personal Predictions for 2027",
-title1:"2027… A Year of Cyberattacks, Electricity Crises and Banking Disruptions",
-title2:"2027 Predictions – A Year of Scandals, Shocks and Shifts in the Balance of Power",
-a1:[
-"In 2027, we see the world facing electronic and technological events that affect people's lives and the work of institutions and companies. We hear about breaches of information systems, digital service disruptions, power outages in major cities, and problems affecting banks, telecommunications companies and data centres.",
-"In Germany, we see a widespread power outage in Berlin, affecting transport, lighting and some public services. We hear about investigations following a major technical failure in electricity management systems. In Frankfurt, we see disruptions to services at several financial institutions and delays in some electronic banking operations.",
-"In France, we see a cyber incident affecting the services of a government institution, prompting heightened alert among technical teams. We hear about digital platforms being unavailable for a period and security systems being reviewed at public institutions and private companies. In Paris, we see power cuts in different neighbourhoods, affecting metro services and some commercial activity.",
-"In Britain, we hear about a major electronic failure affecting banking services. Some customers have difficulty accessing their accounts or making transfers. Banks announce temporary delays to digital services, putting pressure on customer service centres. In London, financial companies review their security systems and backup arrangements.",
-"In the United States, we see a cyber breach in this outlook affecting the data of a major company based in New York. Some digital services are suspended and a broad internal review of the systems begins. In Washington, we see meetings between government officials and technology company representatives to discuss data protection and digital infrastructure.",
-"In California, we see a major technology company facing a service disruption, affecting applications and platforms used by millions of people. We hear about delays in releasing updates and new services, and considerable pressure on technical support teams.",
-"In Canada, we see a telecommunications systems failure in Toronto, affecting internet and phone services in some areas. We hear about a security review of telecommunications companies' systems and emergency meetings between officials and private companies.",
-"In Italy, we see a power outage in Milan, affecting shops, offices and some transport services. We hear about a technical failure at an electricity distribution centre, followed by the gradual restoration of service. In Rome, we see disruptions to electronic services belonging to public institutions.",
-"In Spain, we see a widespread problem with electronic payment services in Madrid and Barcelona. Customers have difficulty using bank cards in some shops. We hear about a temporary interruption to services at several banks and extensive technical reviews.",
-"In Switzerland, we see banking service disruptions in Zurich, affecting some electronic transfers. We hear about reviews of digital security systems at financial institutions and increased security measures inside data centres.",
-"In the Netherlands, we see a technical problem at a major data centre in Amsterdam, affecting several websites and applications. Companies announce temporary service interruptions, while technical support teams work urgently to restore systems.",
-"In Japan, we see a cyber breach affecting a major industrial company in Tokyo, with some digital administrative services stopping. We hear about technical investigations and reviews of information security systems. In Osaka, we see power outages in residential and commercial areas following a technical network failure.",
-"In South Korea, we see a major problem with a telecommunications company's services in Seoul. Users experience interruptions to internet and phone services. We hear about emergency meetings between the company and official bodies, followed by a comprehensive review of operating and security systems.",
-"In China, we see a technical failure affecting digital services in Shanghai, disrupting electronic payments in some commercial areas. Companies temporarily suspend services and introduce additional measures to protect users' data.",
-"In India, we see power outages in parts of New Delhi, affecting offices, shops and transport. We hear about a widespread technical failure in energy management systems, followed by the gradual restart of the network. In Mumbai, we see pressure on electronic banking services after a technical problem affects several institutions.",
-"In the UAE, we see disruptions to digital and financial services in Dubai, and hear about security reviews of systems at several companies. Financial institutions and technology companies hold meetings to monitor the situation. In Abu Dhabi, we see stronger protection measures for data centres and digital government services.",
-"In Saudi Arabia, we see a technical failure affecting electronic services in Riyadh, delaying some digital transactions. Companies announce emergency maintenance of their systems and a review of technical infrastructure.",
-"In Qatar, some electronic services in Doha are temporarily unavailable, affecting payments and digital bookings. We hear about technical teams being placed on alert at various institutions and companies, followed by reviews to ensure data integrity.",
-"In Turkey, we see power outages in parts of Istanbul, affecting metro services and shopping centres. We hear about a failure in the network's control systems and a broad technical review. In Ankara, we see investigations following an electronic problem affecting a public institution's services.",
-"In Egypt, we see disruptions to electronic payment services in Cairo. Some customers have difficulty using banking applications. Banks conduct technical reviews, and some transactions and transfers are delayed.",
-"In Lebanon, we see a major problem with internet and telecommunications services, affecting electronic transactions and banking services. We hear about power cuts in parts of Beirut and Mount Lebanon, putting pressure on generators and alternative services. At the same time, financial institutions announce maintenance and updates to their digital systems.",
-"Financial markets will also have a major place in this year's predictions.",
-"In New York, we see sudden disruption to market trading following a technical failure at a major financial platform. Some data updates are delayed, creating uncertainty among investors and companies. The institutions concerned issue explanatory statements about the nature of the failure.",
-"In London, financial companies face technical difficulties with trading services, and some electronic transactions are delayed. In Frankfurt, we see reviews of the systems of several financial institutions following problems with digital services.",
-"In Tokyo, listed companies announce reviews of their information systems following a cyber incident, affecting internal operations at some institutions. In Hong Kong, we hear about disruption to a financial platform's services and additional measures to verify data integrity.",
-"In the corporate sector, we see global companies facing a difficult year technologically and operationally. We hear about service interruptions, delayed product launches and the temporary closure of some branches following electronic failures.",
-"We see major technology companies such as Microsoft, Google and Amazon in a global environment placing greater emphasis on protecting cloud services and data centres. Technical reviews and security updates take place, and the continuity of digital services becomes increasingly important for companies and institutions.",
-"We also see telecommunications companies under pressure because of network failures, airlines affected by booking systems, and commercial institutions experiencing problems with payment and billing systems.",
-"As for banks, we see greater attention to the security of accounts and electronic transfers. We hear about digital fraud attempts and hypothetical breaches of financial institutions' systems, followed by customer warnings and updates to banking applications.",
-"In several cities, customers experience delays in banking services, transfers are postponed for short periods, and banks issue statements explaining the causes of the disruptions.",
-"By the end of 2027, we see that the world has become more connected to digital systems. Any major failure at a company, bank or electricity network quickly affects millions of people. We hear about emergency meetings, technical investigations, security updates and new measures to protect information and services.",
-"This is a year in which technology is under scrutiny, while banks, companies and data centres face major challenges in this dramatic outlook."
-],
-a2:[
-"2027 will be a year full of surprises. Files will be opened in ways that create major headlines, and subjects that were once forbidden to discuss will become public conversation. We will witness events that make the world question what it once believed, with more questions than answers.",
-"There will be a major international scandal connected to secret agreements and shared interests between parties that appeared to the world to be in conflict. The surprise will be that parties previously considered beyond suspicion may be mentioned in the case.",
-"We will witness embarrassing leaks involving influential figures, with recordings and documents causing controversy. But not everything that circulates will be true, and a major struggle will emerge to establish the facts and expose fabrications.",
-"One country will face major economic and political pressure. We will witness unexpected decisions that change people's calculations, and we may see widespread protests over rising prices and declining purchasing power.",
-"The issue of smuggled money and suspicious deals will be reopened. We will witness mutual accusations between figures who once shared powerful interests. Some files may reach the courts and become matters of public debate.",
-"There will be global controversy surrounding technology companies, especially following the exposure of new methods of collecting people's data and monitoring their activities. A serious question will be raised: has humanity become more exposed than it realises?",
-"We will witness a crisis of confidence in the media. Fabricated videos and audio recordings may spread in highly convincing forms, creating political and social disputes before their authenticity is exposed.",
-"There will be a major struggle over artificial intelligence, not only over who develops it, but over who owns the information and who can control decisions affecting the lives of millions.",
-"We will witness tensions between countries over oil, gas and maritime routes. Shipping and trade movements may become instruments of pressure, affecting fuel prices and essential goods.",
-"There will be a sensitive international issue related to wars and arms supplies. Questions will be raised about deals, equipment and technologies reaching parties that were not supposed to receive them. This issue may embarrass more than one side.",
-"We will witness a major crisis surrounding freedom of expression. Some countries may impose new restrictions on the internet and digital platforms in the name of security and fighting false news. These decisions will open intense debate about censorship and the limits of freedom.",
-"Social divisions over migration, identity and rights will deepen. We will witness protests and political confrontations over new decisions, particularly when economic fears overlap with social differences.",
-"A sensitive debate will emerge over natural resources and who has the right to benefit from them, especially water, minerals and energy. We will witness disputes between countries and local communities over major investment projects.",
-"A financial crisis may expose weaknesses in institutions once considered strong. We will see questions about debt, deposits and investments, as well as fears about the impact of any financial collapse on people's lives.",
-"There will be a scandal connected to the world of celebrities, not only involving personal matters but also potentially financial contracts, commercial interests or paid media campaigns. Audiences will be divided between those demanding accountability and those who see the matter as an attack.",
-"We will witness a confrontation between giant companies and governments. The issue will go beyond commercial competition to the question of who has greater power: the state or the company controlling services used by millions of people.",
-"There will be debate about the use of technology in schools and universities. Cases of cheating and manipulation of certificates and research may be exposed, creating doubts about traditional methods of assessment and education.",
-"We will witness serious environmental issues returning to the forefront, accompanied by accusations of concealing information about pollution or industrial damage. Residents in some areas will demand investigations and accountability after new information emerges.",
-"There will be tension over food security. Decisions may be made to ban exports of certain essential goods or impose trade restrictions, angering countries that depend on imports.",
-"We will witness major debate about privacy and smartphones. Information may emerge about new methods of analysing user behaviour and predicting their movements and interests, without users being aware of the extent of the data they share.",
-"There will be an international legal case that creates widespread division because national interests will conflict with individual rights. We will witness heated discussions about accountability, justice and the equal application of the law.",
-"We will witness a crisis of confidence in digital financial systems. There may be major debate about freezing accounts, monitoring transfers and the limits of institutions' control over individuals' money.",
-"There will be global debate about scientific research and new experiments, especially in genetics and biological data. Questions will be raised about the boundary between scientific progress and intervention in human life.",
-"We will witness severe climate events. Some regions will face floods, fires and unusual heatwaves, and accusations of negligence and failure will return to the forefront after each disaster.",
-"There will be a major struggle over the future of nuclear energy, between those who consider it an economic necessity and those who fear its risks. Safety, storage and nuclear waste will once again become subjects of debate.",
-"We will witness surprises in business and finance. Major commercial names may face fundamental changes, losses or restructuring, and there will be talk about the end of economic models that dominated for years.",
-"There will be an issue related to digital migration and electronic identity. We may see debates about connecting essential services to digital systems and fears that people without the ability or resources to use them will be excluded.",
-"We will witness a global case involving the manipulation of public opinion. Accusations will emerge about organised campaigns and fake accounts influencing public debate, opening a confrontation over the credibility of platforms.",
-"One question will follow the world throughout the year: who is telling the truth? Who is hiding information? And who benefits from making people believe a particular version of events?",
-"The most striking aspect is that 2027 may become a year in which masks fall—not necessarily the fall of individuals, but the collapse of an entire image of institutions, companies and systems that the world had treated as if they were free of flaws."
-]
+introTitle:"Elias's Personal Predictions for 2027",
+introText:"Welcome to a space exploring the year ahead, with a focus on international developments and the technological, economic and political issues to watch in 2027.",
+enter:"Enter Website",
+introNote:"These are Elias's personal predictions. They are not confirmed information or a guarantee that any event will occur.",
+discover:"Discover the 2027 Predictions",
+title1:"2027: Cyber Incidents, Power Disruptions and Banking Turmoil",
+lead1:"Digital systems, information security, energy and banking will attract global attention.",
+title2:"2027 Predictions: A Year of Scandals, Shocks and Shifting Power",
+lead2:"International revelations, competing interests and economic and technological change will put trust and truth to the test.",
+closingTitle:"Truth Matters More Than Prediction",
+closingText:"Follow developments, verify information and do not treat predictions as confirmed news.",
+footer:"Elias's Personal Predictions • 2027"
 },
 de:{
-main:"Elias' persönliche Vorhersagen für 2027",
-sub:"Ein Jahr der Cyberangriffe, Stromkrisen, Bankenstörungen, Skandale und Erschütterungen",
-notice:"Dies sind Elias' persönliche Vorhersagen für 2027.",
-index:"Inhaltsverzeichnis",
-link1:"Cyberangriffe, Stromkrisen und Banken",
-link2:"Skandale, Erschütterungen und Verschiebungen der Machtverhältnisse",
-footer:"Elias' persönliche Vorhersagen für 2027",
-title1:"2027 … Ein Jahr der Cyberangriffe, Stromkrisen und Bankenstörungen",
-title2:"Vorhersagen 2027 – Ein Jahr der Skandale, Erschütterungen und Verschiebungen der Machtverhältnisse",
-a1:[
-"Im Jahr 2027 sehen wir eine Welt, die mit elektronischen und technologischen Ereignissen konfrontiert ist, welche das Leben der Menschen sowie die Arbeit von Institutionen und Unternehmen beeinflussen. Wir hören von Angriffen auf Informationssysteme, Ausfällen digitaler Dienste, Stromausfällen in Großstädten und Problemen bei Banken, Telekommunikationsunternehmen und Rechenzentren.",
-"In Deutschland sehen wir einen großflächigen Stromausfall in Berlin, der den Verkehr, die Beleuchtung und einige öffentliche Dienstleistungen beeinträchtigt. Nach einem größeren technischen Fehler in den Stromverwaltungssystemen hören wir von Untersuchungen. In Frankfurt sehen wir Störungen bei Dienstleistungen mehrerer Finanzinstitute und Verzögerungen bei einigen elektronischen Bankgeschäften.",
-"In Frankreich sehen wir einen Cybervorfall, der die Dienstleistungen einer staatlichen Einrichtung beeinträchtigt und bei den technischen Teams erhöhte Alarmbereitschaft auslöst. Wir hören von zeitweisen Ausfällen digitaler Plattformen und einer Überprüfung der Sicherheitssysteme öffentlicher Einrichtungen und privater Unternehmen. In Paris sehen wir Stromausfälle in verschiedenen Stadtvierteln, die den U-Bahn-Verkehr und einige Geschäfte beeinträchtigen.",
-"In Großbritannien hören wir von einer größeren elektronischen Störung, die Bankdienstleistungen betrifft. Einige Kunden haben Schwierigkeiten, auf ihre Konten zuzugreifen oder Überweisungen auszuführen. Banken melden vorübergehende Verzögerungen bei digitalen Diensten, wodurch die Kundendienstzentren stärker belastet werden. In London überprüfen Finanzunternehmen ihre Sicherheitssysteme und Datensicherungen.",
-"In den Vereinigten Staaten sehen wir in diesem Ausblick einen Cyberangriff, der Daten eines großen Unternehmens mit Sitz in New York betrifft. Einige digitale Dienste werden ausgesetzt und eine umfassende interne Überprüfung der Systeme beginnt. In Washington sehen wir Treffen zwischen Regierungsvertretern und Technologieunternehmen über Datenschutz und digitale Infrastruktur.",
-"Im Bundesstaat Kalifornien sehen wir ein großes Technologieunternehmen mit einer Dienstleistungsstörung. Anwendungen und Plattformen, die von Millionen Menschen genutzt werden, sind betroffen. Wir hören von Verzögerungen bei Updates und neuen Diensten sowie von erheblichem Druck auf die technischen Supportteams.",
-"In Kanada sehen wir eine Störung der Telekommunikationssysteme in Toronto, die Internet- und Telefondienste in einigen Gebieten beeinträchtigt. Wir hören von einer Sicherheitsüberprüfung der Systeme von Telekommunikationsunternehmen und von Krisentreffen zwischen Verantwortlichen und privaten Unternehmen.",
-"In Italien sehen wir einen Stromausfall in Mailand, der Geschäfte, Büros und einige Verkehrsmittel beeinträchtigt. Wir hören von einem technischen Fehler in einem Stromverteilungszentrum; anschließend wird die Versorgung schrittweise wiederhergestellt. In Rom sehen wir Störungen bei elektronischen Diensten öffentlicher Einrichtungen.",
-"In Spanien sehen wir ein weitreichendes Problem mit elektronischen Zahlungsdiensten in Madrid und Barcelona. Kunden haben in einigen Geschäften Schwierigkeiten, Bankkarten zu verwenden. Wir hören von vorübergehenden Unterbrechungen bei mehreren Banken und umfangreichen technischen Überprüfungen.",
-"In der Schweiz sehen wir Störungen bei Bankdienstleistungen in Zürich, die einige elektronische Überweisungen betreffen. Wir hören von Überprüfungen digitaler Sicherheitssysteme bei Finanzinstituten und verstärkten Sicherheitsmaßnahmen in Rechenzentren.",
-"In den Niederlanden sehen wir ein technisches Problem in einem großen Rechenzentrum in Amsterdam, das mehrere Websites und Anwendungen beeinträchtigt. Unternehmen melden vorübergehende Dienstunterbrechungen, während technische Supportteams unter Hochdruck an der Wiederherstellung der Systeme arbeiten.",
-"In Japan sehen wir einen Cyberangriff, der ein großes Industrieunternehmen in Tokio betrifft. Einige digitale Verwaltungsdienste fallen aus. Wir hören von technischen Untersuchungen und einer Überprüfung der Informationssicherheit. In Osaka sehen wir Stromausfälle in Wohn- und Geschäftsgebieten nach einer technischen Störung des Netzes.",
-"In Südkorea sehen wir ein großes Problem bei den Diensten eines Telekommunikationsunternehmens in Seoul. Nutzer erleben Unterbrechungen bei Internet- und Telefondiensten. Wir hören von Krisentreffen zwischen dem Unternehmen und den zuständigen Behörden sowie von einer umfassenden Überprüfung der Betriebs- und Sicherheitssysteme.",
-"In China sehen wir eine technische Störung, die digitale Dienste in Shanghai beeinträchtigt und elektronische Zahlungen in einigen Geschäftsvierteln unterbricht. Unternehmen setzen Dienste vorübergehend aus und führen zusätzliche Maßnahmen zum Schutz der Nutzerdaten ein.",
-"In Indien sehen wir Stromausfälle in Teilen von Neu-Delhi, die Büros, Geschäfte und den Verkehr beeinträchtigen. Wir hören von einer umfassenden technischen Störung der Energiemanagementsysteme und einem schrittweisen Neustart des Netzes. In Mumbai sehen wir eine Belastung der elektronischen Bankdienste, nachdem ein technisches Problem mehrere Institutionen betrifft.",
-"In den Vereinigten Arabischen Emiraten sehen wir Störungen digitaler und finanzieller Dienste in Dubai und hören von Sicherheitsüberprüfungen der Systeme mehrerer Unternehmen. Finanzinstitute und Technologieunternehmen treffen sich, um die Lage zu verfolgen. In Abu Dhabi sehen wir verstärkte Schutzmaßnahmen für Rechenzentren und digitale Behördendienste.",
-"In Saudi-Arabien sehen wir eine technische Störung, die elektronische Dienste in Riad beeinträchtigt und einige digitale Vorgänge verzögert. Unternehmen kündigen dringende Wartungsarbeiten an ihren Systemen und eine Überprüfung der technischen Infrastruktur an.",
-"In Katar sind einige elektronische Dienste in Doha vorübergehend nicht verfügbar. Dadurch werden Zahlungen und digitale Buchungen beeinträchtigt. Wir hören von erhöhter technischer Bereitschaft in verschiedenen Institutionen und Unternehmen sowie von Überprüfungen zur Sicherstellung der Datenintegrität.",
-"In der Türkei sehen wir Stromausfälle in Teilen Istanbuls, die den U-Bahn-Verkehr und Einkaufszentren beeinträchtigen. Wir hören von einer Störung der Netzsteuerung und einer umfassenden technischen Überprüfung. In Ankara sehen wir Untersuchungen nach einem elektronischen Problem, das die Dienste einer öffentlichen Einrichtung betrifft.",
-"In Ägypten sehen wir Störungen bei elektronischen Zahlungsdiensten in Kairo. Einige Kunden haben Schwierigkeiten mit Banking-Apps. Banken führen technische Überprüfungen durch, und einige Transaktionen und Überweisungen verzögern sich.",
-"Im Libanon sehen wir ein großes Problem bei Internet- und Telekommunikationsdiensten, das elektronische Transaktionen und Bankdienstleistungen beeinträchtigt. Wir hören von Stromausfällen in Teilen Beiruts und des Libanongebirges, wodurch Generatoren und alternative Dienste stärker beansprucht werden. Gleichzeitig kündigen Finanzinstitute Wartungsarbeiten und Aktualisierungen ihrer digitalen Systeme an.",
-"Auch die Finanzmärkte werden in den diesjährigen Vorhersagen eine große Rolle spielen.",
-"In New York sehen wir eine plötzliche Störung des Börsenhandels nach einem technischen Fehler auf einer großen Finanzplattform. Einige Datenaktualisierungen verzögern sich, und Anleger sowie Unternehmen geraten in eine Phase der Unsicherheit. Die zuständigen Institutionen veröffentlichen Erklärungen zur Art der Störung.",
-"In London haben Finanzunternehmen technische Schwierigkeiten mit Handelsdiensten, und einige elektronische Transaktionen verzögern sich. In Frankfurt sehen wir Überprüfungen der Systeme mehrerer Finanzinstitute nach Problemen mit digitalen Diensten.",
-"In Tokio kündigen börsennotierte Unternehmen nach einem Cybervorfall Überprüfungen ihrer Informationssysteme an. Interne Abläufe einiger Institutionen sind betroffen. In Hongkong hören wir von Störungen bei den Diensten einer Finanzplattform und zusätzlichen Maßnahmen zur Überprüfung der Datenintegrität.",
-"Im Unternehmenssektor sehen wir weltweit tätige Unternehmen, die technologisch und betrieblich ein schwieriges Jahr erleben. Wir hören von Dienstunterbrechungen, verschobenen Produkteinführungen und der vorübergehenden Schließung einiger Filialen nach elektronischen Störungen.",
-"Wir sehen große Technologieunternehmen wie Microsoft, Google und Amazon in einem globalen Umfeld, in dem der Schutz von Cloud-Diensten und Rechenzentren stärker in den Mittelpunkt rückt. Technische Überprüfungen und Sicherheitsupdates finden statt, und die Kontinuität digitaler Dienste gewinnt für Unternehmen und Institutionen an Bedeutung.",
-"Wir sehen außerdem Telekommunikationsunternehmen, die wegen Netzstörungen unter Druck stehen, Fluggesellschaften, deren Buchungssysteme beeinträchtigt werden, sowie Handelsunternehmen mit Problemen bei Zahlungs- und Rechnungssystemen.",
-"Bei den Banken sehen wir eine stärkere Aufmerksamkeit für die Sicherheit von Konten und elektronischen Überweisungen. Wir hören von digitalen Betrugsversuchen und hypothetischen Angriffen auf die Systeme von Finanzinstituten. Darauf folgen Warnkampagnen für Kunden und Aktualisierungen der Banking-Apps.",
-"In mehreren Städten erleben Kunden Verzögerungen bei Bankdienstleistungen, Überweisungen werden kurzfristig verschoben und Banken veröffentlichen Erklärungen zu den Ursachen der Störungen.",
-"Ende 2027 sehen wir, dass die Welt noch stärker mit digitalen Systemen verbunden ist. Jede größere Störung bei einem Unternehmen, einer Bank oder einem Stromnetz wirkt sich schnell auf Millionen Menschen aus. Wir hören von Krisentreffen, technischen Untersuchungen, Sicherheitsupdates und neuen Maßnahmen zum Schutz von Informationen und Dienstleistungen.",
-"Dies ist ein Jahr, in dem die Technologie besonders genau beobachtet wird und Banken, Unternehmen und Rechenzentren in diesem dramatischen Ausblick vor großen Herausforderungen stehen."
-],
-a2:[
-"Das Jahr 2027 wird voller Überraschungen sein. Akten und Themen werden auf eine Weise geöffnet, die großes Aufsehen erregt, und Dinge, über die früher nicht gesprochen werden durfte, werden zum Gesprächsthema. Wir werden Ereignisse erleben, die die Welt an allem zweifeln lassen, was sie bisher geglaubt hat. Die Fragen werden zahlreicher sein als die Antworten.",
-"Es wird einen großen internationalen Skandal geben, der mit geheimen Vereinbarungen und gemeinsamen Interessen zwischen Parteien verbunden ist, die sich der Welt gegenüber als Gegner dargestellt haben. Die Überraschung wird sein, dass auch zuvor unverdächtige Kreise in diesem Fall erwähnt werden könnten.",
-"Wir werden peinliche Enthüllungen über einflussreiche Persönlichkeiten erleben. Aufnahmen und Dokumente werden für Unruhe sorgen. Doch nicht alles, was verbreitet wird, wird wahr sein. Es wird einen großen Kampf darum geben, die Wahrheit festzustellen und Fälschungen aufzudecken.",
-"Ein Land wird unter erheblichen wirtschaftlichen und politischen Druck geraten. Wir werden überraschende Entscheidungen erleben, die die Berechnungen der Menschen verändern, und möglicherweise breite Proteste wegen steigender Preise und sinkender Kaufkraft sehen.",
-"Die Frage nach verschobenem Geld und verdächtigen Geschäften wird erneut aufgerollt. Wir werden gegenseitige Anschuldigungen zwischen Persönlichkeiten erleben, die früher starke gemeinsame Interessen hatten. Einige Akten könnten vor Gericht gelangen und zu öffentlichen Debatten werden.",
-"Es wird eine weltweite Kontroverse um Technologieunternehmen geben, insbesondere nach der Aufdeckung neuer Methoden zur Sammlung persönlicher Daten und zur Überwachung des Nutzerverhaltens. Eine ernste Frage wird gestellt: Ist der Mensch stärker durchschaubar geworden, als er denkt?",
-"Wir werden eine Vertrauenskrise gegenüber den Medien erleben. Professionell gefälschte Videos und Tonaufnahmen könnten verbreitet werden und politische sowie gesellschaftliche Konflikte auslösen, bevor ihre Echtheit geklärt ist.",
-"Es wird einen großen Wettbewerb um künstliche Intelligenz geben. Dabei geht es nicht nur darum, wer sie entwickelt, sondern auch darum, wem die Informationen gehören und wer Entscheidungen kontrollieren kann, die das Leben von Millionen Menschen beeinflussen.",
-"Wir werden Spannungen zwischen Staaten wegen Öl, Gas und Seewegen erleben. Schiffsverkehr und Handel könnten zu Druckmitteln werden und sich auf die Preise für Kraftstoff und grundlegende Waren auswirken.",
-"Es wird ein sensibles internationales Thema im Zusammenhang mit Kriegen und Rüstung geben. Fragen zu Geschäften, Ausrüstung und Technologien werden aufkommen, die Parteien erreicht haben, für die sie nicht bestimmt waren. Dieses Thema könnte mehrere Seiten in Verlegenheit bringen.",
-"Wir werden eine große Krise rund um die Meinungsfreiheit erleben. Einige Staaten könnten neue Einschränkungen für das Internet und digitale Plattformen einführen, angeblich zum Schutz der Sicherheit und zur Bekämpfung falscher Nachrichten. Diese Entscheidungen werden jedoch eine heftige Debatte über Zensur und die Grenzen der Freiheit auslösen.",
-"Die gesellschaftliche Spaltung bei den Themen Migration, Identität und Rechte wird größer. Wir werden Proteste und politische Auseinandersetzungen wegen neuer Entscheidungen erleben, besonders wenn wirtschaftliche Sorgen und gesellschaftliche Unterschiede aufeinandertreffen.",
-"Eine sensible Debatte über natürliche Ressourcen wird entstehen: Wer hat das Recht, von ihnen zu profitieren, insbesondere bei Wasser, Mineralien und Energie? Wir werden Konflikte zwischen Staaten und lokalen Gemeinschaften wegen großer Investitionsprojekte erleben.",
-"Eine Finanzkrise könnte die Schwächen von Institutionen offenlegen, die bisher als stark galten. Wir werden Fragen zu Schulden, Einlagen und Investitionen erleben sowie Sorgen über die Auswirkungen eines möglichen Finanzkollapses auf das Leben der Menschen.",
-"Es wird einen Skandal aus der Welt der Prominenten geben, der nicht nur persönliche Angelegenheiten betrifft, sondern auch mit Finanzverträgen, geschäftlichen Interessen oder bezahlten Medienkampagnen verbunden sein könnte. Das Publikum wird gespalten sein: Ein Teil fordert Rechenschaft, ein anderer sieht darin einen gezielten Angriff.",
-"Wir werden eine Konfrontation zwischen großen Konzernen und Regierungen erleben. Es wird nicht mehr nur um Wettbewerb gehen, sondern um die Frage, wer mehr Macht besitzt: der Staat oder das Unternehmen, das Dienstleistungen kontrolliert, die Millionen Menschen nutzen.",
-"Es wird eine Debatte über den Einsatz von Technologie an Schulen und Universitäten geben. Fälle von Betrug und Manipulation bei Zeugnissen und Forschung könnten aufgedeckt werden und Zweifel an traditionellen Bewertungs- und Lehrmethoden auslösen.",
-"Wir werden erleben, dass ernste Umweltthemen wieder in den Mittelpunkt rücken, begleitet von Vorwürfen, Informationen über Verschmutzung oder industrielle Schäden verborgen zu haben. Bewohner einiger Regionen werden nach neuen Enthüllungen Untersuchungen und Rechenschaft verlangen.",
-"Es wird Spannungen bei der Ernährungssicherheit geben. Entscheidungen über Exportverbote für bestimmte Grundgüter oder Handelsbeschränkungen könnten Länder verärgern, die von Importen abhängig sind.",
-"Wir werden eine große Debatte über Privatsphäre und Smartphones erleben. Informationen über neue Methoden zur Analyse des Nutzerverhaltens und zur Vorhersage von Bewegungen und Interessen könnten auftauchen, ohne dass den Nutzern das Ausmaß der von ihnen geteilten Daten bewusst ist.",
-"Es wird einen internationalen Gerichtsfall geben, der eine breite Spaltung auslöst, weil staatliche Interessen mit den Rechten Einzelner kollidieren. Wir werden heftige Diskussionen über Rechenschaft, Gerechtigkeit und die Anwendung der Gesetze auf alle erleben.",
-"Wir werden eine Vertrauenskrise bei digitalen Finanzsystemen erleben. Es könnte eine große Debatte über Kontensperrungen, die Überwachung von Überweisungen und die Grenzen der Kontrolle von Institutionen über das Geld Einzelner entstehen.",
-"Es wird eine weltweite Debatte über wissenschaftliche Forschung und neue Experimente geben, besonders in den Bereichen Genetik und biologische Daten. Fragen nach der Grenze zwischen wissenschaftlichem Fortschritt und Eingriffen in das menschliche Leben werden gestellt.",
-"Wir werden extreme Klimaereignisse erleben. Einige Regionen werden mit Überschwemmungen, Bränden und ungewöhnlichen Hitzewellen konfrontiert sein. Nach jeder Katastrophe werden Vorwürfe der Nachlässigkeit und des Versagens wieder in den Vordergrund rücken.",
-"Es wird einen großen Streit über die Zukunft der Kernenergie geben: zwischen denen, die sie als wirtschaftliche Notwendigkeit betrachten, und denen, die ihre Risiken fürchten. Sicherheit, Lagerung und Atommüll werden erneut Gegenstand der Debatte sein.",
-"Wir werden Überraschungen in der Geschäftswelt und im Finanzsektor erleben. Große Markennamen könnten grundlegende Veränderungen, Verluste oder Umstrukturierungen durchlaufen. Es wird von einem Ende wirtschaftlicher Modelle gesprochen werden, die jahrelang vorherrschend waren.",
-"Es wird ein Thema im Zusammenhang mit digitaler Migration und elektronischer Identität geben. Wir könnten Debatten darüber erleben, grundlegende Dienstleistungen an digitale Systeme zu koppeln, sowie Sorgen über den Ausschluss von Menschen, denen die Möglichkeiten oder Mittel zur Nutzung fehlen.",
-"Wir werden einen weltweiten Fall erleben, der die Manipulation der öffentlichen Meinung betrifft. Es wird Vorwürfe über organisierte Kampagnen und gefälschte Konten geben, die öffentliche Diskussionen beeinflussen. Dies wird eine Auseinandersetzung über die Glaubwürdigkeit der Plattformen auslösen.",
-"Eine Frage wird die Welt das ganze Jahr begleiten: Wer sagt die Wahrheit? Wer verbirgt Informationen? Und wer hat ein Interesse daran, dass die Menschen einer bestimmten Darstellung glauben?",
-"Das Auffälligste daran ist, dass 2027 zu einem Jahr des Fallens von Masken werden könnte. Nicht unbedingt Menschen werden fallen, sondern das gesamte Bild von Institutionen, Unternehmen und Systemen, die die Welt bisher für fehlerfrei gehalten hat."
-]
+introTitle:"Elias' persönliche Vorhersagen für 2027",
+introText:"Willkommen zu einem Ausblick auf das kommende Jahr mit Schwerpunkt auf internationalen Entwicklungen sowie wichtigen technologischen, wirtschaftlichen und politischen Themen des Jahres 2027.",
+enter:"Website betreten",
+introNote:"Dies sind Elias' persönliche Vorhersagen. Sie stellen keine bestätigten Informationen und keine Garantie für das Eintreten der Ereignisse dar.",
+discover:"Die Vorhersagen für 2027 entdecken",
+title1:"2027: Cybervorfälle, Stromausfälle und Unruhe im Bankensektor",
+lead1:"Digitale Systeme, Informationssicherheit, Energie und Banken werden weltweit im Fokus stehen.",
+title2:"Vorhersagen 2027: Ein Jahr der Skandale, Schocks und Machtverschiebungen",
+lead2:"Internationale Enthüllungen, Interessenkonflikte sowie wirtschaftliche und technologische Veränderungen stellen Vertrauen und Wahrheit auf die Probe.",
+closingTitle:"Wahrheit ist wichtiger als Vorhersagen",
+closingText:"Verfolgen Sie die Entwicklungen, prüfen Sie Informationen und betrachten Sie Vorhersagen nicht als bestätigte Nachrichten.",
+footer:"Elias' persönliche Vorhersagen • 2027"
 }
 };
 
-function render(){
- const d=data[document.documentElement.lang]||data.ar;
- document.getElementById("mainTitle").textContent=d.main;
- document.getElementById("subtitle").textContent=d.sub;
- document.getElementById("notice").textContent=d.notice;
- document.getElementById("indexTitle").textContent=d.index;
- document.getElementById("link1").textContent=d.link1;
- document.getElementById("link2").textContent=d.link2;
- document.getElementById("footerText").textContent=d.footer;
- document.getElementById("title1").textContent=d.title1;
- document.getElementById("title2").textContent=d.title2;
- document.getElementById("content1").innerHTML=d.a1.map((p,i)=>
-   `<p class="${i===0?'lead':''}"></p>`).join("");
- document.querySelectorAll("#content1 p").forEach((el,i)=>el.textContent=d.a1[i]);
- document.getElementById("content2").innerHTML=d.a2.map((p,i)=>
-   `<p class="${i===0?'lead':''}"></p>`).join("");
- document.querySelectorAll("#content2 p").forEach((el,i)=>el.textContent=d.a2[i]);
+function language(lang){
+const t=translations[lang];
+root.querySelectorAll('[data-i18n]').forEach(el=>{
+const key=el.dataset.i18n;
+if(t[key])el.textContent=t[key];
+});
+root.querySelectorAll('[data-lang-content]').forEach(el=>{
+el.classList.toggle('hidden',el.dataset.langContent!==lang);
+});
+root.querySelectorAll('.langbar button').forEach(b=>{
+b.classList.toggle('active',b.dataset.lang===lang);
+});
+root.dir=lang==='ar'?'rtl':'ltr';
+root.style.fontFamily=lang==='ar'?"'Cairo',sans-serif":"'Montserrat',sans-serif";
 }
-function setLanguage(lang,button){
- document.documentElement.lang=lang;
- document.documentElement.dir=lang==="ar"?"rtl":"ltr";
- document.querySelectorAll(".languages button").forEach(b=>b.classList.remove("active"));
- button.classList.add("active");
- render();
+
+root.querySelectorAll('.langbar button').forEach(b=>{
+b.addEventListener('click',()=>language(b.dataset.lang));
+});
+
+let n=20;
+const timer=root.querySelector('#timer');
+const enter=root.querySelector('#enter');
+const interval=setInterval(()=>{
+n--;
+timer.textContent=n;
+if(n<=0){
+clearInterval(interval);
+timer.textContent='✓';
+enter.disabled=false;
 }
-render();
+},1000);
+
+enter.addEventListener('click',()=>{
+root.querySelector('#discover').scrollIntoView({behavior:'smooth'});
+});
+root.querySelector('#discover').addEventListener('click',()=>{
+root.querySelector('#article1').scrollIntoView({behavior:'smooth'});
+});
+language('ar');
+})();
 </script>
-</body>
-</html>
 ```
+
