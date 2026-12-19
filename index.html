@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#080914">
-<title>ELIAS SPIRIT | 2027</title>
+<title>ELIAS SPIRIT – 2027</title>
 
 <style>
 *{box-sizing:border-box}
@@ -13,22 +13,27 @@ html{scroll-behavior:smooth}
 body{
  margin:0;
  min-height:100vh;
- color:#f2eff5;
+ color:#f3f0f7;
  background:#080914;
  font-family:Arial,Helvetica,sans-serif;
  line-height:1.9;
 }
 .space{
- position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:-1;
+ position:fixed;
+ inset:0;
+ overflow:hidden;
+ z-index:-1;
+ pointer-events:none;
  background:
- radial-gradient(ellipse at 12% 18%,rgba(99,55,145,.3),transparent 42%),
+ radial-gradient(ellipse at 12% 18%,rgba(99,55,145,.30),transparent 42%),
  radial-gradient(ellipse at 85% 55%,rgba(25,85,120,.23),transparent 45%),
  radial-gradient(ellipse at 45% 95%,rgba(145,91,47,.15),transparent 43%),
  #080914;
 }
 .stars{
- position:absolute;inset:-50%;
- opacity:.75;
+ position:absolute;
+ inset:-50%;
+ opacity:.8;
  background-image:
  radial-gradient(2px 2px at 10% 20%,#fff 98%,transparent),
  radial-gradient(1px 1px at 30% 60%,#e9d8a4 98%,transparent),
@@ -39,114 +44,271 @@ body{
  background-size:290px 260px;
  animation:starMove 100s linear infinite;
 }
-@keyframes starMove{to{transform:translateY(180px)}}
-.nebula{
- position:absolute;width:600px;height:420px;border-radius:50%;
- filter:blur(90px);opacity:.2;background:#67418b;
- left:-300px;top:20%;
+@keyframes starMove{
+ to{transform:translateY(180px)}
 }
-.nebula.two{background:#246d83;left:auto;right:-300px;top:65%}
+.nebula{
+ position:absolute;
+ width:600px;
+ height:420px;
+ border-radius:50%;
+ filter:blur(90px);
+ opacity:.2;
+ background:#67418b;
+ left:-300px;
+ top:20%;
+}
+.nebula.two{
+ background:#246d83;
+ left:auto;
+ right:-300px;
+ top:65%;
+}
 .planet{
- position:absolute;border-radius:50%;
+ position:absolute;
+ border-radius:50%;
  box-shadow:inset -30px -25px 55px #0009,0 0 55px #9a8ac522;
 }
 .planet.one{
- width:180px;height:180px;right:-90px;top:18%;
- background:repeating-linear-gradient(15deg,#765b78 0 9px,#b18a79 10px 15px,#463d60 16px 24px);
+ width:180px;
+ height:180px;
+ right:-90px;
+ top:18%;
+ background:repeating-linear-gradient(
+  15deg,#765b78 0 9px,#b18a79 10px 15px,#463d60 16px 24px
+ );
 }
 .ring{
- position:absolute;width:270px;height:75px;right:-135px;top:calc(18% + 65px);
- border:12px solid #cdae7655;border-radius:50%;transform:rotate(-22deg);
+ position:absolute;
+ width:270px;
+ height:75px;
+ right:-135px;
+ top:calc(18% + 65px);
+ border:12px solid #cdae7655;
+ border-radius:50%;
+ transform:rotate(-22deg);
 }
 .planet.two{
- width:110px;height:110px;left:-55px;top:62%;
+ width:110px;
+ height:110px;
+ left:-55px;
+ top:62%;
  background:radial-gradient(circle at 30% 25%,#d5a77e,#8a554e 45%,#302b4d 80%);
 }
 .planet.three{
- width:75px;height:75px;right:8%;bottom:8%;
+ width:75px;
+ height:75px;
+ right:8%;
+ bottom:8%;
  background:radial-gradient(circle at 30% 25%,#a9c5c6,#466c81 48%,#172b4c 80%);
 }
 header{
- position:sticky;top:0;z-index:10;
- display:flex;align-items:center;justify-content:space-between;
- flex-wrap:wrap;gap:12px;padding:12px 5%;
- background:#070914ed;border-bottom:1px solid #d8b66a44;
+ position:sticky;
+ top:0;
+ z-index:10;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ flex-wrap:wrap;
+ gap:12px;
+ padding:12px 5%;
+ background:#070914ed;
+ border-bottom:1px solid #d8b66a44;
  backdrop-filter:blur(14px);
 }
-.logo{color:#f5df9e;font-weight:bold;letter-spacing:3px;font-size:19px}
-.langbar{display:flex;gap:7px;flex-wrap:wrap}
-.langbar button{
- background:#191b2d;color:#eee;border:1px solid #49465b;
- padding:7px 13px;border-radius:22px;cursor:pointer;
+.logo{
+ color:#f5df9e;
+ font-weight:bold;
+ letter-spacing:3px;
+ font-size:19px;
 }
-.langbar button.active{background:#d8b66a;color:#171321}
-main{width:min(980px,92%);margin:auto}
+.langbar{
+ display:flex;
+ gap:7px;
+ flex-wrap:wrap;
+}
+.langbar button{
+ background:#191b2d;
+ color:#eee;
+ border:1px solid #49465b;
+ padding:7px 13px;
+ border-radius:22px;
+ cursor:pointer;
+}
+.langbar button.active{
+ background:#d8b66a;
+ color:#171321;
+}
+main{
+ width:min(980px,92%);
+ margin:auto;
+}
 .screen{
  min-height:calc(100vh - 65px);
- display:flex;align-items:center;justify-content:center;
+ display:flex;
+ align-items:center;
+ justify-content:center;
  padding:35px 0;
 }
 .panel,.article{
- background:rgba(12,15,31,.91);
- border:1px solid #d8b66a44;border-radius:22px;
- box-shadow:0 20px 70px #0006;backdrop-filter:blur(12px);
+ background:rgba(12,15,31,.93);
+ border:1px solid #d8b66a44;
+ border-radius:22px;
+ box-shadow:0 20px 70px #0006;
+ backdrop-filter:blur(12px);
 }
 .panel{
- width:min(680px,100%);padding:clamp(24px,5vw,48px);
+ width:min(680px,100%);
+ padding:clamp(24px,5vw,48px);
  text-align:center;
 }
-.eyebrow{color:#d8b66a;letter-spacing:2px;font-size:13px}
-h1{font-size:clamp(35px,6vw,58px);line-height:1.35;color:#f5df9e;margin:12px 0}
-h2{font-size:clamp(25px,4vw,36px);line-height:1.5;color:#f5df9e}
+.eyebrow{
+ color:#d8b66a;
+ letter-spacing:2px;
+ font-size:13px;
+}
+h1{
+ font-size:clamp(35px,6vw,58px);
+ line-height:1.35;
+ color:#f5df9e;
+ margin:12px 0;
+}
+h2{
+ font-size:clamp(25px,4vw,36px);
+ line-height:1.5;
+ color:#f5df9e;
+}
 h3{color:#d8b66a}
 p{color:#dedbe5}
 .gold{
- border:0;border-radius:30px;padding:12px 26px;margin:12px 4px;
+ border:0;
+ border-radius:30px;
+ padding:12px 26px;
+ margin:12px 4px;
  background:linear-gradient(120deg,#b38a42,#f3dda0,#b38a42);
- color:#171321;font-size:15px;font-weight:bold;cursor:pointer;
+ color:#171321;
+ font-size:15px;
+ font-weight:bold;
+ cursor:pointer;
  transition:.2s;
 }
-.gold:hover{transform:translateY(-2px);filter:brightness(1.08)}
-.gold:disabled{opacity:.45;cursor:not-allowed;transform:none}
+.gold:hover{
+ transform:translateY(-2px);
+ filter:brightness(1.08);
+}
+.gold:disabled{
+ opacity:.45;
+ cursor:not-allowed;
+ transform:none;
+}
 .language-choice{
- display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px;
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:12px;
+ margin-top:28px;
 }
 .language-choice button{
- min-height:90px;border:1px solid #d8b66a55;
- border-radius:15px;background:#ffffff09;color:#f5df9e;
- font-size:18px;font-weight:bold;cursor:pointer;
+ min-height:90px;
+ border:1px solid #d8b66a55;
+ border-radius:15px;
+ background:#ffffff09;
+ color:#f5df9e;
+ font-size:18px;
+ font-weight:bold;
+ cursor:pointer;
  transition:.2s;
 }
 .language-choice button:hover{
- background:#d8b66a22;transform:translateY(-3px);
+ background:#d8b66a22;
+ transform:translateY(-3px);
 }
-.language-choice small{display:block;color:#b9b4c4;font-size:12px;font-weight:normal}
+.language-choice small{
+ display:block;
+ color:#b9b4c4;
+ font-size:12px;
+ font-weight:normal;
+}
 input{
- display:block;width:100%;padding:15px;margin:18px 0;
- background:#ffffff0b;border:1px solid #d8b66a66;
- border-radius:12px;color:white;font-size:17px;outline:none;
+ display:block;
+ width:100%;
+ padding:15px;
+ margin:18px 0;
+ background:#ffffff0b;
+ border:1px solid #d8b66a66;
+ border-radius:12px;
+ color:white;
+ font-size:17px;
+ outline:none;
 }
 input:focus{border-color:#f5df9e}
 .waiting-box{
- margin-top:20px;padding:20px;border:1px solid #d8b66a33;
- background:#ffffff06;border-radius:16px;
+ margin-top:20px;
+ padding:20px;
+ border:1px solid #d8b66a33;
+ background:#ffffff06;
+ border-radius:16px;
 }
-.countdown{font-size:48px;color:#f5df9e;font-weight:bold}
-.progress{height:8px;background:#29283a;border-radius:20px;overflow:hidden;margin:12px 0}
-.progress-fill{height:100%;width:0;background:linear-gradient(90deg,#9b7537,#f5df9e);transition:width 1s linear}
-.article{padding:clamp(22px,4vw,42px);margin:25px 0}
-.article p{font-size:16px;margin:13px 0 20px}
-.article .note{border-inline-start:3px solid #d8b66a;padding:12px 17px;background:#d8b66a0c}
-.article-nav{display:flex;justify-content:center;flex-wrap:wrap;gap:10px}
+.countdown{
+ font-size:48px;
+ color:#f5df9e;
+ font-weight:bold;
+}
+.progress{
+ height:8px;
+ background:#29283a;
+ border-radius:20px;
+ overflow:hidden;
+ margin:12px 0;
+}
+.progress-fill{
+ height:100%;
+ width:0;
+ background:linear-gradient(90deg,#9b7537,#f5df9e);
+ transition:width 1s linear;
+}
+.article{
+ padding:clamp(22px,4vw,42px);
+ margin:25px 0;
+}
+.article-content p{
+ font-size:16px;
+ margin:13px 0 20px;
+ white-space:pre-wrap;
+}
+.note{
+ border-inline-start:3px solid #d8b66a;
+ padding:12px 17px;
+ background:#d8b66a0c;
+}
+.article-nav{
+ display:flex;
+ justify-content:center;
+ flex-wrap:wrap;
+ gap:10px;
+}
 .article-nav a{
- color:#f5df9e;text-decoration:none;border:1px solid #d8b66a55;
- border-radius:20px;padding:7px 14px;
+ color:#f5df9e;
+ text-decoration:none;
+ border:1px solid #d8b66a55;
+ border-radius:20px;
+ padding:7px 14px;
 }
-footer{text-align:center;padding:35px 12px;color:#aaa6b5;border-top:1px solid #d8b66a33}
-footer strong{display:block;color:#d8b66a;letter-spacing:3px;font-size:18px}
+footer{
+ text-align:center;
+ padding:35px 12px;
+ color:#aaa6b5;
+ border-top:1px solid #d8b66a33;
+}
+footer strong{
+ display:block;
+ color:#d8b66a;
+ letter-spacing:3px;
+ font-size:18px;
+}
 [hidden]{display:none!important}
 @media(max-width:600px){
- header{padding:10px 3%}.logo{font-size:14px;letter-spacing:1px}
+ header{padding:10px 3%}
+ .logo{font-size:14px;letter-spacing:1px}
  .language-choice{grid-template-columns:1fr}
  .language-choice button{min-height:65px}
  .panel{padding:24px 18px}
@@ -155,6 +317,7 @@ footer strong{display:block;color:#d8b66a;letter-spacing:3px;font-size:18px}
 </head>
 
 <body>
+
 <div class="space" aria-hidden="true">
  <div class="stars"></div>
  <div class="nebula"></div>
@@ -176,85 +339,96 @@ footer strong{display:block;color:#d8b66a;letter-spacing:3px;font-size:18px}
 
 <main>
 
-<!-- الصفحة الأولى: اختيار اللغة -->
+<!-- PAGE 1: LANGUAGE SELECTION -->
 <section class="screen" id="languagePage">
  <div class="panel">
   <div class="eyebrow">✦ ELIAS SPIRIT • 2027 ✦</div>
   <h1>ELIAS SPIRIT</h1>
   <h2>Choose Your Language</h2>
   <p>اختار اللغة اللي بتحب تتابع فيها رحلتك لتوقعات 2027.</p>
+
   <div class="language-choice">
-   <button onclick="chooseLanguage('ar')">العربية<small>اللغة العربية</small></button>
-   <button onclick="chooseLanguage('en')">English<small>English language</small></button>
-   <button onclick="chooseLanguage('de')">Deutsch<small>Deutsche Sprache</small></button>
+   <button onclick="chooseLanguage('ar')">
+    العربية
+    <small>اللغة العربية</small>
+   </button>
+   <button onclick="chooseLanguage('en')">
+    English
+    <small>English language</small>
+   </button>
+   <button onclick="chooseLanguage('de')">
+    Deutsch
+    <small>Deutsche Sprache</small>
+   </button>
   </div>
-  <p style="font-size:12px;color:#aaa;margin-top:25px">
-   Personal Predictions • 2027
-  </p>
  </div>
 </section>
 
-<!-- الصفحة الثانية: الاسم المستعار -->
+<!-- PAGE 2: NICKNAME -->
 <section class="screen" id="namePage" hidden>
  <div class="panel">
   <div class="eyebrow">ELIAS SPIRIT</div>
-  <h1 data-t="nameTitle">أهلاً بك</h1>
-  <p data-t="nameIntro">اختار اسم مستعار لتبدأ رحلتك.</p>
-  <input id="nickname" maxlength="35" data-placeholder="nicknamePlaceholder" placeholder="اكتب اسمك المستعار">
-  <button class="gold" onclick="beginWaiting()" data-t="continue">متابعة</button>
-  <p class="note" data-t="privacy">الاسم المستعار بيظهر خلال الزيارة فقط، وما بينبعت لأي جهة.</p>
+  <h1 data-t="nameTitle"></h1>
+  <p data-t="nameIntro"></p>
+  <input id="nickname" maxlength="35" placeholder="">
+  <button class="gold" onclick="beginWaiting()" data-t="continue"></button>
+  <p class="note" data-t="privacy"></p>
  </div>
 </section>
 
-<!-- الصفحة الثالثة: انتظار 15 ثانية -->
+<!-- PAGE 3: 15-SECOND WAIT -->
 <section class="screen" id="waitingPage" hidden>
  <div class="panel">
   <div class="eyebrow">✦ ELIAS SPIRIT ✦</div>
-  <h1 data-t="preparing">عم نحضّر رحلتك...</h1>
+  <h1 data-t="preparing"></h1>
   <h2 id="guestName"></h2>
+
   <div class="waiting-box">
    <p id="teaser"></p>
    <div class="countdown" id="countdown">15</div>
-   <div data-t="seconds">ثانية متبقية</div>
-   <div class="progress"><div class="progress-fill" id="progressFill"></div></div>
-   <button class="gold" id="enterButton" disabled onclick="openPredictions()" data-t="enter">ادخل إلى التوقعات</button>
+   <div data-t="seconds"></div>
+   <div class="progress">
+    <div class="progress-fill" id="progressFill"></div>
+   </div>
+   <button class="gold" id="enterButton" disabled onclick="openPredictions()" data-t="enter"></button>
   </div>
  </div>
 </section>
 
-<!-- الصفحة الرابعة: المقالات -->
+<!-- PAGE 4: PREDICTIONS -->
 <section id="predictionsPage" hidden>
+
  <div class="article" style="text-align:center">
   <div class="eyebrow">WELCOME TO ELIAS SPIRIT</div>
-  <h1 data-t="predictionsTitle">توقعات 2027</h1>
-  <p data-t="predictionsIntro">أهلاً بك في عالم توقعات إلياس الشخصية.</p>
+  <h1 data-t="predictionsTitle"></h1>
+  <p data-t="predictionsIntro"></p>
+
   <div class="article-nav">
-   <a href="#article1" data-t="navOne">المقال الأول</a>
-   <a href="#article2" data-t="navTwo">المقال الثاني</a>
+   <a href="#article1" data-t="navOne"></a>
+   <a href="#article2" data-t="navTwo"></a>
   </div>
-  <p class="note" data-t="disclaimer">
-   هيدي توقعات إلياس الشخصية، وما بتشكّل معلومات مؤكدة أو ضماناً لوقوع الأحداث.
-  </p>
+
+  <p class="note" data-t="disclaimer"></p>
  </div>
 
  <article class="article" id="article1">
-  <div class="eyebrow" data-t="oneLabel">التوقع الأول</div>
-  <h2 data-t="oneTitle">2027… سنة الاختراقات الإلكترونية وأزمات الكهرباء والاضطرابات المصرفية</h2>
-  <div id="articleOne"></div>
+  <div class="eyebrow" data-t="oneLabel"></div>
+  <h2 data-t="oneTitle"></h2>
+  <div class="article-content" id="articleOne"></div>
  </article>
 
  <article class="article" id="article2">
-  <div class="eyebrow" data-t="twoLabel">التوقع الثاني</div>
-  <h2 data-t="twoTitle">توقعات ٢٠٢٧ – سنة الفضائح والصدمات والانقلابات بالموازين</h2>
-  <div id="articleTwo"></div>
+  <div class="eyebrow" data-t="twoLabel"></div>
+  <h2 data-t="twoTitle"></h2>
+  <div class="article-content" id="articleTwo"></div>
  </article>
 
  <article class="article">
-  <h2 data-t="finalTitle">كلمة أخيرة</h2>
+  <h2 data-t="finalTitle"></h2>
   <p data-t="finalText"></p>
  </article>
-</section>
 
+</section>
 </main>
 
 <footer>
@@ -264,11 +438,11 @@ footer strong{display:block;color:#d8b66a;letter-spacing:3px;font-size:18px}
 </footer>
 
 <script>
-const T={
+const translations={
  ar:{
   nameTitle:"أهلاً بك في ELIAS SPIRIT",
   nameIntro:"اختار اسم مستعار لتبدأ رحلتك نحو توقعات 2027.",
-  nicknamePlaceholder:"اكتب اسمك المستعار هنا...",
+  nickname:"اكتب اسمك المستعار هنا...",
   continue:"متابعة",
   privacy:"الاسم المستعار بيظهر خلال الزيارة فقط، وما بينبعت لأي جهة.",
   preparing:"عم نحضّر رحلتك...",
@@ -276,20 +450,26 @@ const T={
   enter:"ادخل إلى التوقعات",
   predictionsTitle:"توقعات إلياس الشخصية لعام 2027",
   predictionsIntro:"أهلاً بك في عالم توقعات إلياس الشخصية.",
-  navOne:"المقال الأول",navTwo:"المقال الثاني",
+  navOne:"المقال الأول",
+  navTwo:"المقال الثاني",
   disclaimer:"هيدي توقعات إلياس الشخصية، وما بتشكّل معلومات مؤكدة أو ضماناً لوقوع الأحداث.",
-  oneLabel:"التوقع الأول • التكنولوجيا والاقتصاد",
+  oneLabel:"التوقع الأول",
   oneTitle:"2027… سنة الاختراقات الإلكترونية وأزمات الكهرباء والاضطرابات المصرفية",
-  twoLabel:"التوقع الثاني • السياسة والمجتمع",
+  twoLabel:"التوقع الثاني",
   twoTitle:"توقعات ٢٠٢٧ – سنة الفضائح والصدمات والانقلابات بالموازين",
   finalTitle:"كلمة أخيرة",
   finalText:"هيدي توقعات إلياس الشخصية لعام 2027، وما بتشكّل معلومات مؤكدة أو ضماناً لوقوع أي حدث.",
-  teasers:["أهلاً فيك بعالم ELIAS SPIRIT… رحلتنا بلّشت.","عم نجهّزلك توقعات التكنولوجيا والاقتصاد والملفات العالمية.","بقيت لحظات قليلة قبل فتح التوقعات.","استعد لاكتشاف المقالين الكاملين."]
+  teasers:[
+   "أهلاً فيك بعالم ELIAS SPIRIT… رحلتنا بلّشت.",
+   "عم نجهّزلك توقعات التكنولوجيا والاقتصاد والملفات العالمية.",
+   "بقيت لحظات قليلة قبل فتح التوقعات.",
+   "استعد لاكتشاف المقالين الكاملين."
+  ]
  },
  en:{
   nameTitle:"Welcome to ELIAS SPIRIT",
   nameIntro:"Choose a nickname to begin your journey through the 2027 predictions.",
-  nicknamePlaceholder:"Enter your nickname here...",
+  nickname:"Enter your nickname here...",
   continue:"Continue",
   privacy:"Your nickname is displayed during this visit only and is not sent anywhere.",
   preparing:"Preparing your journey...",
@@ -297,20 +477,26 @@ const T={
   enter:"Enter the Predictions",
   predictionsTitle:"Elias's Personal Predictions for 2027",
   predictionsIntro:"Welcome to the world of Elias's personal predictions.",
-  navOne:"First Article",navTwo:"Second Article",
+  navOne:"First Article",
+  navTwo:"Second Article",
   disclaimer:"These are Elias's personal predictions. They are not confirmed information or a guarantee that events will occur.",
-  oneLabel:"Prediction One • Technology and Economy",
+  oneLabel:"First Prediction",
   oneTitle:"2027… A Year of Cyberattacks, Electricity Crises and Banking Disruptions",
-  twoLabel:"Prediction Two • Politics and Society",
+  twoLabel:"Second Prediction",
   twoTitle:"2027 Predictions – A Year of Scandals, Shocks and Shifting Power",
   finalTitle:"A Final Word",
   finalText:"These are Elias's personal predictions for 2027. They are not confirmed information or a guarantee that any event will occur.",
-  teasers:["Welcome to ELIAS SPIRIT… your journey is beginning.","We are preparing predictions about technology, the economy and global affairs.","Just a few moments remain before the predictions open.","Get ready to explore both articles."]
+  teasers:[
+   "Welcome to ELIAS SPIRIT… your journey is beginning.",
+   "We are preparing predictions about technology, the economy and global affairs.",
+   "Just a few moments remain before the predictions open.",
+   "Get ready to explore both complete articles."
+  ]
  },
  de:{
   nameTitle:"Willkommen bei ELIAS SPIRIT",
   nameIntro:"Wähle einen Spitznamen, um deine Reise durch die Vorhersagen für 2027 zu beginnen.",
-  nicknamePlaceholder:"Gib hier deinen Spitznamen ein...",
+  nickname:"Gib hier deinen Spitznamen ein...",
   continue:"Weiter",
   privacy:"Dein Spitzname wird nur während dieses Besuchs angezeigt und nirgendwohin gesendet.",
   preparing:"Deine Reise wird vorbereitet...",
@@ -318,127 +504,41 @@ const T={
   enter:"Zu den Vorhersagen",
   predictionsTitle:"Elias' persönliche Vorhersagen für 2027",
   predictionsIntro:"Willkommen in der Welt von Elias' persönlichen Vorhersagen.",
-  navOne:"Erster Artikel",navTwo:"Zweiter Artikel",
+  navOne:"Erster Artikel",
+  navTwo:"Zweiter Artikel",
   disclaimer:"Dies sind Elias' persönliche Vorhersagen. Sie sind keine bestätigten Informationen und keine Garantie dafür, dass die Ereignisse eintreten.",
-  oneLabel:"Erste Vorhersage • Technologie und Wirtschaft",
+  oneLabel:"Erste Vorhersage",
   oneTitle:"2027… Ein Jahr der Cyberangriffe, Stromkrisen und Bankenstörungen",
-  twoLabel:"Zweite Vorhersage • Politik und Gesellschaft",
+  twoLabel:"Zweite Vorhersage",
   twoTitle:"Vorhersagen für 2027 – Ein Jahr der Skandale, Schocks und Machtverschiebungen",
   finalTitle:"Ein abschließendes Wort",
   finalText:"Dies sind Elias' persönliche Vorhersagen für 2027. Sie sind keine bestätigten Informationen und keine Garantie dafür, dass ein Ereignis eintreten wird.",
-  teasers:["Willkommen bei ELIAS SPIRIT… deine Reise beginnt.","Wir bereiten Vorhersagen zu Technologie, Wirtschaft und globalen Themen vor.","Nur noch wenige Augenblicke, bis die Vorhersagen geöffnet werden.","Mach dich bereit, beide Artikel zu entdecken."]
+  teasers:[
+   "Willkommen bei ELIAS SPIRIT… deine Reise beginnt.",
+   "Wir bereiten Vorhersagen zu Technologie, Wirtschaft und globalen Themen vor.",
+   "Nur noch wenige Augenblicke, bis die Vorhersagen geöffnet werden.",
+   "Mach dich bereit, beide vollständigen Artikel zu entdecken."
+  ]
  }
 };
 
-let language="ar";
-let seconds=15;
-let countdownTimer=null;
-let teaserTimer=null;
-let nickname="";
-
-function chooseLanguage(lang){
- language=lang;
- document.documentElement.lang=lang;
- document.documentElement.dir=lang==="ar"?"rtl":"ltr";
- document.getElementById("languagePage").hidden=true;
- document.getElementById("namePage").hidden=false;
- document.getElementById("topLanguages").hidden=false;
- document.querySelectorAll("[data-lang]").forEach(b=>{
-  b.classList.toggle("active",b.dataset.lang===lang);
- });
- applyLanguage();
- window.scrollTo({top:0,behavior:"smooth"});
-}
-
-function applyLanguage(){
- const data=T[language];
- document.querySelectorAll("[data-t]").forEach(el=>{
-  const key=el.dataset.t;
-  if(data[key]!==undefined)el.textContent=data[key];
- });
- const field=document.getElementById("nickname");
- field.placeholder=data.nicknamePlaceholder;
- renderArticles();
-}
-
-document.querySelectorAll("[data-lang]").forEach(button=>{
- button.addEventListener("click",()=>{
-  language=button.dataset.lang;
-  document.documentElement.lang=language;
-  document.documentElement.dir=language==="ar"?"rtl":"ltr";
-  document.querySelectorAll("[data-lang]").forEach(b=>{
-   b.classList.toggle("active",b.dataset.lang===language);
-  });
-  applyLanguage();
- });
-});
-
-function beginWaiting(){
- const field=document.getElementById("nickname");
- nickname=field.value.trim();
- if(!nickname){
-  field.focus();
-  field.placeholder=T[language].nicknamePlaceholder;
-  return;
- }
- document.getElementById("namePage").hidden=true;
- document.getElementById("waitingPage").hidden=false;
- document.getElementById("guestName").textContent=nickname;
- seconds=15;
- document.getElementById("countdown").textContent=seconds;
- document.getElementById("enterButton").disabled=true;
- document.getElementById("progressFill").style.width="0%";
- let teaserIndex=0;
- document.getElementById("teaser").textContent=T[language].teasers[0];
-
- teaserTimer=setInterval(()=>{
-  teaserIndex=(teaserIndex+1)%T[language].teasers.length;
-  document.getElementById("teaser").textContent=T[language].teasers[teaserIndex];
- },3000);
-
- countdownTimer=setInterval(()=>{
-  seconds--;
-  document.getElementById("countdown").textContent=seconds;
-  document.getElementById("progressFill").style.width=((15-seconds)/15*100)+"%";
-  if(seconds<=0){
-   clearInterval(countdownTimer);
-   clearInterval(teaserTimer);
-   document.getElementById("countdown").textContent="00";
-   document.getElementById("enterButton").disabled=false;
-   document.getElementById("teaser").textContent=
-    language==="ar"?"خلص الانتظار! صارت التوقعات جاهزة.":
-    language==="en"?"The wait is over! The predictions are ready.":
-    "Die Wartezeit ist vorbei! Die Vorhersagen sind bereit.";
-  }
- },1000);
-}
-
-function openPredictions(){
- document.getElementById("waitingPage").hidden=true;
- document.getElementById("predictionsPage").hidden=false;
- window.scrollTo({top:0,behavior:"smooth"});
-}
-
-document.getElementById("discover").addEventListener("click",()=>{
- document.getElementById("article1").scrollIntoView({behavior:"smooth"});
-});
-
 /*
-  المقالان الكاملان يوضعان هنا بثلاث ترجمات.
-  النص العربي الأصلي محفوظ في بيانات المحتوى أدناه.
-*/
+ * ORIGINAL ARABIC TEXT
+ * النص العربي أدناه محفوظ بصياغته الأصلية.
+ * لا يتم تصحيحه أو إعادة صياغته.
+ */
 const articles={
  ar:{
-  one:`بسنة 2027، منشوف العالم عم يواجه أحداث إلكترونية وتقنية بتأثر على حياة الناس وعلى عمل المؤسسات والشركات.
+  one:`بسنة 2027، منشوف العالم عم يواجه أحداث إلكترونية وتقنية بتأثر على حياة الناس وعلى عمل المؤسسات والشركات. 
 منسمع عن اختراقات لأنظمة معلومات، وتعطّل خدمات رقمية، وانقطاع كهرباء بمدن كبيرة، ومشاكل بتصيب البنوك  وشركات الاتصالات ومراكز البيانات .
 
-بألمانيا، منشوف انقطاع كهرباء واسع بمدينة برلين، وبتتأث ر حركة النقل والإنارة وبعض الخدمات العامة. ومنسمع عن تحقيقات بعد عطل تقني كبير بأنظمة إدارة الكهرباء. وبمدينة فرانكفورت، منشوف اضطراب بخدمات عدد من المؤسسات المالية، وتأخير ببعض العمليات المصرفية الإلكترونية.
+بألمانيا، منشوف انقطاع كهرباء واسع بمدينة برلين، وبتتأث ر حركة النقل والإنارة وبعض الخدمات العامة. ومنسمع عن تحقيقات بعد عطل تقني كبير بأنظمة إدارة الكهرباء. وبمدينة فرانكفورت، منشوف اضطراب بخدمات عدد من المؤسسات المالية، وتأخير ببعض العمليات المصرفية الإلكترونية. 
 
 وبفرنسا، منشوف اختراق إلكتروني بيأثر على خدمات مؤسسة حكومية، وبتحدث حالة استنفار عند الفرق التقنية. ومنسمع عن تعطل منصات رقمية لفترة، وعن مراجعة أنظمة الحماية بمؤسسات عامة وشركات خاصة. وبباريس، منشوف انقطاع كهرباء بأحياء مختلفة، وبتتأثر حركة المترو وبعض الخدمات التجارية .
 
 وببريطانيا، منسمع عن خلل إلكتروني كبير بيصيب خدمات مصرفية، وبيواجه عدد من الزبائن صعوبة بالدخول لحساباتهم أو تنفيذ التحويلات. ومنشوف بنوك عم تعلن عن تأخير مؤقت بالخدمات الرقمية، وبتصير حالة ضغط على مراكز خدمة الزبائن. وبمدينة لندن، منشوف شركات مالية عم تراجع أنظمة الحماية والنسخ الاحتياطية.
 
-وبالولايات المتحدة، منشوف اختراق إلكتروني ضمن هالتصوّر بيأثر على بيانات شركة كبيرة مقرّها بنيويورك. ومنسمع عن تعليق بعض الخدمات الرقمية، وبتبدأ مراجعة داخلية واسعة للأنظمة. وبواشنطن، منشوف اجتماعات بين مسؤولين حكوميين وممثلين عن شركات التكنولوجيا لمناقشة حماية البيانات والبنية التحتية الرقمية.
+وبالولايات المتحدة، منشوف اختراق إلكتروني ضمن هالتصوّر بيأثر على بيانات شركة كبيرة مقرّها بنيويورك. ومنسمع عن تعليق بعض الخدمات الرقمية، وبتبدأ مراجعة داخلية واسعة للأنظمة. وبواشنطن، منشوف اجتماعات بين مسؤولين حكوميين وممثلين عن شركات التكنولوجيا لمناقشة حماية البيانات والبنية التحتية الرقمية. 
 
 وبولاية كاليفورنيا، منشوف شركة تكنولوجيا كبيرة عم تواجه عطل بخدماتها، وبتتأثر تطبيقات ومنصات بيستخدمها ملايين الأشخاص. ومنسمع عن تأخير بإصدار تحديثات وخدمات جديدة، وعن ضغط كبير على فرق الدعم التقني.
 
@@ -456,13 +556,13 @@ const articles={
 
 وبكوريا الجنوبية، منشوف مشكلة كبيرة بخدمات شركة اتصالات بسيول، وبيواجه المستخدمون انقطاع بالإنترنت وخدمات الهاتف لفترة. ومنسمع عن اجتماعات طارئة بين الشركة والجهات الرسمية، وبتصير مراجعة شاملة لأنظمة التشغيل والحماية.
 
-وبالصين، منشوف خلل تقني بيأثر على خدمات رقمية بمدينة شنغهاي، وبتتأث ر عمليات الدفع الإلكتروني ببعض المناطق التجارية. ومنسمع عن شركات عم تعلّق خدمات لفترة قصيرة، وبتصير إجراءات إضافية لحماية بيانات المستخدمين.
+وبالصين، منشوف خلل تقني بيأثر على خدمات رقمية بمدينة شنغهاي، وبتتأث ر عمليات الدفع الإلكتروني ببعض المناطق التجارية. ومنسمع عن شركات عم تعلّق خدمات لفترة قصيرة، وبتصير إجراءات إضافية لحماية بيانات المستخدمين. 
 
 وبالهند، منشوف انقطاع كهرباء بمناطق من نيودلهي، وبتتأثر المكاتب والمحال وحركة النقل. ومنسمع عن عطل تقني واسع بأنظمة إدارة الطاقة، وبتصير عمليات إعادة تشغيل تدريجية للشبكة. وبمدينة مومباي، منشوف ضغط على الخدمات المصرفية الإلكترونية بعد مشكلة تقنية بتصيب عدد من المؤسسات .
 
 وبالإمارات، منشوف اضطراب بخدمات رقمية ومالية بدبي، ومنسمع عن مراجعة أمنية لأنظمة عدد من الشركات. وبتصير اجتماعات بين مؤسسات مالية وشركات تكنولوجيا لمتابعة الوضع. وبأبوظبي، منشوف تشديد على حماية مراكز البيانات والخدمات الحكومية الرقمية.
 
-وبالسعودية، منشوف عطل تقني بيأثر على خدمات إلكترونية بمدينة الرياض، وبتتأخر بعض المعاملات الرقمية. ومنسمع عن شركات عم تعلن عن صيانة طارئة لأنظمتها، وبتصير مراجعة للبنية التحتية التقنية.
+وبالسعودية، منشوف عطل تقني بيأثر على خدمات إلكترونية بمدينة الرياض، وبتتأخر بعض المعاملات الرقمية. ومنسمع عن شركات عم تعلن عن صيانة طارئة لأنظمتها، وبتصير مراجعة للبنية التحتية التقنية. 
 
 وبقطر، منشوف توقف مؤقت لبعض الخدمات الإلكترونية بالدوحة، وبتتأثر عمليات الدفع والحجوزات الرقمية. ومنسمع عن استنفار تقني بمؤسسات وشركات مختلفة، وبتبدأ مراجعة الأنظمة للتأكد من سلامة البيانات .
 
@@ -494,9 +594,10 @@ const articles={
 وبنهاية 2027، منشوف إنو العالم صار أكتر ارتباطاً بالأنظمة الرقمية، وأي عطل كبير بشركة أو بنك أو شبكة كهرباء بيترك أثره بسرعة على ملايين الأشخاص. ومنسمع عن اجتماعات طارئة، وتحقيقات تقنية، وتحديثات أمنية، وإجراءات جديدة لحماية المعلومات والخدمات .
 
 هيدي سنة بتكون فيها التكنولوجيا تحت المجهر، والبنوك والشركات ومراكز البيانات قدّام تحديات كبيرة ضمن هالتصوّر الدرامي .`,
+
   two:`رح تكون سنة ٢٠٢٧ سنة مليانة مفاجآت، وفي ملفات رح تنفتح بطريقة بتعمل ضجة كبيرة، وأمور كان ممنوع ينحكى فيها رح تصير حديث الناس. رح نشهد أحداث بتخلّي العالم يشكّ بكل شي كان مصدّقه، ورح يكون في أسئلة أكبر من الأجوبة.
 
-رح يكون في فضيحة دولية من العيار الثقيل، مرتبطة باتفاقات سرّية ومصالح مشتركة بين جهات كانت تظهر قدّام العالم وكأنها على خلاف. والمفاجأة إنو أطراف كانت بعيدة عن الشبهات ممكن تنذكر بهالقضية.
+رح يكون في فضيحة دولية من العيار الثقيل، مرتبطة باتفاقات سرّية ومصالح مشتركة بين جهات كانت تظهر قدّام العالم وكأنها على خلاف. والمفاجأة إنو أطراف كانت بعيدة عن الشبهات ممكن تنذكر بهالقضية. 
 
 رح نشهد تسريبات محرجة لشخصيات نافذة، ورح يكون في تسجيلات ووثائق رح تعمل بلبلة، بس مش كل شي رح ينتشر رح يكون صحيح، ورح يصير في معركة كبيرة لإثبات الحقيقة وكشف التزوير.
 
@@ -514,9 +615,9 @@ const articles={
 
 رح يكون في ملف دولي حساس متعلق بالحروب والتسليح، ورح تنفتح أسئلة عن صفقات ومعدات وتقنيات وصلت إلى جهات ما كان مفروض توصلها. وهالملف ممكن يعمل إحراج لأكتر من طرف.
 
-رح نشهد أزمة كبيرة حول حرية التعبير، وفي دول ممكن تفرض قيود جديدة على الإنترنت والمنصات الرقمية، بحجة حماية الأمن ومواجهة الأخبار الكاذبة. بس هالقرارات رح تفتح نقاشاً حاداً حول الرقابة وحدود الحريات.
+رح نشهد أزمة كبيرة حول حرية التعبير، وفي دول ممكن تفرض قيود جديدة على الإنترنت والمنصات الرقمية، بحجة حماية الأمن ومواجهة الأخبار الكاذبة. بس هالقرارات رح تفتح نقاشاً حاداً حول الرقابة وحدود الحريات. 
 
-رح يكون في انقسام اجتماعي أكبر حول الهجرة والهوية والحقوق، ورح نشهد احتجاجات ومواجهات سياسية بسبب قرارات جديدة، خصوصاً لما تتداخل المخاوف الاقتصادية مع الاختلافات الاجتماعية.
+رح يكون في انقسام اجتماعي أكبر حول الهجرة والهوية والحقوق، ورح نشهد احتجاجات ومواجهات سياسية بسبب قرارات جديدة، خصوصاً لما تتداخل المخاوف الاقتصادية مع الاختلافات الاجتماعية. 
 
 رح ينفتح جدل حساس حول الثروات الطبيعية، ومين إلو الحق يستفيد منها، خصوصاً المياه والمعادن والطاقة. ورح نشهد خلافات بين دول ومجتمعات محلية بسبب مشاريع استثمارية كبيرة.
 
@@ -557,146 +658,157 @@ const articles={
  }
 };
 
-const englishArticles={
- one:`In 2027, the world may face cyber and technological events that affect people's lives and the work of institutions and companies. Reports may emerge of information-system breaches, disrupted digital services, power outages in major cities, and problems affecting banks, telecommunications companies and data centres.
+/*
+ * ENGLISH AND GERMAN TRANSLATIONS
+ * Both articles are translated in full below.
+ */
+const translatedArticles={
+ en:{
+  one:`In 2027, we may see the world facing cyber and technological events that affect people's lives and the work of institutions and companies.
 
-In Germany, a widespread power outage may affect Berlin, disrupting transport, lighting and some public services. Investigations may follow a major technical failure in electricity-management systems. In Frankfurt, some financial institutions may experience service disruptions and delays in electronic banking operations.
+We may hear about breaches of information systems, interruptions to digital services, power outages in major cities, and problems affecting banks, telecommunications companies and data centres.
 
-In France, a cyber incident may affect the services of a government institution, prompting technical teams to go on alert. Digital platforms may become unavailable for a period, and public institutions and private companies may review their security systems. In Paris, power cuts may affect several neighbourhoods, disrupting metro services and some commercial activity.
+In Germany, we may see a widespread power outage in Berlin, affecting transport, lighting and some public services. Investigations may follow a major technical failure in electricity-management systems. In Frankfurt, we may see disruptions to services at several financial institutions and delays in some electronic banking operations.
 
-In Britain, a major technical fault may affect banking services, making it difficult for some customers to access their accounts or make transfers. Banks may announce temporary delays to digital services, putting pressure on customer-support centres. In London, financial companies may review their security systems and backup arrangements.
+In France, we may see a cyber incident affecting the services of a government institution, putting technical teams on alert. We may hear about digital platforms becoming unavailable for a period and security-system reviews at public institutions and private companies. In Paris, we may see power outages in different neighbourhoods, affecting metro services and some commercial services.
 
-In the United States, a cyber incident, within this prediction, may affect data belonging to a major company based in New York. Some digital services may be suspended while the company begins a broad internal review. In Washington, government officials and technology-company representatives may meet to discuss data protection and digital infrastructure.
+In Britain, we may hear about a major technical problem affecting banking services. Some customers may have difficulty accessing their accounts or making transfers. We may see banks announcing temporary delays to digital services, placing pressure on customer-service centres. In London, we may see financial companies reviewing their security systems and backups.
 
-In California, a major technology company may face a service outage affecting apps and platforms used by millions. Updates and new services may be delayed, placing considerable pressure on technical-support teams.
+In the United States, we may see a cyber incident, within this prediction, affecting the data of a major company based in New York. Some digital services may be suspended, followed by a broad internal review of the systems. In Washington, we may see meetings between government officials and representatives of technology companies to discuss data protection and digital infrastructure.
 
-In Canada, a telecommunications-system fault in Toronto may disrupt internet and phone services in some areas. Telecom companies may review their security arrangements, with emergency meetings involving officials and private companies.
+In California, we may see a major technology company facing a service outage, affecting applications and platforms used by millions of people. We may hear about delays in releasing updates and new services, as well as significant pressure on technical-support teams.
 
-In Italy, a power outage in Milan may affect shops, offices and some transport services. A technical fault at an electricity distribution centre may be investigated, with services gradually restored. In Rome, electronic services operated by some public institutions may be disrupted.
+In Canada, we may see a fault in telecommunications systems in Toronto, affecting internet and communication services in some areas. We may hear about security reviews of telecommunications companies' systems and emergency meetings between officials and private companies.
 
-In Spain, a widespread electronic-payment problem in Madrid and Barcelona may make it difficult for customers to use bank cards in some shops. Services at several banks may be temporarily interrupted, leading to extensive technical reviews.
+In Italy, we may see a power outage in Milan, affecting shops, offices and some transport services. We may hear about a technical fault at an electricity distribution centre, followed by the gradual restoration of service. In Rome, we may see disruptions to electronic services belonging to public institutions.
 
-In Switzerland, banking services in Zurich may be disrupted, affecting some electronic transfers. Financial institutions may review their digital security systems and strengthen security procedures at data centres.
+In Spain, we may see a widespread problem with electronic payment services in Madrid and Barcelona. Customers may have difficulty using bank cards in some shops. We may hear about temporary interruptions to services at several banks and extensive technical reviews.
 
-In the Netherlands, a technical problem at a major data centre in Amsterdam may affect websites and applications. Some companies may announce temporary service interruptions as technical-support teams work to restore their systems.
+In Switzerland, we may see disruptions to banking services in Zurich, affecting some electronic transfers. We may hear about reviews of digital security systems at financial institutions and stronger security measures inside data centres.
 
-In Japan, a cyber incident may affect a major industrial company in Tokyo, interrupting some digital administrative services. Technical investigations and reviews of information-security systems may follow. In Osaka, a technical grid problem may cause power outages in residential and commercial areas.
+In the Netherlands, we may see a technical problem at a major data centre in Amsterdam, affecting services provided by a number of websites and applications. We may hear companies announcing temporary service interruptions while technical-support teams work to restore their systems.
 
-In South Korea, a major problem affecting a telecommunications company in Seoul may interrupt internet and phone services for a period. Emergency meetings may take place between the company and official authorities, followed by a comprehensive review of operating and security systems.
+In Japan, we may see a cyber incident affecting a major industrial company in Tokyo, interrupting some digital administrative services. We may hear about technical investigations and reviews of information-protection systems. In Osaka, we may see power outages in residential and commercial areas following a technical grid fault.
 
-In China, a technical fault may affect digital services in Shanghai and disrupt electronic payments in some commercial areas. Companies may suspend services briefly and introduce additional measures to protect users' data.
+In South Korea, we may see a major problem affecting the services of a telecommunications company in Seoul. Users may experience interruptions to internet and phone services for a period. We may hear about emergency meetings between the company and official authorities, followed by a comprehensive review of operating and security systems.
 
-In India, power cuts in parts of New Delhi may affect offices, shops and transport. A widespread technical fault in energy-management systems may lead to a gradual restart of the network. In Mumbai, electronic banking services may come under pressure after a technical problem affects several institutions.
+In China, we may see a technical fault affecting digital services in Shanghai and electronic payment operations in some commercial areas. We may hear about companies temporarily suspending services and introducing additional measures to protect users' data.
 
-In the United Arab Emirates, digital and financial services in Dubai may experience disruption, prompting security reviews by several companies. Financial institutions and technology companies may meet to monitor the situation. In Abu Dhabi, greater emphasis may be placed on protecting data centres and digital government services.
+In India, we may see power outages in parts of New Delhi, affecting offices, shops and transport. We may hear about a widespread technical fault in energy-management systems and a gradual restart of the network. In Mumbai, we may see pressure on electronic banking services following a technical problem affecting several institutions.
 
-In Saudi Arabia, a technical fault may affect electronic services in Riyadh, delaying some digital transactions. Companies may announce emergency maintenance and review their technology infrastructure.
+In the United Arab Emirates, we may see disruptions to digital and financial services in Dubai and hear about security reviews of systems at several companies. Meetings may take place between financial institutions and technology companies to monitor the situation. In Abu Dhabi, we may see stronger emphasis on protecting data centres and digital government services.
 
-In Qatar, some electronic services in Doha may be temporarily interrupted, affecting payments and digital bookings. Technical teams at various institutions and companies may go on alert and review their systems to ensure data integrity.
+In Saudi Arabia, we may see a technical fault affecting electronic services in Riyadh, delaying some digital transactions. We may hear companies announcing emergency maintenance of their systems and reviewing their technology infrastructure.
 
-In Turkey, power cuts in parts of Istanbul may affect metro services and shopping centres. A fault in grid-control systems may prompt a broad technical review. In Ankara, an electronic problem affecting a public institution's services may lead to an investigation.
+In Qatar, we may see temporary interruptions to some electronic services in Doha, affecting payments and digital bookings. We may hear about technical teams being placed on alert at different institutions and companies, followed by system reviews to ensure data integrity.
 
-In Egypt, electronic-payment services in Cairo may be disrupted, making it difficult for some customers to use banking apps. Banks may carry out technical reviews, while some transactions and transfers are delayed.
+In Turkey, we may see power outages in parts of Istanbul, affecting metro services and shopping centres. We may hear about a fault in the network's control systems and a broad technical review. In Ankara, we may see investigations following an electronic problem affecting the services of a public institution.
 
-In Lebanon, a major problem affecting internet and telecommunications services may also disrupt electronic transactions and banking services. Power cuts in parts of Beirut and Mount Lebanon may put pressure on generators and alternative services. At the same time, financial institutions may announce maintenance and updates to their digital systems.
+In Egypt, we may see disruptions to electronic payment services in Cairo. Some customers may have difficulty using banking applications. We may hear about technical reviews at banks and delays to some transactions and transfers.
 
-Financial markets will also play a major role in this year's predictions.
+In Lebanon, we may see a major problem affecting internet and telecommunications services, with electronic transactions and banking services also affected. We may hear about power outages in parts of Beirut and Mount Lebanon, putting pressure on generators and alternative services. At the same time, we may see financial institutions announcing maintenance and updates to their digital systems.
 
-In New York, trading may be suddenly disrupted following a technical failure at a major financial platform. Some data updates may be delayed, creating uncertainty among investors and companies. Relevant institutions may issue explanatory statements describing the nature of the problem.
+Financial markets will also have a major presence in this year's predictions.
 
-In London, financial companies may face technical difficulties with trading services, delaying some electronic transactions. In Frankfurt, several financial institutions may review their systems following problems with digital services.
+In New York, we may see sudden disruption to market trading following a technical fault at a major financial platform. We may hear about delays in updating some data, creating uncertainty among investors and companies. The institutions concerned may issue explanatory statements describing the nature of the problem.
 
-In Tokyo, listed companies may announce reviews of their information systems after a cyber incident, affecting internal operations at some institutions. In Hong Kong, a financial platform may experience service disruption, prompting additional measures to verify data integrity.
+In London, we may see financial companies facing technical difficulties with trading services, delaying some electronic transactions.
 
-Across the corporate sector, global companies may face a difficult year in terms of technology and operations. Services may be interrupted, product launches postponed and some branches temporarily closed following technical incidents.
+In Frankfurt, we may see reviews of the systems of several financial institutions following problems with digital services.
 
-Major technology companies such as Microsoft, Google and Amazon may find themselves in a global environment increasingly focused on protecting cloud services and data centres. Technical reviews and security updates may become more common, while business continuity becomes even more important for companies and institutions.
+In Tokyo, we may see listed companies announcing reviews of their information systems after a cyber incident, affecting internal operations at some institutions. In Hong Kong, we may hear about disruption to a financial platform's services and additional measures to verify data integrity.
 
-Telecommunications companies may also face pressure from network failures, airlines may be affected by booking-system problems, and commercial institutions may encounter difficulties with payment and billing systems.
+Across the corporate sector, we may see global companies facing a difficult year in technological and operational terms. We may hear about service interruptions, postponed product launches and temporary closures of some branches following cyber incidents.
 
-Banks may place greater emphasis on protecting accounts and electronic transfers. Digital fraud attempts and hypothetical breaches affecting financial institutions may prompt customer warnings and updates to banking applications.
+We may see major technology companies such as Microsoft, Google and Amazon in a global environment with greater attention to protecting cloud services and data centres. Technical reviews and security updates may take place, and the importance of digital-service continuity may increase for companies and institutions.
 
-In several cities, customers may experience delays in banking services, transfers may be postponed for short periods, and banks may issue statements explaining the causes of disruptions.
+We may also see telecommunications companies facing pressure because of network failures, airlines affected by booking systems, and commercial institutions experiencing problems with payment and billing systems.
 
-By the end of 2027, the world may be even more dependent on digital systems. A major failure at a company, bank or electricity network could quickly affect millions of people. Emergency meetings, technical investigations, security updates and new measures to protect information and services may follow.
+As for banks, we may see greater attention to the security of accounts and electronic transfers. We may hear about digital fraud attempts and hypothetical breaches of financial institutions' systems, leading to customer-warning campaigns and updates to banking applications.
 
-In this prediction, technology will be under close scrutiny, while banks, companies and data centres face major challenges.`
-,
- two:`The year 2027 may be full of surprises. Files may be opened in ways that create major controversy, and subjects that were once considered off-limits may become public discussion. Events may cause people around the world to question things they once believed, leaving more questions than answers.
+In several cities, we may see customers facing delays in banking services, transfers postponed for short periods, and banks issuing statements to explain the reasons for the disruptions.
 
-A major international scandal may emerge, linked to secret agreements and shared interests between parties that publicly appeared to be in conflict. The surprise may be that people who had seemed far removed from suspicion are mentioned in the case.
+By the end of 2027, we may see that the world has become even more connected to digital systems. Any major failure at a company, bank or electricity network could quickly affect millions of people. We may hear about emergency meetings, technical investigations, security updates and new measures to protect information and services.
 
-Embarrassing leaks involving influential figures may emerge. Recordings and documents may cause confusion, but not everything that circulates will necessarily be genuine. A major struggle may develop over proving what is true and exposing fabricated material.
+This may be a year in which technology comes under close scrutiny, while banks, companies and data centres face major challenges within this dramatic prediction.`,
 
-One country may face severe economic and political pressure. Unexpected decisions could change people's expectations, and widespread protests may take place because of rising costs and declining purchasing power.
+  two:`The year 2027 may be full of surprises. Some files may be opened in ways that create major controversy, and subjects that were once forbidden to discuss may become the talk of the public. We may witness events that make the world question everything it once believed, leaving more questions than answers.
 
-The issue of smuggled money and suspicious deals may be reopened. Accusations may be exchanged between figures who previously shared strong interests. Some files could reach the courts and become matters of public debate.
+There may be a major international scandal involving secret agreements and shared interests between parties that appeared to the world to be in conflict. The surprise may be that parties previously far removed from suspicion could be mentioned in the case.
 
-A global debate may arise around technology companies, particularly after new methods of collecting people's data and monitoring their activity are exposed. A difficult question may be raised: has the individual become more exposed than they imagine?
+We may witness embarrassing leaks involving influential figures, including recordings and documents that cause widespread confusion. However, not everything that spreads will necessarily be true, and a major struggle may develop to establish the truth and expose fabrication.
 
-Trust in the media may come under pressure because manipulated videos and audio recordings could spread in highly convincing forms. They may be enough to trigger political and social disputes before their true nature is revealed.
+One country may face major economic and political pressure. We may witness unexpected decisions that change people's calculations, and widespread protests may take place because of rising prices and declining purchasing power.
 
-A major struggle may develop over artificial intelligence, not only over who develops it, but also over who owns the information and who can control decisions affecting millions of people.
+The issue of smuggled money and suspicious deals may be reopened. We may witness accusations exchanged between figures who previously shared strong interests. Some files may reach the courts and become matters of public debate.
 
-Tensions between countries may rise over oil, gas and maritime routes. Shipping and trade could become tools of pressure, with consequences for fuel prices and essential goods.
+There may be a global debate about technology companies, particularly after new methods of collecting people's data and monitoring their activity are exposed. A serious question may be raised: has the human being become more exposed than they imagine?
 
-A sensitive international issue related to wars and arms may come to the surface. Questions may be raised about deals, equipment and technologies that reached parties that were not supposed to receive them. The issue could embarrass more than one side.
+We may witness a crisis of trust in the media, because manipulated videos and audio recordings could spread in highly professional forms, triggering political and social disputes before their true nature is revealed.
 
-Freedom of expression may become the subject of a major crisis. Some countries could introduce new restrictions on the internet and digital platforms, citing security and the fight against false news. Such decisions may trigger heated debate about censorship and the limits of freedom.
+There may be a major struggle over artificial intelligence, not only about who develops it, but also about who owns the information and who can control decisions that affect the lives of millions of people.
 
-Social divisions over migration, identity and rights may deepen. Protests and political confrontations could follow new decisions, particularly when economic fears overlap with social differences.
+We may witness tensions between countries over oil, gas and maritime routes. Shipping and trade could become tools of pressure, and the crisis could affect the prices of fuel and essential goods.
 
-A sensitive debate may open over natural resources and who has the right to benefit from them, especially water, minerals and energy. Disputes may emerge between countries and local communities over major investment projects.
+There may be a sensitive international issue related to wars and arms. Questions may be raised about deals, equipment and technologies that reached parties that were not supposed to receive them. This issue could embarrass more than one side.
 
-A financial crisis could expose weaknesses in institutions once considered strong. Questions may arise about debt, deposits and investments, alongside fears about how a financial collapse could affect ordinary people's lives.
+We may witness a major crisis over freedom of expression. Some countries may impose new restrictions on the internet and digital platforms, citing security and the fight against fake news. These decisions may open a heated debate about censorship and the limits of freedom.
 
-A scandal involving the world of celebrities may emerge, extending beyond personal matters to financial contracts, business interests or paid media campaigns. Audiences may become divided between those demanding accountability and those who believe the celebrity is being targeted.
+Social divisions over migration, identity and rights may grow. We may witness protests and political confrontations because of new decisions, especially when economic fears overlap with social differences.
 
-A confrontation may develop between major corporations and governments. The issue may go beyond commercial competition and reach a bigger question: who has more power, the state or the company controlling services used by millions?
+A sensitive debate may open over natural resources and who has the right to benefit from them, especially water, minerals and energy. We may witness disputes between countries and local communities because of major investment projects.
 
-Debate may grow over the use of technology in schools and universities. Cases of cheating and manipulation involving qualifications and research could come to light, leading to doubts about traditional methods of education and assessment.
+There may be a financial crisis that exposes weaknesses in institutions once considered strong. We may witness questions about debt, deposits and investments, as well as fears about the impact of any financial collapse on people's lives.
 
-Serious environmental issues may return to the forefront, accompanied by accusations that information about pollution or industrial damage was concealed. Residents in some areas may demand investigations and accountability after new information emerges.
+There may be a scandal connected to the world of celebrities, not only involving personal matters but also possibly financial contracts, commercial interests or paid media campaigns. Audiences may become divided between those demanding accountability and those who believe there is an attempt to target someone.
 
-Food security may become a source of tension. Some countries could restrict exports of essential goods or impose trade limits, angering countries that depend on imports.
+We may witness a confrontation between major companies and governments. The issue may go beyond commercial competition and reach a bigger question: who has greater power, the state or the company that controls services used by millions of people?
 
-A major debate may develop around privacy and smartphones. Information may emerge about new ways of analysing user behaviour and predicting people's movements and interests, without users fully understanding how much data they are sharing.
+There may be debate about the use of technology in schools and universities. Cases of cheating and manipulation involving certificates and research may be exposed, leading to doubts about traditional methods of assessment and education.
 
-An international legal case may cause widespread division because national interests may conflict with individual rights. Heated discussions may follow about accountability, justice and the equal application of the law.
+We may witness serious environmental issues returning to the forefront, alongside accusations that information about pollution or industrial damage was concealed. In some areas, residents may demand investigations and accountability after new information emerges.
 
-Trust in digital financial systems may weaken. Debate may intensify over frozen accounts, monitoring of transfers and the limits of institutions' control over individuals' money.
+There may be tension around food security. We may witness decisions to ban the export of certain essential goods or impose trade restrictions, angering countries that depend on imports.
 
-A global debate may arise around scientific research and new experiments, particularly in genetics and biological data. Questions may be raised about the boundary between scientific progress and interference in human life.
+We may witness a major debate about privacy and smartphones. Information may emerge about new ways of analysing users' behaviour and predicting their movements and interests, without them being aware of the extent of the data they share.
 
-Severe climate events may occur. Some regions may face floods, fires and unusually intense heatwaves, bringing renewed accusations of negligence and failure after each disaster.
+There may be an international legal case that causes widespread division because the interests of countries may conflict with the rights of individuals. We may witness heated discussions about accountability, justice and the application of laws to everyone.
 
-A major dispute may develop over the future of nuclear energy, between those who see it as an economic necessity and those who fear its risks. Safety, storage and nuclear waste may once again become major subjects of debate.
+We may witness a crisis of trust in digital financial systems. There may be major debate about frozen accounts, monitoring of transfers and the limits of institutions' control over individuals' money.
 
-Surprises may emerge in finance and business. Major brands could face radical changes, losses or restructuring, while people discuss the possible end of economic models that have dominated for years.
+There may be a global debate about scientific research and new experiments, especially in genetics and biological data. Questions may be raised about the red line between scientific progress and interference in human life.
 
-Digital migration and electronic identity may become major issues. Debate may grow over linking essential services to digital systems, alongside fears that people without the ability or resources to use them could be excluded.
+We may witness severe climate events. Some areas may face floods, fires and unusually intense heatwaves. Accusations of negligence and failure may return to the forefront after every disaster.
 
-A global case involving the manipulation of public opinion may emerge. Accusations may be made about organised campaigns and fake accounts influencing public debate, opening a confrontation over the credibility of platforms.
+There may be a major struggle over the future of nuclear energy, between parties that consider it an economic necessity and those that fear its risks. The issues of safety, storage and nuclear waste may return to the centre of debate.
 
-One question may follow the world throughout the year: who is telling the truth, who is hiding information, and who benefits from persuading people to believe a particular version of events?
+We may witness surprises in the world of finance and business. Major brands may face radical changes, losses or restructuring, and there may be talk about the end of economic models that have dominated for years.
 
-The most serious possibility is that 2027 could become a year in which masks fall. This would not necessarily mean the downfall of individuals, but rather the collapse of an entire image of institutions, companies and systems that the world had assumed were free of flaws.`
-};
+There may be an issue related to digital migration and electronic identity. We may witness discussions about linking essential services to digital systems, as well as fears that people who lack the ability or resources to use them may be excluded.
 
-const germanArticles={
- one:`Im Jahr 2027 könnte die Welt mit digitalen und technologischen Ereignissen konfrontiert werden, die das Leben der Menschen sowie die Arbeit von Institutionen und Unternehmen beeinflussen. Es könnte Berichte über Angriffe auf Informationssysteme, Ausfälle digitaler Dienste, Stromausfälle in großen Städten und Probleme bei Banken, Telekommunikationsunternehmen und Rechenzentren geben.
+We may witness a global case involving the manipulation of public opinion. Accusations may emerge about organised campaigns and fake accounts used to influence public discussions, opening a confrontation over the credibility of platforms.
 
-In Deutschland könnte ein großflächiger Stromausfall Berlin betreffen und Verkehr, Beleuchtung sowie einige öffentliche Dienste beeinträchtigen. Nach einer größeren technischen Störung in den Stromverwaltungssystemen könnten Untersuchungen beginnen. In Frankfurt könnten bei mehreren Finanzinstituten Störungen auftreten und elektronische Bankgeschäfte verzögert werden.
+One question may accompany the world throughout the year: who is telling the truth? Who is hiding information? And who has an interest in making people believe a particular account?
+
+The most serious possibility is that 2027 may become a year in which masks fall. This does not necessarily mean the fall of individuals, but rather the collapse of an entire image of institutions, companies and systems that the world had treated as though they had no flaws.`
+ },
+
+ de:{
+  one:`Im Jahr 2027 könnte die Welt mit digitalen und technologischen Ereignissen konfrontiert werden, die das Leben der Menschen und die Arbeit von Institutionen und Unternehmen beeinflussen.
+
+Es könnte Berichte über Angriffe auf Informationssysteme, Ausfälle digitaler Dienste, Stromausfälle in großen Städten und Probleme bei Banken, Telekommunikationsunternehmen und Rechenzentren geben.
+
+In Deutschland könnte ein großflächiger Stromausfall Berlin betreffen und den Verkehr, die Beleuchtung sowie einige öffentliche Dienste beeinträchtigen. Nach einer größeren technischen Störung in den Stromverwaltungssystemen könnten Untersuchungen beginnen. In Frankfurt könnten bei mehreren Finanzinstituten Störungen auftreten und elektronische Bankgeschäfte verzögert werden.
 
 In Frankreich könnte ein Cybervorfall die Dienste einer staatlichen Einrichtung beeinträchtigen und die technischen Teams in Alarmbereitschaft versetzen. Digitale Plattformen könnten zeitweise ausfallen. Öffentliche Einrichtungen und private Unternehmen könnten ihre Sicherheitssysteme überprüfen. In Paris könnten Stromausfälle mehrere Stadtviertel betreffen und den U-Bahn-Verkehr sowie einige Geschäfte beeinträchtigen.
 
 In Großbritannien könnte eine größere technische Störung Bankdienstleistungen treffen. Einige Kunden könnten Schwierigkeiten haben, auf ihre Konten zuzugreifen oder Überweisungen auszuführen. Banken könnten vorübergehende Verzögerungen bei digitalen Diensten melden, wodurch die Kundendienstzentren stärker belastet würden. In London könnten Finanzunternehmen ihre Sicherheits- und Datensicherungssysteme überprüfen.
 
-In den Vereinigten Staaten könnte ein Cybervorfall im Rahmen dieser Vorhersage Daten eines großen Unternehmens mit Sitz in New York betreffen. Einige digitale Dienste könnten vorübergehend eingestellt werden, während eine umfassende interne Überprüfung beginnt. In Washington könnten Regierungsvertreter und Technologieunternehmen über Datenschutz und digitale Infrastruktur beraten.
+In den Vereinigten Staaten könnte ein Cybervorfall im Rahmen dieser Vorhersage Daten eines großen Unternehmens mit Sitz in New York betreffen. Einige digitale Dienste könnten vorübergehend eingestellt werden, während eine umfassende interne Überprüfung beginnt. In Washington könnten Regierungsvertreter und Vertreter von Technologieunternehmen über Datenschutz und digitale Infrastruktur beraten.
 
 In Kalifornien könnte ein großes Technologieunternehmen mit einem Dienstausfall konfrontiert werden. Anwendungen und Plattformen, die von Millionen Menschen genutzt werden, könnten betroffen sein. Die Veröffentlichung von Updates und neuen Diensten könnte sich verzögern und die technischen Supportteams stark belasten.
 
-In Kanada könnte eine Störung der Telekommunikationssysteme in Toronto Internet- und Telefondienste in einigen Gebieten beeinträchtigen. Telekommunikationsunternehmen könnten ihre Sicherheitsmaßnahmen überprüfen. Dringende Treffen zwischen Behörden und privaten Unternehmen könnten stattfinden.
+In Kanada könnte eine Störung der Telekommunikationssysteme in Toronto Internet- und Telefondienste in einigen Gebieten beeinträchtigen. Telekommunikationsunternehmen könnten ihre Sicherheitssysteme überprüfen. Dringende Treffen zwischen Behörden und privaten Unternehmen könnten stattfinden.
 
 In Italien könnte ein Stromausfall in Mailand Geschäfte, Büros und einige Verkehrsmittel beeinträchtigen. Eine technische Störung in einem Stromverteilungszentrum könnte untersucht werden; die Versorgung könnte schrittweise wiederhergestellt werden. In Rom könnten elektronische Dienste öffentlicher Einrichtungen gestört sein.
 
@@ -730,7 +842,9 @@ Auch die Finanzmärkte könnten in den Vorhersagen für dieses Jahr eine wichtig
 
 In New York könnten Handelsaktivitäten nach einer technischen Störung auf einer großen Finanzplattform plötzlich beeinträchtigt werden. Die Aktualisierung einiger Daten könnte sich verzögern und bei Anlegern und Unternehmen für Unsicherheit sorgen. Zuständige Institutionen könnten erläuternde Mitteilungen zur Art der Störung veröffentlichen.
 
-In London könnten Finanzunternehmen technische Schwierigkeiten bei Handelsdiensten erleben, wodurch einige elektronische Vorgänge verzögert würden. In Frankfurt könnten mehrere Finanzinstitute ihre Systeme nach Problemen mit digitalen Diensten überprüfen.
+In London könnten Finanzunternehmen technische Schwierigkeiten bei Handelsdiensten erleben, wodurch einige elektronische Vorgänge verzögert würden.
+
+In Frankfurt könnten mehrere Finanzinstitute ihre Systeme nach Problemen mit digitalen Diensten überprüfen.
 
 In Tokio könnten börsennotierte Unternehmen nach einem Cybervorfall Überprüfungen ihrer Informationssysteme ankündigen. Interne Abläufe einiger Institutionen könnten beeinträchtigt werden. In Hongkong könnte es bei einer Finanzplattform zu Dienststörungen kommen, woraufhin zusätzliche Maßnahmen zur Überprüfung der Datenintegrität eingeführt würden.
 
@@ -746,9 +860,9 @@ In mehreren Städten könnten Kunden Verzögerungen bei Bankdienstleistungen erl
 
 Ende 2027 könnte die Welt noch stärker von digitalen Systemen abhängig sein. Eine größere Störung bei einem Unternehmen, einer Bank oder einem Stromnetz könnte rasch Millionen Menschen betreffen. Dringende Treffen, technische Untersuchungen, Sicherheitsupdates und neue Maßnahmen zum Schutz von Informationen und Diensten könnten folgen.
 
-In dieser Vorhersage steht die Technologie besonders im Fokus. Banken, Unternehmen und Rechenzentren könnten vor großen Herausforderungen stehen.`
-,
- two:`Das Jahr 2027 könnte voller Überraschungen sein. Es könnten Akten und Angelegenheiten auf eine Weise geöffnet werden, die großes Aufsehen erregt. Themen, über die früher nicht gesprochen werden durfte, könnten zum Gesprächsthema der Öffentlichkeit werden. Ereignisse könnten Menschen dazu bringen, alles infrage zu stellen, was sie bisher geglaubt haben. Es könnte mehr Fragen als Antworten geben.
+In dieser Vorhersage steht die Technologie besonders im Fokus. Banken, Unternehmen und Rechenzentren könnten vor großen Herausforderungen stehen.`,
+
+  two:`Das Jahr 2027 könnte voller Überraschungen sein. Es könnten Akten und Angelegenheiten auf eine Weise geöffnet werden, die großes Aufsehen erregt. Themen, über die früher nicht gesprochen werden durfte, könnten zum Gesprächsthema der Öffentlichkeit werden. Ereignisse könnten Menschen dazu bringen, alles infrage zu stellen, was sie bisher geglaubt haben. Es könnte mehr Fragen als Antworten geben.
 
 Ein großer internationaler Skandal könnte ans Licht kommen, der mit geheimen Vereinbarungen und gemeinsamen Interessen zwischen Parteien verbunden ist, die sich vor der Weltöffentlichkeit als Gegner dargestellt hatten. Überraschend könnten auch Personen in dem Fall erwähnt werden, die bisher kaum unter Verdacht standen.
 
@@ -807,17 +921,128 @@ Ein weltweiter Fall zur Manipulation der öffentlichen Meinung könnte entstehen
 Eine Frage könnte die Welt das ganze Jahr begleiten: Wer sagt die Wahrheit? Wer hält Informationen zurück? Und wer hat ein Interesse daran, dass die Menschen einer bestimmten Darstellung glauben?
 
 Am beunruhigendsten wäre die Möglichkeit, dass 2027 zu einem Jahr des Fallens der Masken wird. Das müsste nicht unbedingt den Sturz einzelner Personen bedeuten, sondern könnte vielmehr das Ende eines ganzen Images von Institutionen, Unternehmen und Systemen sein, die die Welt bisher für fehlerfrei gehalten hatte.`
+ }
 };
 
+let language="ar";
+let seconds=15;
+let countdownTimer=null;
+let teaserTimer=null;
+let nickname="";
+
+function applyLanguage(){
+ const data=translations[language];
+
+ document.documentElement.lang=language;
+ document.documentElement.dir=language==="ar"?"rtl":"ltr";
+
+ document.querySelectorAll("[data-t]").forEach(el=>{
+  const key=el.dataset.t;
+  if(data[key]!==undefined){
+   el.textContent=data[key];
+  }
+ });
+
+ document.getElementById("nickname").placeholder=data.nickname;
+
+ document.querySelectorAll("[data-lang]").forEach(button=>{
+  button.classList.toggle("active",button.dataset.lang===language);
+ });
+
+ renderArticles();
+}
+
+function chooseLanguage(lang){
+ language=lang;
+
+ document.getElementById("languagePage").hidden=true;
+ document.getElementById("namePage").hidden=false;
+ document.getElementById("topLanguages").hidden=false;
+
+ applyLanguage();
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+
+document.querySelectorAll("[data-lang]").forEach(button=>{
+ button.addEventListener("click",()=>{
+  language=button.dataset.lang;
+  applyLanguage();
+ });
+});
+
+function beginWaiting(){
+ const field=document.getElementById("nickname");
+ nickname=field.value.trim();
+
+ if(!nickname){
+  field.focus();
+  return;
+ }
+
+ document.getElementById("namePage").hidden=true;
+ document.getElementById("waitingPage").hidden=false;
+
+ document.getElementById("guestName").textContent=nickname;
+
+ seconds=15;
+ document.getElementById("countdown").textContent=seconds;
+ document.getElementById("enterButton").disabled=true;
+ document.getElementById("progressFill").style.width="0%";
+
+ let teaserIndex=0;
+ document.getElementById("teaser").textContent=translations[language].teasers[0];
+
+ clearInterval(countdownTimer);
+ clearInterval(teaserTimer);
+
+ teaserTimer=setInterval(()=>{
+  teaserIndex=(teaserIndex+1)%translations[language].teasers.length;
+  document.getElementById("teaser").textContent=
+   translations[language].teasers[teaserIndex];
+ },3000);
+
+ countdownTimer=setInterval(()=>{
+  seconds--;
+
+  document.getElementById("countdown").textContent=seconds;
+  document.getElementById("progressFill").style.width=
+   ((15-seconds)/15*100)+"%";
+
+  if(seconds<=0){
+   clearInterval(countdownTimer);
+   clearInterval(teaserTimer);
+
+   document.getElementById("countdown").textContent="00";
+   document.getElementById("enterButton").disabled=false;
+
+   const readyMessages={
+    ar:"خلص الانتظار! صارت التوقعات جاهزة.",
+    en:"The wait is over! The predictions are ready.",
+    de:"Die Wartezeit ist vorbei! Die Vorhersagen sind bereit."
+   };
+
+   document.getElementById("teaser").textContent=readyMessages[language];
+  }
+ },1000);
+}
+
+function openPredictions(){
+ document.getElementById("waitingPage").hidden=true;
+ document.getElementById("predictionsPage").hidden=false;
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+
 function renderArticles(){
- const data=language==="ar"?articles.ar:
- language==="en"?englishArticles:germanArticles;
+ const data=articles[language] || translatedArticles[language];
+
  document.getElementById("articleOne").textContent=data.one;
  document.getElementById("articleTwo").textContent=data.two;
- document.getElementById("articleOne").style.whiteSpace="pre-line";
- document.getElementById("articleTwo").style.whiteSpace="pre-line";
 }
+
+/* Start by showing the language selection page. */
+renderArticles();
 </script>
+
 </body>
 </html>
 ```
