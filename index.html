@@ -1,1048 +1,328 @@
-```html
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#080914">
-<title>ELIAS SPIRIT – 2027</title>
-
-<style>
-*{box-sizing:border-box}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>العالم ٢٠٢٧ — إلياس سبيريت</title>
+<meta name="description" content="توقعات إلياس الشخصية للعراق سنة ٢٠٢٧: الأمن والحدود، الاقتصاد، الشارع، الخدمات، والمحافظات وحدة وحدة. عربي، إنجليزي، ألماني.">
+<meta name="theme-color" content="#070c18">
+<meta property="og:title" content="العالم ٢٠٢٧ — إلياس سبيريت">
+<meta property="og:description" content="قراءة شخصية لسنة ٢٠٢٧ في العراق: الأمن والحدود، الاقتصاد، الشارع، الخدمات، والمحافظات.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23070c18'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23d9b96a' font-family='Georgia'%3EE%3C/text%3E%3C/svg%3E">
+<style>*,*::before,*::after{box-sizing:border-box}
+:root{
+ --bg:#070c18;--bg2:#0b1326;--panel:rgba(15,23,42,.72);
+ --gold:#d9b96a;--gold2:#f2dda6;--txt:#ece6da;--mut:#a79d8b;
+ --line:rgba(217,185,106,.16);--line2:rgba(217,185,106,.3);
+ --r:18px;--max:1160px;
+}
 html{scroll-behavior:smooth}
-body{
- margin:0;
- min-height:100vh;
- color:#f3f0f7;
- background:#080914;
- font-family:Arial,Helvetica,sans-serif;
- line-height:1.9;
+body{margin:0;background:
+ radial-gradient(1200px 700px at 80% -10%,rgba(217,185,106,.09),transparent 60%),
+ radial-gradient(900px 600px at 0% 10%,rgba(90,130,190,.10),transparent 60%),
+ linear-gradient(180deg,#070c18 0%,#0a1020 40%,#070c18 100%);
+ color:var(--txt);font-family:"Segoe UI",system-ui,-apple-system,"Noto Naskh Arabic",Tahoma,Arial,sans-serif;
+ line-height:1.85;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+html[dir=rtl] body{line-height:1.95}
+img,svg{max-width:100%}
+a{color:var(--gold2);text-decoration:none}
+.wrap{width:min(var(--max),92vw);margin-inline:auto}
+
+/* gate */
+#gate{position:fixed;inset:0;z-index:90;display:flex;align-items:flex-start;justify-content:center;
+ background:radial-gradient(900px 600px at 50% 0%,rgba(217,185,106,.10),transparent 60%),#050912;
+ padding:24px 18px;overflow-y:auto}
+#gate .gbox{margin-block:auto;width:min(760px,100%);border:1px solid var(--line);border-radius:26px;
+ background:linear-gradient(180deg,rgba(18,27,48,.96),rgba(9,14,26,.98));padding:34px 28px 30px;text-align:center;
+ box-shadow:0 30px 90px rgba(0,0,0,.55)}
+.gkick{font-size:11px;letter-spacing:.42em;color:var(--gold);text-transform:uppercase;margin-bottom:14px}
+#gate h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(26px,4vw,40px);margin:0 0 10px;font-weight:600;letter-spacing:.02em}
+#gate p{color:var(--mut);font-size:15px;margin:0 auto 22px;max-width:56ch}
+.gl{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0 8px}
+.gl button{cursor:pointer;background:rgba(217,185,106,.05);border:1px solid var(--line);border-radius:16px;
+ padding:18px 10px;color:var(--txt);font-size:17px;transition:.25s;font-family:inherit}
+.gl button span{display:block;font-size:11px;letter-spacing:.22em;color:var(--mut);margin-top:6px;text-transform:uppercase}
+.gl button:hover{border-color:var(--line2);background:rgba(217,185,106,.12);transform:translateY(-2px)}
+.gnote{margin-top:16px;font-size:12px;color:#8d8574;border-top:1px solid rgba(217,185,106,.12);padding-top:14px;line-height:1.8}
+body.locked{overflow:hidden}
+
+/* header */
+header{position:sticky;top:0;z-index:40;backdrop-filter:blur(14px);
+ background:linear-gradient(180deg,rgba(7,12,24,.94),rgba(7,12,24,.72));border-bottom:1px solid rgba(217,185,106,.12)}
+.hrow{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 0}
+.brand{display:flex;flex-direction:column;line-height:1.2}
+.brand b{font-family:Georgia,serif;letter-spacing:.24em;font-size:15px;color:var(--gold2);font-weight:600}
+.brand i{font-style:normal;font-size:10px;letter-spacing:.2em;color:var(--mut);text-transform:uppercase;margin-top:3px}
+.lsw{display:flex;gap:6px;background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:999px;padding:4px}
+.lsw button{cursor:pointer;border:0;background:transparent;color:var(--mut);font:inherit;font-size:12px;letter-spacing:.08em;
+ padding:6px 12px;border-radius:999px;transition:.2s}
+.lsw button.on{background:var(--gold);color:#171204;font-weight:700}
+.htitle{font-size:12px;color:var(--mut);letter-spacing:.14em;text-align:center;flex:1}
+@media(max-width:720px){.htitle{display:none}}
+
+/* hero */
+.hero{padding:64px 0 26px;position:relative}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(600px 300px at 50% 0%,rgba(217,185,106,.10),transparent 70%);pointer-events:none}
+.kick{font-size:11px;letter-spacing:.4em;color:var(--gold);text-transform:uppercase}
+h1.big{font-family:Georgia,"Times New Roman",serif;font-weight:600;font-size:clamp(38px,7vw,74px);line-height:1.05;
+ margin:14px 0 14px;letter-spacing:.01em;color:#f6efdf}
+html[dir=rtl] h1.big{font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic",serif;font-weight:700;line-height:1.25}
+.sub{font-size:clamp(15px,1.7vw,19px);color:#cfc6b4;max-width:70ch;margin:0 0 18px}
+.notice{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;color:#c9c0ae;
+ border:1px solid var(--line);border-radius:999px;padding:8px 16px;background:rgba(217,185,106,.05);max-width:100%}
+.notice b{color:var(--gold2);font-weight:600}
+.intro{margin-top:30px;padding:26px 28px;border:1px solid var(--line);border-radius:var(--r);
+ background:linear-gradient(180deg,rgba(20,30,52,.55),rgba(10,16,30,.55));font-size:clamp(15px,1.6vw,17.5px);color:#ded6c6}
+.intro p{margin:0}
+
+/* index */
+.index{padding:34px 0 8px}
+.ih{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:16px}
+.ih h2{font-family:Georgia,serif;font-size:clamp(22px,3vw,30px);margin:0;font-weight:600}
+html[dir=rtl] .ih h2{font-family:"Segoe UI",Tahoma,serif;font-weight:700}
+.ih span{font-size:12.5px;color:var(--mut)}
+.chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.chip{display:flex;align-items:center;gap:12px;padding:12px 14px;border:1px solid rgba(217,185,106,.13);border-radius:14px;
+ background:rgba(255,255,255,.02);color:var(--txt);transition:.2s;font-size:14px}
+.chip:hover{border-color:var(--line2);background:rgba(217,185,106,.07);transform:translateY(-2px)}
+.chip b{font-family:Georgia,serif;color:var(--gold);font-size:13px;letter-spacing:.06em;min-width:26px}
+.chip span{flex:1}
+
+/* sections */
+main{padding-bottom:40px}
+.sec{position:relative;padding:56px 0 10px;isolation:isolate}
+.sec-head{position:relative;padding-inline-end:min(32%,250px);min-height:150px}
+html[dir=rtl] .sec-head{padding-inline-end:min(34%,300px)}
+.sec-num{font-family:Georgia,serif;font-size:13px;letter-spacing:.3em;color:var(--gold);opacity:.9}
+.sec h2{font-family:Georgia,"Times New Roman",serif;font-weight:600;font-size:clamp(26px,3.6vw,40px);line-height:1.15;margin:8px 0 12px;color:#f4ecda}
+html[dir=rtl] .sec h2{font-family:"Segoe UI",Tahoma,serif;font-weight:700;line-height:1.3}
+.lead{color:#c9c1b0;font-size:clamp(15px,1.6vw,17px);max-width:62ch;margin:0}
+.art{position:absolute;inset-inline-end:0;top:-6px;width:min(30%,230px);height:150px;opacity:.45;z-index:0;pointer-events:none;filter:drop-shadow(0 0 22px color-mix(in srgb,var(--tint) 22%,transparent))}
+.art svg{width:100%;height:100%;display:block}
+.cards{position:relative;z-index:1;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-top:26px}
+.card{position:relative;border:1px solid rgba(217,185,106,.14);border-radius:16px;padding:22px 22px 20px;
+ background:linear-gradient(180deg,rgba(19,28,48,.78),rgba(10,16,30,.72));overflow:hidden;transition:.25s}
+.card:before{content:"";position:absolute;inset:0;background:radial-gradient(320px 160px at 100% 0%,color-mix(in srgb,var(--tint) 14%,transparent),transparent 70%);opacity:.9;pointer-events:none}
+.card:hover{transform:translateY(-3px);border-color:rgba(217,185,106,.3);box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.card h3{font-size:17.5px;margin:0 0 10px;color:var(--gold2);font-weight:600;line-height:1.5;position:relative}
+html[dir=rtl] .card h3{font-weight:700}
+.card p{margin:0;color:#d6cec0;font-size:15.5px;line-height:1.95;position:relative}
+html[dir=ltr] .card p{line-height:1.8}
+
+/* govs */
+.govs{padding:60px 0 10px}
+.govs h2{font-family:Georgia,serif;font-size:clamp(24px,3.2vw,34px);margin:0 0 10px;font-weight:600}
+html[dir=rtl] .govs h2{font-family:"Segoe UI",Tahoma,serif;font-weight:700}
+.govlead{color:var(--mut);max-width:70ch;margin:0 0 20px;font-size:15px}
+.ggrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.gov{border:1px solid rgba(217,185,106,.12);border-radius:14px;padding:16px 18px;background:rgba(255,255,255,.018);transition:.2s}
+.gov:hover{border-color:var(--line2);background:rgba(217,185,106,.05)}
+.gov b{display:block;color:var(--gold2);font-size:15.5px;margin-bottom:6px}
+.gov p{margin:0;color:#cfc7b8;font-size:14.5px;line-height:1.85}
+
+/* closing */
+.close{margin:64px 0 20px;padding:40px 32px;border:1px solid var(--line);border-radius:24px;
+ background:radial-gradient(600px 300px at 50% 0%,rgba(217,185,106,.10),transparent 70%),linear-gradient(180deg,rgba(19,28,48,.7),rgba(9,14,26,.8));
+ text-align:center}
+.close h2{font-family:Georgia,serif;font-size:clamp(24px,3vw,34px);margin:0 0 16px;color:var(--gold2)}
+html[dir=rtl] .close h2{font-family:"Segoe UI",Tahoma,serif;font-weight:700}
+.close p{color:#ded6c6;font-size:clamp(15px,1.6vw,17px);max-width:70ch;margin:0 auto 14px;text-align:start}
+footer{border-top:1px solid rgba(217,185,106,.12);padding:26px 0 40px;margin-top:30px}
+.frow{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;color:var(--mut);font-size:12.5px}
+.frow b{font-family:Georgia,serif;letter-spacing:.22em;color:var(--gold2);font-weight:600}
+.totop{color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:12px}
+.totop:hover{color:var(--gold2);border-color:var(--line2)}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+
+@media(max-width:860px){
+ .sec-head{padding-inline-end:0;min-height:0}
+ .art{position:relative;inset-inline-end:auto;top:auto;width:150px;margin:0 0 6px;opacity:.5}
+ .cards{grid-template-columns:1fr}
+ .hero{padding:44px 0 18px}
+ .intro{padding:20px 18px}
+ .gl{grid-template-columns:1fr}
+ .lsw button{padding:6px 9px}
 }
-.space{
- position:fixed;
- inset:0;
- overflow:hidden;
- z-index:-1;
- pointer-events:none;
- background:
- radial-gradient(ellipse at 12% 18%,rgba(99,55,145,.30),transparent 42%),
- radial-gradient(ellipse at 85% 55%,rgba(25,85,120,.23),transparent 45%),
- radial-gradient(ellipse at 45% 95%,rgba(145,91,47,.15),transparent 43%),
- #080914;
-}
-.stars{
- position:absolute;
- inset:-50%;
- opacity:.8;
- background-image:
- radial-gradient(2px 2px at 10% 20%,#fff 98%,transparent),
- radial-gradient(1px 1px at 30% 60%,#e9d8a4 98%,transparent),
- radial-gradient(1px 1px at 50% 30%,#fff 98%,transparent),
- radial-gradient(2px 2px at 70% 10%,#fff 98%,transparent),
- radial-gradient(1px 1px at 85% 75%,#d8b66a 98%,transparent),
- radial-gradient(1px 1px at 95% 40%,#fff 98%,transparent);
- background-size:290px 260px;
- animation:starMove 100s linear infinite;
-}
-@keyframes starMove{
- to{transform:translateY(180px)}
-}
-.nebula{
- position:absolute;
- width:600px;
- height:420px;
- border-radius:50%;
- filter:blur(90px);
- opacity:.2;
- background:#67418b;
- left:-300px;
- top:20%;
-}
-.nebula.two{
- background:#246d83;
- left:auto;
- right:-300px;
- top:65%;
-}
-.planet{
- position:absolute;
- border-radius:50%;
- box-shadow:inset -30px -25px 55px #0009,0 0 55px #9a8ac522;
-}
-.planet.one{
- width:180px;
- height:180px;
- right:-90px;
- top:18%;
- background:repeating-linear-gradient(
-  15deg,#765b78 0 9px,#b18a79 10px 15px,#463d60 16px 24px
- );
-}
-.ring{
- position:absolute;
- width:270px;
- height:75px;
- right:-135px;
- top:calc(18% + 65px);
- border:12px solid #cdae7655;
- border-radius:50%;
- transform:rotate(-22deg);
-}
-.planet.two{
- width:110px;
- height:110px;
- left:-55px;
- top:62%;
- background:radial-gradient(circle at 30% 25%,#d5a77e,#8a554e 45%,#302b4d 80%);
-}
-.planet.three{
- width:75px;
- height:75px;
- right:8%;
- bottom:8%;
- background:radial-gradient(circle at 30% 25%,#a9c5c6,#466c81 48%,#172b4c 80%);
-}
-header{
- position:sticky;
- top:0;
- z-index:10;
- display:flex;
- align-items:center;
- justify-content:space-between;
- flex-wrap:wrap;
- gap:12px;
- padding:12px 5%;
- background:#070914ed;
- border-bottom:1px solid #d8b66a44;
- backdrop-filter:blur(14px);
-}
-.logo{
- color:#f5df9e;
- font-weight:bold;
- letter-spacing:3px;
- font-size:19px;
-}
-.langbar{
- display:flex;
- gap:7px;
- flex-wrap:wrap;
-}
-.langbar button{
- background:#191b2d;
- color:#eee;
- border:1px solid #49465b;
- padding:7px 13px;
- border-radius:22px;
- cursor:pointer;
-}
-.langbar button.active{
- background:#d8b66a;
- color:#171321;
-}
-main{
- width:min(980px,92%);
- margin:auto;
-}
-.screen{
- min-height:calc(100vh - 65px);
- display:flex;
- align-items:center;
- justify-content:center;
- padding:35px 0;
-}
-.panel,.article{
- background:rgba(12,15,31,.93);
- border:1px solid #d8b66a44;
- border-radius:22px;
- box-shadow:0 20px 70px #0006;
- backdrop-filter:blur(12px);
-}
-.panel{
- width:min(680px,100%);
- padding:clamp(24px,5vw,48px);
- text-align:center;
-}
-.eyebrow{
- color:#d8b66a;
- letter-spacing:2px;
- font-size:13px;
-}
-h1{
- font-size:clamp(35px,6vw,58px);
- line-height:1.35;
- color:#f5df9e;
- margin:12px 0;
-}
-h2{
- font-size:clamp(25px,4vw,36px);
- line-height:1.5;
- color:#f5df9e;
-}
-h3{color:#d8b66a}
-p{color:#dedbe5}
-.gold{
- border:0;
- border-radius:30px;
- padding:12px 26px;
- margin:12px 4px;
- background:linear-gradient(120deg,#b38a42,#f3dda0,#b38a42);
- color:#171321;
- font-size:15px;
- font-weight:bold;
- cursor:pointer;
- transition:.2s;
-}
-.gold:hover{
- transform:translateY(-2px);
- filter:brightness(1.08);
-}
-.gold:disabled{
- opacity:.45;
- cursor:not-allowed;
- transform:none;
-}
-.language-choice{
- display:grid;
- grid-template-columns:repeat(3,1fr);
- gap:12px;
- margin-top:28px;
-}
-.language-choice button{
- min-height:90px;
- border:1px solid #d8b66a55;
- border-radius:15px;
- background:#ffffff09;
- color:#f5df9e;
- font-size:18px;
- font-weight:bold;
- cursor:pointer;
- transition:.2s;
-}
-.language-choice button:hover{
- background:#d8b66a22;
- transform:translateY(-3px);
-}
-.language-choice small{
- display:block;
- color:#b9b4c4;
- font-size:12px;
- font-weight:normal;
-}
-input{
- display:block;
- width:100%;
- padding:15px;
- margin:18px 0;
- background:#ffffff0b;
- border:1px solid #d8b66a66;
- border-radius:12px;
- color:white;
- font-size:17px;
- outline:none;
-}
-input:focus{border-color:#f5df9e}
-.waiting-box{
- margin-top:20px;
- padding:20px;
- border:1px solid #d8b66a33;
- background:#ffffff06;
- border-radius:16px;
-}
-.countdown{
- font-size:48px;
- color:#f5df9e;
- font-weight:bold;
-}
-.progress{
- height:8px;
- background:#29283a;
- border-radius:20px;
- overflow:hidden;
- margin:12px 0;
-}
-.progress-fill{
- height:100%;
- width:0;
- background:linear-gradient(90deg,#9b7537,#f5df9e);
- transition:width 1s linear;
-}
-.article{
- padding:clamp(22px,4vw,42px);
- margin:25px 0;
-}
-.article-content p{
- font-size:16px;
- margin:13px 0 20px;
- white-space:pre-wrap;
-}
-.note{
- border-inline-start:3px solid #d8b66a;
- padding:12px 17px;
- background:#d8b66a0c;
-}
-.article-nav{
- display:flex;
- justify-content:center;
- flex-wrap:wrap;
- gap:10px;
-}
-.article-nav a{
- color:#f5df9e;
- text-decoration:none;
- border:1px solid #d8b66a55;
- border-radius:20px;
- padding:7px 14px;
-}
-footer{
- text-align:center;
- padding:35px 12px;
- color:#aaa6b5;
- border-top:1px solid #d8b66a33;
-}
-footer strong{
- display:block;
- color:#d8b66a;
- letter-spacing:3px;
- font-size:18px;
-}
-[hidden]{display:none!important}
-@media(max-width:600px){
- header{padding:10px 3%}
- .logo{font-size:14px;letter-spacing:1px}
- .language-choice{grid-template-columns:1fr}
- .language-choice button{min-height:65px}
- .panel{padding:24px 18px}
-}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+#gate .gsub{margin:0 0 4px;color:var(--gold2);letter-spacing:.18em;font-size:12px;text-transform:uppercase}
+#gate .gline{margin:0 0 6px;color:#cfc6b4;font-size:15px}
+#gate .gnote{font-size:11.5px}
+
+.flagwrap{display:flex;justify-content:center;margin:14px 0 16px}
+.flag{width:96px;height:auto;display:block;border-radius:3px;
+ box-shadow:0 10px 24px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.18)}
+.heroart{margin:34px 0 0;position:relative}
+.heroart svg{width:100%;height:clamp(160px,24vw,300px);display:block}
+@media(max-width:640px){.flag{width:78px}.heroart{margin-top:26px}}
+
+.flag.globe{box-shadow:none;border-radius:0;width:104px}
+@media(max-width:640px){.flag.globe{width:84px}}
 </style>
 </head>
+<body class="locked">
 
-<body>
-
-<div class="space" aria-hidden="true">
- <div class="stars"></div>
- <div class="nebula"></div>
- <div class="nebula two"></div>
- <div class="planet one"></div>
- <div class="ring"></div>
- <div class="planet two"></div>
- <div class="planet three"></div>
+<div id="gate" role="dialog" aria-modal="true" aria-label="Language / اللغة / Sprache">
+ <div class="gbox">
+  <div class="gkick">ELIAS SPIRIT · 2027</div>
+  <h1>توقعات ٢٠٢٧</h1>
+  <p class="gsub">Prognose 2027 · Predictions 2027</p>
+  <p class="gline">اختار لغتك · Choose your language · Wähle deine Sprache</p>
+  <div class="gl">
+   <button data-l="ar">العربية<span>Levantine</span></button>
+   <button data-l="en">English<span>English</span></button>
+   <button data-l="de">Deutsch<span>German</span></button>
+  </div>
+  <div class="gnote">الصفحة كلها بثلاث لغات، واللغة بتتغير بأي وقت من فوق.<br>This page is in three languages, and you can change the language anytime from the top.<br>Diese Seite gibt es in drei Sprachen, und du kannst die Sprache jederzeit oben ändern.</div>
+ </div>
 </div>
 
-<header>
- <div class="logo">ELIAS SPIRIT</div>
- <div class="langbar" id="topLanguages" hidden>
-  <button data-lang="ar">العربية</button>
-  <button data-lang="en">English</button>
-  <button data-lang="de">Deutsch</button>
+<header id="top">
+ <div class="wrap hrow">
+  <div class="brand"><b>ELIAS SPIRIT</b><i>WORLD · 2027</i></div>
+  <div class="htitle" id="hTitle">العالم ٢٠٢٧</div>
+  <div class="lsw" role="group" aria-label="Language">
+   <button data-l="ar">AR</button>
+   <button data-l="en">EN</button>
+   <button data-l="de">DE</button>
+  </div>
  </div>
 </header>
 
 <main>
+ <section class="wrap hero">
+  <div class="kick" id="kick">ELIAS SPIRIT · 2027</div>
+  <h1 class="big" id="bigTitle">العالم ٢٠٢٧</h1>
+  <div class="flagwrap"><svg class="flag globe" viewBox="0 0 96 96" role="img" aria-label="World"><circle cx="48" cy="48" r="34" fill="#0b1424" stroke="#d9b96a" stroke-width="1.6"/><ellipse cx="48" cy="48" rx="14" ry="34" fill="none" stroke="#d9b96a" stroke-width="1.1" opacity=".75"/><path d="M16 34h64M14 48h68M16 62h64" fill="none" stroke="#d9b96a" stroke-width="1.1" opacity=".55"/><circle cx="48" cy="14" r="2.4" fill="#d9b96a"/><circle cx="80" cy="40" r="1.8" fill="#d9b96a" opacity=".8"/></svg></div>
+  <p class="sub" id="sub"></p>
+  <div class="notice" id="notice"></div>
+  <div class="intro rv"><p id="introTx"></p></div>
 
-<!-- PAGE 1: LANGUAGE SELECTION -->
-<section class="screen" id="languagePage">
- <div class="panel">
-  <div class="eyebrow">✦ ELIAS SPIRIT • 2027 ✦</div>
-  <h1>ELIAS SPIRIT</h1>
-  <h2>Choose Your Language</h2>
-  <p>اختار اللغة اللي بتحب تتابع فيها رحلتك لتوقعات 2027.</p>
+  <div class="heroart" aria-hidden="true"><svg viewBox="0 0 1200 300" preserveAspectRatio="xMidYMid slice" fill="none" stroke="#d9b96a" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" opacity=".62"><circle cx="140" cy="44" r="1.3"/><circle cx="330" cy="28" r="1"/><circle cx="520" cy="56" r="1.1"/><circle cx="700" cy="34" r="1.2"/><circle cx="900" cy="52" r="1"/><circle cx="1090" cy="30" r="1.2"/><circle cx="600" cy="150" r="112" opacity=".9"/><ellipse cx="600" cy="150" rx="46" ry="112" opacity=".55"/><ellipse cx="600" cy="150" rx="86" ry="112" opacity=".3"/><path d="M488 96h224M482 126h236M480 150h240M482 174h236M488 204h224" opacity=".35"/><path d="M600 38c-42 34-42 190 0 224M600 38c42 34 42 190 0 224" opacity=".25"/><ellipse cx="600" cy="150" rx="168" ry="60" transform="rotate(-18 600 150)" stroke-dasharray="5 8" opacity=".5"/><circle cx="742" cy="98" r="4.5"/><path d="M742 98l14-10" opacity=".6"/><circle cx="452" cy="206" r="3.6" opacity=".8"/><path d="M104 232l38-26 30 18 34-30 30 22 26-18 30 34z" opacity=".5"/><path d="M912 232l34-22 28 16 32-26 28 20 26-16 30 28z" opacity=".5"/><path d="M80 252h1040" opacity=".45"/><path d="M120 268q40-10 80 0t80 0t80 0t80 0t80 0t80 0t80 0t80 0t80 0t80 0t80 0" opacity=".3"/></svg></div>
+ </section>
 
-  <div class="language-choice">
-   <button onclick="chooseLanguage('ar')">
-    العربية
-    <small>اللغة العربية</small>
-   </button>
-   <button onclick="chooseLanguage('en')">
-    English
-    <small>English language</small>
-   </button>
-   <button onclick="chooseLanguage('de')">
-    Deutsch
-    <small>Deutsche Sprache</small>
-   </button>
+ <nav class="wrap index" aria-label="Index">
+  <div class="ih"><h2 id="idxTitle">فهرس التوقعات</h2><span id="idxHint"></span></div>
+  <div class="chips" id="chips"></div>
+ </nav>
+
+ <div class="wrap" id="content"></div>
+
+ <section class="wrap govs" id="govs"></section>
+
+ <section class="wrap">
+  <div class="close rv">
+   <h2 id="closeTitle"></h2>
+   <div id="closeTx"></div>
   </div>
- </div>
-</section>
-
-<!-- PAGE 2: NICKNAME -->
-<section class="screen" id="namePage" hidden>
- <div class="panel">
-  <div class="eyebrow">ELIAS SPIRIT</div>
-  <h1 data-t="nameTitle"></h1>
-  <p data-t="nameIntro"></p>
-  <input id="nickname" maxlength="35" placeholder="">
-  <button class="gold" onclick="beginWaiting()" data-t="continue"></button>
-  <p class="note" data-t="privacy"></p>
- </div>
-</section>
-
-<!-- PAGE 3: 15-SECOND WAIT -->
-<section class="screen" id="waitingPage" hidden>
- <div class="panel">
-  <div class="eyebrow">✦ ELIAS SPIRIT ✦</div>
-  <h1 data-t="preparing"></h1>
-  <h2 id="guestName"></h2>
-
-  <div class="waiting-box">
-   <p id="teaser"></p>
-   <div class="countdown" id="countdown">15</div>
-   <div data-t="seconds"></div>
-   <div class="progress">
-    <div class="progress-fill" id="progressFill"></div>
-   </div>
-   <button class="gold" id="enterButton" disabled onclick="openPredictions()" data-t="enter"></button>
-  </div>
- </div>
-</section>
-
-<!-- PAGE 4: PREDICTIONS -->
-<section id="predictionsPage" hidden>
-
- <div class="article" style="text-align:center">
-  <div class="eyebrow">WELCOME TO ELIAS SPIRIT</div>
-  <h1 data-t="predictionsTitle"></h1>
-  <p data-t="predictionsIntro"></p>
-
-  <div class="article-nav">
-   <a href="#article1" data-t="navOne"></a>
-   <a href="#article2" data-t="navTwo"></a>
-  </div>
-
-  <p class="note" data-t="disclaimer"></p>
- </div>
-
- <article class="article" id="article1">
-  <div class="eyebrow" data-t="oneLabel"></div>
-  <h2 data-t="oneTitle"></h2>
-  <div class="article-content" id="articleOne"></div>
- </article>
-
- <article class="article" id="article2">
-  <div class="eyebrow" data-t="twoLabel"></div>
-  <h2 data-t="twoTitle"></h2>
-  <div class="article-content" id="articleTwo"></div>
- </article>
-
- <article class="article">
-  <h2 data-t="finalTitle"></h2>
-  <p data-t="finalText"></p>
- </article>
-
-</section>
+ </section>
 </main>
 
 <footer>
- <strong>ELIAS SPIRIT</strong>
- <div>Personal Predictions • 2027</div>
- <p>© 2027 ELIAS SPIRIT</p>
+ <div class="wrap frow">
+  <b>ELIAS SPIRIT</b>
+  <span id="footTitle"></span>
+  <a href="#top" class="totop" id="toTop">رجوع لفوق</a>
+ </div>
 </footer>
 
-<script>
-const translations={
- ar:{
-  nameTitle:"أهلاً بك في ELIAS SPIRIT",
-  nameIntro:"اختار اسم مستعار لتبدأ رحلتك نحو توقعات 2027.",
-  nickname:"اكتب اسمك المستعار هنا...",
-  continue:"متابعة",
-  privacy:"الاسم المستعار بيظهر خلال الزيارة فقط، وما بينبعت لأي جهة.",
-  preparing:"عم نحضّر رحلتك...",
-  seconds:"ثانية متبقية",
-  enter:"ادخل إلى التوقعات",
-  predictionsTitle:"توقعات إلياس الشخصية لعام 2027",
-  predictionsIntro:"أهلاً بك في عالم توقعات إلياس الشخصية.",
-  navOne:"المقال الأول",
-  navTwo:"المقال الثاني",
-  disclaimer:"هيدي توقعات إلياس الشخصية، وما بتشكّل معلومات مؤكدة أو ضماناً لوقوع الأحداث.",
-  oneLabel:"التوقع الأول",
-  oneTitle:"2027… سنة الاختراقات الإلكترونية وأزمات الكهرباء والاضطرابات المصرفية",
-  twoLabel:"التوقع الثاني",
-  twoTitle:"توقعات ٢٠٢٧ – سنة الفضائح والصدمات والانقلابات بالموازين",
-  finalTitle:"كلمة أخيرة",
-  finalText:"هيدي توقعات إلياس الشخصية لعام 2027، وما بتشكّل معلومات مؤكدة أو ضماناً لوقوع أي حدث.",
-  teasers:[
-   "أهلاً فيك بعالم ELIAS SPIRIT… رحلتنا بلّشت.",
-   "عم نجهّزلك توقعات التكنولوجيا والاقتصاد والملفات العالمية.",
-   "بقيت لحظات قليلة قبل فتح التوقعات.",
-   "استعد لاكتشاف المقالين الكاملين."
-  ]
- },
- en:{
-  nameTitle:"Welcome to ELIAS SPIRIT",
-  nameIntro:"Choose a nickname to begin your journey through the 2027 predictions.",
-  nickname:"Enter your nickname here...",
-  continue:"Continue",
-  privacy:"Your nickname is displayed during this visit only and is not sent anywhere.",
-  preparing:"Preparing your journey...",
-  seconds:"seconds remaining",
-  enter:"Enter the Predictions",
-  predictionsTitle:"Elias's Personal Predictions for 2027",
-  predictionsIntro:"Welcome to the world of Elias's personal predictions.",
-  navOne:"First Article",
-  navTwo:"Second Article",
-  disclaimer:"These are Elias's personal predictions. They are not confirmed information or a guarantee that events will occur.",
-  oneLabel:"First Prediction",
-  oneTitle:"2027… A Year of Cyberattacks, Electricity Crises and Banking Disruptions",
-  twoLabel:"Second Prediction",
-  twoTitle:"2027 Predictions – A Year of Scandals, Shocks and Shifting Power",
-  finalTitle:"A Final Word",
-  finalText:"These are Elias's personal predictions for 2027. They are not confirmed information or a guarantee that any event will occur.",
-  teasers:[
-   "Welcome to ELIAS SPIRIT… your journey is beginning.",
-   "We are preparing predictions about technology, the economy and global affairs.",
-   "Just a few moments remain before the predictions open.",
-   "Get ready to explore both complete articles."
-  ]
- },
- de:{
-  nameTitle:"Willkommen bei ELIAS SPIRIT",
-  nameIntro:"Wähle einen Spitznamen, um deine Reise durch die Vorhersagen für 2027 zu beginnen.",
-  nickname:"Gib hier deinen Spitznamen ein...",
-  continue:"Weiter",
-  privacy:"Dein Spitzname wird nur während dieses Besuchs angezeigt und nirgendwohin gesendet.",
-  preparing:"Deine Reise wird vorbereitet...",
-  seconds:"Sekunden verbleibend",
-  enter:"Zu den Vorhersagen",
-  predictionsTitle:"Elias' persönliche Vorhersagen für 2027",
-  predictionsIntro:"Willkommen in der Welt von Elias' persönlichen Vorhersagen.",
-  navOne:"Erster Artikel",
-  navTwo:"Zweiter Artikel",
-  disclaimer:"Dies sind Elias' persönliche Vorhersagen. Sie sind keine bestätigten Informationen und keine Garantie dafür, dass die Ereignisse eintreten.",
-  oneLabel:"Erste Vorhersage",
-  oneTitle:"2027… Ein Jahr der Cyberangriffe, Stromkrisen und Bankenstörungen",
-  twoLabel:"Zweite Vorhersage",
-  twoTitle:"Vorhersagen für 2027 – Ein Jahr der Skandale, Schocks und Machtverschiebungen",
-  finalTitle:"Ein abschließendes Wort",
-  finalText:"Dies sind Elias' persönliche Vorhersagen für 2027. Sie sind keine bestätigten Informationen und keine Garantie dafür, dass ein Ereignis eintreten wird.",
-  teasers:[
-   "Willkommen bei ELIAS SPIRIT… deine Reise beginnt.",
-   "Wir bereiten Vorhersagen zu Technologie, Wirtschaft und globalen Themen vor.",
-   "Nur noch wenige Augenblicke, bis die Vorhersagen geöffnet werden.",
-   "Mach dich bereit, beide vollständigen Artikel zu entdecken."
-  ]
+<script>window.__DATA={"ar":{"lang":"ar","dir":"rtl","ui":{"kicker":"ELIAS SPIRIT · 2027","title":"العالم ٢٠٢٧","subtitle":"قراءة شخصية لكل بلاد العالم بسنة ٢٠٢٧: أوروبا، الشرق الأوسط، أفريقيا، آسيا، الأميركتين، أوقيانوسيا، والملفات يلي بتحرك الكل.","notice":"كل اللي رح تقرأه هون هو توقعات شخصية من إلياس سبيريت، وما من الضروري إنها تصير، وما هو خبر مؤكد ولا تقرير.","gateTitle":"توقعات العالم ٢٠٢٧","gateText":"أهلا فيك بمساحة إلياس سبيريت. اختار لغتك وبلش قراءة سنة ٢٠٢٧ لكل بلاد العالم، قارة قارة وبلد بلد، مع الملفات يلي بتأثر على الكل.","gateChoose":"اختار اللغة","enter":"ادخل إلى التوقعات","index":"فهرس التوقعات","indexHint":"اضغط على أي قسم لتنتقل إليه","intro":"أنا إلياس. هيدي قراءتي للعالم بسنة ٢٠٢٧، مكتوبة متل ما بشوفها، بدون تزويق وبدون تهويل. بشوف سنة الاقتصاد فيها بيتحرك بحذر، والحروب ما رح توقف بضغطة زر، والمناخ رح يفرض نفسه على الجميع. رتبت الصفحة قارة قارة، وكل بلد إله توقع خاص فيه، وبآخر الصفحة ملفات بتأثر على كل الناس.","govTitle":"ملفات بتأثر على كل البلدان","govLead":"هالملفات رح تدور بكل العالم، وكل بلد رح يتأثر فيها بطريقته.","closeTitle":"كلمة أخيرة","closeText":"بشوف العالم هالسنة عم يمشي على خيط رفيع: اقتصاد بيتعب، وسياسة بتتشد، وناس عم تحاول تعيش. الفرق رح يصير بالأشياء الصغيرة: خبر بتتحقق منه قبل ما تنشره، ومصروف بترتبه قبل الغلاء، وصحة بتنتابعها قبل ما تتعبك.\n\nوآخر شي بقول: التوقعات ما بتحكم عليك، بتعطيك صورة. القرار بيضل لك، وأنا بس بشوف يلي جاي وبحكيه.","footer":"إلياس سبيريت — توقعات شخصية لسنة ٢٠٢٧","backTop":"رجوع لفوق","langLabel":"اللغة"},"sections":[{"id":"europe","art":"columns","num":"٠١","title":"أوروبا","lead":"أوروبا رح تعيش سنة اقتصادية مشدودة وأسئلة عن الأمن والطاقة والهجرة، وكل بلد رح يتعامل معها بطريقته.","cards":[["ألمانيا","بشوف ألمانيا سنة صناعة تحت ضغط، ونقاش عن الطاقة والهجرة، وقرارات مالية بتحتاج شجاعة."],["فرنسا","بشوف فرنسا سنة سياسية مشدودة، مع احتجاجات وقرارات أوروبية كبيرة."],["بريطانيا","بشوف بريطانيا سنة إصلاحات اقتصادية ونقاش ساخن عن الصحة والهجرة."],["إيطاليا","بشوف إيطاليا سنة استقرار حكومي مع ضغط على المالية العامة والهجرة."],["إسبانيا","بشوف إسبانيا سنة سياحة قوية وسجال عن الأقاليم والإسكان."],["البرتغال","بشوف البرتغال سنة هدوء سياسي مع تعب في الإسكان والأجور."],["هولندا","بشوف هولندا سنة حكومة عم تدور على توازن بين الاقتصاد والمناخ."],["بلجيكا","بشوف بلجيكا سنة مؤسسات أوروبية وملفات داخلية عن الطاقة والضرائب."],["لوكسمبورغ","بشوف لوكسمبورغ سنة مالية هادئة مع تنظيم أوروبي أكتر."],["سويسرا","بشوف سويسرا سنة استقرار وعلاقات أوروبية بدها ترتيب."],["النمسا","بشوف النمسا سنة حكومة تتعامل مع الاقتصاد والطاقة والهجرة."],["أيرلندا","بشوف أيرلندا سنة نمو مع ضغط على الإسكان والعلاقة مع بريطانيا."],["الدنمارك","بشوف الدنمارك سنة سياسة هجرة مشددة واقتصاد متماسك."],["السويد","بشوف السويد سنة أمنية ونقاش عن الجريمة والاندماج."],["النرويج","بشوف النرويج سنة نفط وطاقة نظيفة ودور دبلوماسي كبير."],["فنلندا","بشوف فنلندا سنة أمن على الحدود الروسية واستثمار دفاعي."],["آيسلندا","بشوف آيسلندا سنة براكين وطاقة وسياحة."],["بولندا","بشوف بولندا سنة دفاع واقتصاد قوي وخلافات مع بروكسل."],["التشيك","بشوف التشيك سنة صناعة وطاقة ونقاش أوروبي."],["سلوفاكيا","بشوف سلوفاكيا سنة سياسية متوترة وملفات إعلام."],["المجر","بشوف المجر سنة صدام مع الاتحاد الأوروبي واقتصاد متعب."],["رومانيا","بشوف رومانيا سنة انتخابات واقتصاد عم يدور على استثمار."],["بلغاريا","بشوف بلغاريا سنة حكومة جديدة وملف فساد ما بينتهي."],["كرواتيا","بشوف كرواتيا سنة سياحة قوية وضغط على الأسعار."],["سلوفينيا","بشوف سلوفينيا سنة مناخ وفيضانات وسياسة هادئة."],["صربيا","بشوف صربيا سنة احتجاجات وطريق أوروبي بطيء."],["البوسنة","بشوف البوسنة سنة سياسية حساسة وملف أوروبي معلق."],["الجبل الأسود","بشوف الجبل الأسود سنة سياحة واستثمار وخلافات داخلية."],["مقدونيا الشمالية","بشوف مقدونيا سنة حكومة تتعامل مع الاقتصاد والهوية."],["ألبانيا","بشوف ألبانيا سنة سياحة وعقارات وتقدم أوروبي بطيء."],["كوسوفو","بشوف كوسوفو سنة توتر مع صربيا واقتصاد هش."],["مولدوفا","بشوف مولدوفا سنة ضغط روسي وطريق أوروبي."],["أوكرانيا","بشوف أوكرانيا سنة حاسمة: ضغط عسكري، مفاوضات، وحاجة لدعم أوروبي."],["روسيا البيضاء","بشوف روسيا البيضاء سنة عزلة وضغط اقتصادي."],["روسيا","بشوف روسيا سنة عقوبات وتعب اقتصادي وملفات عسكرية مفتوحة."],["ليتوانيا","بشوف ليتوانيا سنة أمن ودفاع على الحدود."],["لاتفيا","بشوف لاتفيا سنة أمنية واقتصاد صغير بيتأقلم."],["إستونيا","بشوف إستونيا سنة رقمية ودفاع إلكتروني."],["مالطا","بشوف مالطا سنة سياحة ومالية وضغط هجرة."],["قبرص","بشوف قبرص سنة طاقة وملف الجزيرة المقسمة."]]},{"id":"mena","art":"region","num":"٠٢","title":"الشرق الأوسط والعالم العربي","lead":"منطقتنا رح تعيش سنة تحالفات جديدة وضغط اقتصادي، وفيها بلدان رح تكون عالواجهة كل أسبوع.","cards":[["تركيا","بشوف تركيا سنة اقتصاد حساس وتوازن صعب بين روسيا والغرب."],["إيران","بشوف إيران سنة ضغط داخلي وعقوبات وملف نووي مفتوح."],["العراق","بشوف العراق سنة خدمات ومحاصصة وضغط على الكهرباء والحدود."],["سوريا","بشوف سوريا سنة انتقال سياسي وإعمار بطيء وملفات أمنية."],["لبنان","بشوف لبنان سنة أسئلة عن السلاح والاقتصاد والانتخابات."],["الأردن","بشوف الأردن سنة اقتصادية صعبة مع دور دبلوماسي مهم."],["السعودية","بشوف السعودية سنة استثمارات كبرى ورياضة وإصلاحات سريعة."],["الإمارات","بشوف الإمارات سنة أعمال وذكاء اصطناعي ودور مالي كبير."],["قطر","بشوف قطر سنة غاز ودبلوماسية واستثمارات طويلة."],["الكويت","بشوف الكويت سنة مالية وسياسة برلمانية متعثرة."],["البحرين","بشوف البحرين سنة مالية واستثمار خليجي."],["عمان","بشوف عمان سنة توازن دبلوماسي واقتصاد عم يتنوع."],["اليمن","بشوف اليمن سنة هدنة هشة وأزمة إنسانية وملف بحري."],["فلسطين","بشوف فلسطين سنة ألم وملفات سياسية مفتوحة وإعمار مؤجل."],["إسرائيل","بشوف إسرائيل سنة سياسة داخلية وضغط أمني وملف غزة."],["مصر","بشوف مصر سنة اقتصادية صعبة ودور إقليمي وملف مياه."],["ليبيا","بشوف ليبيا سنة حكومة منقسمة ونفط وانتخابات مؤجلة."],["تونس","بشوف تونس سنة اقتصادية متعبة وسلطة مركزية."],["الجزائر","بشوف الجزائر سنة غاز وعلاقات مغربية مشدودة."],["المغرب","بشوف المغرب سنة استثمارات ورياضة ونمو اقتصادي."],["السودان","بشوف السودان سنة حرب وأزمة إنسانية ومفاوضات متعثرة."],["موريتانيا","بشوف موريتانيا سنة غاز وتوازن إقليمي."]]},{"id":"africa","art":"mountains","num":"٠٣","title":"أفريقيا","lead":"أفريقيا رح تعيش سنة ديون وموارد وتغيرات سياسية، وفيها بلدان رح تتقدم وبلدان رح تتعب أكتر.","cards":[["نيجيريا","بشوف نيجيريا سنة اقتصادية صعبة وأمن متقطع."],["جنوب أفريقيا","بشوف جنوب أفريقيا سنة طاقة وسياسة داخلية متوترة."],["إثيوبيا","بشوف إثيوبيا سنة اقتصادية وملف سد النيل."],["كينيا","بشوف كينيا سنة احتجاجات واقتصاد مثقل بالديون."],["تنزانيا","بشوف تنزانيا سنة استثمار وبنية تحتية."],["أوغندا","بشوف أوغندا سنة انتخابات ونفط قادم."],["غانا","بشوف غانا سنة ديون واقتصاد عم يتعافى."],["ساحل العاج","بشوف ساحل العاج سنة نمو وانتخابات."],["السنغال","بشوف السنغال سنة سياسية متوترة ونفط جديد."],["الكاميرون","بشوف الكاميرون سنة أزمة مناطق وأمن."],["الكونغو الديمقراطية","بشوف الكونغو سنة حرب شرق وموارد ضخمة."],["أنغولا","بشوف أنغولا سنة نفط وديون."],["موزمبيق","بشوف موزمبيق سنة غاز وتمرد شمالي."],["زيمبابوي","بشوف زيمبابوي سنة اقتصادية صعبة وعملة متعبة."],["زامبيا","بشوف زامبيا سنة ديون وتعدين."],["مالي","بشوف مالي سنة عسكرية وأمن متقطع."],["النيجر","بشوف النيجر سنة عسكرية ويورانيوم."],["بوركينا فاسو","بشوف بوركينا سنة أمن وتغيير تحالفات."],["تشاد","بشوف تشاد سنة سياسة وأمن حدودي."],["الصومال","بشوف الصومال سنة أمن وملف بحري."],["رواندا","بشوف رواندا سنة نمو وخلاف مع جيران."],["بوروندي","بشوف بوروندي سنة اقتصادية هادئة."],["مدغشقر","بشوف مدغشقر سنة مناخ وفقر."],["مالاوي","بشوف مالاوي سنة زراعة وأزمة مالية."],["بوتسوانا","بشوف بوتسوانا سنة تعدين وسياسة هادئة."],["ناميبيا","بشوف ناميبيا سنة هيدروجين وتعدين."],["ليسوتو","بشوف ليسوتو سنة مياه وسياسة."],["إسواتيني","بشوف إسواتيني سنة داخلية هادئة."],["غينيا","بشوف غينيا سنة عسكرية وتعدين."],["سيراليون","بشوف سيراليون سنة اقتصادية."],["ليبيريا","بشوف ليبيريا سنة فقر وإصلاح."],["توغو","بشوف توغو سنة سياسة وأمن."],["بنين","بشوف بنين سنة أمن شمالي واقتصاد."],["غامبيا","بشوف غامبيا سنة سياسة ومساعدات."],["غينيا بيساو","بشوف غينيا بيساو سنة عدم استقرار."],["الرأس الأخضر","بشوف الرأس الأخضر سنة سياحة."],["ساو تومي","بشوف ساو تومي سنة نفط محتمل."],["الكونغو","بشوف الكونغو سنة نفط وسياسة."],["الغابون","بشوف الغابون سنة عسكرية ونفط."],["غينيا الاستوائية","بشوف غينيا الاستوائية سنة نفط وسلطة."],["أفريقيا الوسطى","بشوف أفريقيا الوسطى سنة أمن وميليشيات."],["جنوب السودان","بشوف جنوب السودان سنة هشاشة ونفط."],["إريتريا","بشوف إريتريا سنة عزلة وتجنيد."],["جيبوتي","بشوف جيبوتي سنة موانئ وقواعد عسكرية."],["موريشيوس","بشوف موريشيوس سنة سياحة ومالية."],["سيشل","بشوف سيشل سنة سياحة ومناخ."],["جزر القمر","بشوف جزر القمر سنة فقر ومساعدات."]]},{"id":"asia","art":"globe","num":"٠٤","title":"آسيا","lead":"آسيا رح تضل محرك الاقتصاد العالمي، ومعها رح تجي أكبر التوترات وأكبر الفرص.","cards":[["الصين","بشوف الصين سنة نمو بطيء وملف تايوان وضغط أميركي."],["الهند","بشوف الهند سنة نمو وانتخابات محلية وتوتر باكستاني."],["اليابان","بشوف اليابان سنة حكومة جديدة واقتصاد وشيخوخة سكان."],["كوريا الجنوبية","بشوف كوريا الجنوبية سنة سياسة وتكنولوجيا وتوتر مع الشمال."],["كوريا الشمالية","بشوف كوريا الشمالية سنة تجارب وتوتر إقليمي."],["باكستان","بشوف باكستان سنة اقتصادية وديون وأمن."],["بنغلاديش","بشوف بنغلاديش سنة سياسية بعد التغيير ومناخ قاسي."],["سريلانكا","بشوف سريلانكا سنة تعاف اقتصادي بطيء."],["نيبال","بشوف نيبال سنة سياسة وسياحة جبلية."],["بوتان","بشوف بوتان سنة هدوء وسياحة محدودة."],["المالديف","بشوف المالديف سنة سياحة وديون."],["أفغانستان","بشوف أفغانستان سنة عزلة وأزمة إنسانية."],["إندونيسيا","بشوف إندونيسيا سنة اقتصادية وانتخابات محلية."],["ماليزيا","بشوف ماليزيا سنة استثمار وتكنولوجيا."],["سنغافورة","بشوف سنغافورة سنة مالية وتجارة."],["تايلاند","بشوف تايلاند سنة سياحة وسياسة متعثرة."],["فيتنام","بشوف فيتنام سنة تصنيع ونمو سريع."],["الفلبين","بشوف الفلبين سنة أعاصير وسياسة."],["كمبوديا","بشوف كمبوديا سنة سياسة واستثمار صيني."],["لاوس","بشوف لاوس سنة ديون ومشاريع كبيرة."],["ميانمار","بشوف ميانمار سنة حرب أهلية وعزلة."],["بروناي","بشوف بروناي سنة نفط وهدوء."],["تيمور الشرقية","بشوف تيمور سنة نفط واقتصاد هش."],["منغوليا","بشوف منغوليا سنة تعدين وتوازن بين جيران."],["كازاخستان","بشوف كازاخستان سنة نفط وإصلاحات."],["أوزبكستان","بشوف أوزبكستان سنة استثمار وانفتاح."],["تركمانستان","بشوف تركمانستان سنة غاز وعزلة."],["قيرغيزستان","بشوف قيرغيزستان سنة سياسة متوترة."],["طاجيكستان","بشوف طاجيكستان سنة أمن ومياه."],["أذربيجان","بشوف أذربيجان سنة غاز ونفوذ إقليمي."],["أرمينيا","بشوف أرمينيا سنة سلام هش واقتصاد متعب."],["جورجيا","بشوف جورجيا سنة احتجاجات وطريق أوروبي."]]},{"id":"namerica","art":"city","num":"٠٥","title":"أميركا الشمالية والوسطى","lead":"هالمنطقة رح تحدد إيقاع الاقتصاد العالمي، وفيها ملفات هجرة وأمن وتجارة.","cards":[["الولايات المتحدة","بشوف أميركا سنة سياسة داخلية حادة واقتصاد وملف الصين."],["كندا","بشوف كندا سنة انتخابات وإسكان وتجارة."],["المكسيك","بشوف المكسيك سنة أمن وتجارة وهجرة."],["غواتيمالا","بشوف غواتيمالا سنة سياسة وهجرة."],["هندوراس","بشوف هندوراس سنة انتخابات وأمن."],["السلفادور","بشوف السلفادور سنة أمن وسياسة."],["نيكاراغوا","بشوف نيكاراغوا سنة سلطة وعزلة."],["كوستاريكا","بشوف كوستاريكا سنة بيئة وسياحة."],["بنما","بشوف بنما سنة قناة وتجارة عالمية."],["كوبا","بشوف كوبا سنة أزمة طاقة وهجرة."],["هايتي","بشوف هايتي سنة عصابات وأزمة إنسانية."],["جمهورية الدومينيكان","بشوف الدومينيكان سنة سياحة ونمو."],["جامايكا","بشوف جامايكا سنة سياحة وديون."],["ترينيداد وتوباغو","بشوف ترينيداد سنة غاز وجريمة."],["الباهاما","بشوف الباهاما سنة سياحة وأعاصير."],["باربادوس","بشوف باربادوس سنة سياحة ومناخ."],["بليز","بشوف بليز سنة سياحة."],["سانت لوسيا","بشوف سانت لوسيا سنة سياحة."],["غرينادا","بشوف غرينادا سنة سياحة."],["أنتيغوا وبربودا","بشوف أنتيغوا سنة سياحة."],["سانت فينسنت","بشوف سانت فينسنت سنة براكين وسياحة."],["دومينيكا","بشوف دومينيكا سنة مناخ."],["سانت كيتس ونيفيس","بشوف سانت كيتس سنة سياحة."]]},{"id":"samerica","art":"people","num":"٠٦","title":"أميركا الجنوبية","lead":"أميركا الجنوبية رح تعيش سنة انتخابات وتعدين وضغط اقتصادي، مع فرص كبيرة بالطاقة والغذاء.","cards":[["البرازيل","بشوف البرازيل سنة انتخابات ومناخ وزراعة."],["الأرجنتين","بشوف الأرجنتين سنة اقتصادية صعبة وتعديلات مؤلمة."],["تشيلي","بشوف تشيلي سنة انتخابات ونحاس."],["كولومبيا","بشوف كولومبيا سنة أمن وسلام هش."],["بيرو","بشوف بيرو سنة سياسية متوترة وتعدين."],["فنزويلا","بشوف فنزويلا سنة نفط وضغط خارجي."],["الإكوادور","بشوف الإكوادور سنة أمن وطاقة."],["بوليفيا","بشوف بوليفيا سنة انتخابات واقتصاد."],["باراغواي","بشوف باراغواي سنة زراعة وتجارة."],["أوروغواي","بشوف أوروغواي سنة استقرار."],["غيانا","بشوف غيانا سنة نفط ونزاع حدودي."],["سورينام","بشوف سورينام سنة نفط واقتصاد هش."]]},{"id":"oceania","art":"coast","num":"٠٧","title":"أوقيانوسيا","lead":"أوقيانوسيا رح تعيش سنة مناخ وتنافس نفوذ، والجزر الصغيرة رح تكون عالخط الأول بالخطر.","cards":[["أستراليا","بشوف أستراليا سنة اقتصادية وعلاقة حذرة مع الصين."],["نيوزيلندا","بشوف نيوزيلندا سنة اقتصادية ومناخ."],["بابوا غينيا الجديدة","بشوف بابوا سنة موارد واضطراب سياسي."],["فيجي","بشوف فيجي سنة مناخ وسياحة."],["جزر سليمان","بشوف جزر سليمان سنة تنافس نفوذ."],["فانواتو","بشوف فانواتو سنة كوارث وإعمار."],["ساموا","بشوف ساموا سنة مناخ ومساعدات."],["تونغا","بشوف تونغا سنة براكين ومناخ."],["كيريباتي","بشوف كيريباتي سنة بحر وتغير مناخ."],["ميكرونيزيا","بشوف ميكرونيزيا سنة مساعدات واتفاق دفاعي."],["بالاو","بشوف بالاو سنة سياحة."],["جزر مارشال","بشوف مارشال سنة مناخ واتفاق أميركي."],["ناورو","بشوف ناورو سنة هشاشة اقتصادية."],["توفالو","بشوف توفالو سنة تغير مناخ."]]},{"id":"economy","art":"money","num":"٠٨","title":"الاقتصاد العالمي","lead":"الاقتصاد رح يمشي السنة بحذر: أسعار فايدة، ديون، وتجارة بتتغير خريطتها.","cards":[["الأسعار والفائدة","بشوف الأسعار تنزل ببطء، والفايدة تنخفض بتردد. القرارات رح تتأخر، والناس رح تحس الفرق على دفعات."],["الديون","بشوف ديون الدول تتعب أكتر، ومفاوضات إعادة جدولة بتزيد. البلدان الصغيرة رح تكون الأكثر عرضة."],["التجارة والرسوم","بشوف رسوما وتوترا تجاريا بين القوى الكبرى، وسلاسل توريد عم تدور على بدائل. الكلفة رح تنزل على المستهلك."]]},{"id":"climate","art":"fire","num":"٠٩","title":"المناخ والكوارث","lead":"المناخ رح يفرض نفسه السنة بأحداث قاسية، والاستعداد رح يفرق أكتر من الكلام.","cards":[["الحرارة والجفاف","بشوف موجات حر أطول وجفاف بمناطق زراعية. المي رح تصير ملف سياسي ببلدات كتير."],["الفيضانات والعواصف","بشوف عواصف قوية وفيضانات مفاجئة بمدن ما بتتحمل. الخسائر رح تكون بالبنية التحتية والناس."],["الزلازل والاستعداد","بشوف هزات وزلازل بمناطق معروفة، واستعداد ضعيف ببلدان كتير. الوعي رح ينقذ أكتر من أي خطة."]]},{"id":"conflicts","art":"border","num":"١٠","title":"الحروب والتوترات","lead":"العالم رح يضل فيه حروب ونزاعات، بس السنة رح تشهد محاولات جدية لتهدئة بعضها.","cards":[["الحروب المفتوحة","بشوف حربين أو تلاتة بيضلوا مفتوحين، مع مفاوضات بتفتح وتسكر. المدنيون رح يدفعوا الثمن الأكبر."],["التوترات البحرية","بشوف توتر على الممرات البحرية وتهديدات للملاحة. أسعار الشحن رح تتأثر مباشرة."],["السلاح والردع","بشوف سباق تسليح ورسائل ردع متبادلة. الحوار رح يضل مفتوح تحت سطح التهديد."]]}],"govs":[["الطاقة","بشوف أسعار الطاقة تتمايل، وتحول تدريجي للطاقة النظيفة. البلدان المستوردة رح تحس الضغط أكتر."],["الغذاء","بشوف أسعار الغذاء تتأثر بالمناخ والشحن. الأمن الغذائي رح يرجع عالطاولة بكل منطقة."],["الذكاء الاصطناعي","بشوف قوانين جديدة للذكاء الاصطناعي، وسوق عمل بيتغير بسرعة. اللي بيتعلم بوقت رح يربح."],["الشحن البحري","بشوف الممرات البحرية تحت مراقبة، وكلفة نقل أعلى. التجارة رح تدور على طرق بديلة."],["الديون العامة","بشوف ديون الدول تكبر، وفوائد تثقل الموازنات. الشروط رح تكون أصعب."],["الهجرة واللجوء","بشوف ضغط هجرة أكتر وسياسات أشد. البلدان المستقبلة رح تعيد حساباتها."]]},"en":{"lang":"en","dir":"ltr","ui":{"kicker":"ELIAS SPIRIT · 2027","title":"The World 2027","subtitle":"A personal reading for every country in the world in 2027: Europe, the Middle East, Africa, Asia, the Americas, Oceania, and the files that move everyone.","notice":"Everything you read here is a personal prediction from Elias Spirit. It does not have to happen, and it is not confirmed news or a report.","gateTitle":"World predictions 2027","gateText":"Welcome to the space of Elias Spirit. Choose your language and start reading the year 2027 for every country in the world, continent by continent and country by country, with the files that affect everyone.","gateChoose":"Choose your language","enter":"Enter the predictions","index":"Predictions index","indexHint":"Tap any section to jump to it","intro":"I am Elias. This is my reading of the world for 2027, written the way I see it, without decoration and without exaggeration. I see a year where the economy moves with caution, where wars do not stop at the push of a button, and where the climate imposes itself on everyone. I arranged the page continent by continent, every country has its own prediction, and at the end there are files that affect all people.","govTitle":"Files that affect every country","govLead":"These files will move across the whole world, and every country will feel them in its own way.","closeTitle":"A last word","closeText":"I see the world this year walking on a thin line: an economy that tires, politics that tightens, and people trying to live. The difference will come from small things: a piece of news you check before you share it, expenses you sort before prices rise, and health you follow before it wears you down.\n\nAnd one last thing: predictions do not rule over you, they give you a picture. The decision stays yours, and I only see what is coming and say it.","footer":"Elias Spirit — personal predictions for 2027","backTop":"Back to top","langLabel":"Language"},"sections":[{"id":"europe","art":"columns","num":"01","title":"Europe","lead":"Europe will live a tight economic year with questions about security, energy and migration, and each country will handle it in its own way.","cards":[["Germany","I see Germany facing a year of industry under pressure, an argument about energy and migration, and financial decisions that need courage."],["France","I see France in a tense political year, with protests and big European decisions."],["United Kingdom","I see Britain in a year of economic fixes and a heated argument about health and migration."],["Italy","I see Italy stable in government, with pressure on public finances and migration."],["Spain","I see Spain with strong tourism and a debate about the regions and housing."],["Portugal","I see Portugal politically calm, with strain in housing and wages."],["Netherlands","I see the Netherlands with a government looking for balance between the economy and the climate."],["Belgium","I see Belgium as a year of European institutions and domestic files on energy and taxes."],["Luxembourg","I see Luxembourg quiet in finance, with more European regulation."],["Switzerland","I see Switzerland steady, with European relations that need sorting."],["Austria","I see Austria with a government dealing with the economy, energy and migration."],["Ireland","I see Ireland growing, with pressure on housing and on the relationship with Britain."],["Denmark","I see Denmark with a strict migration policy and a solid economy."],["Sweden","I see Sweden focused on security and on a debate about crime and integration."],["Norway","I see Norway with oil, clean energy and a big diplomatic role."],["Finland","I see Finland focused on security at the Russian border and defence investment."],["Iceland","I see Iceland with volcanoes, energy and tourism."],["Poland","I see Poland with defence, a strong economy and disputes with Brussels."],["Czechia","I see Czechia with industry, energy and a European argument."],["Slovakia","I see Slovakia in a tense political year with media files."],["Hungary","I see Hungary in conflict with the European Union and a tired economy."],["Romania","I see Romania with elections and an economy looking for investment."],["Bulgaria","I see Bulgaria with a new government and a corruption file that does not end."],["Croatia","I see Croatia with strong tourism and pressure on prices."],["Slovenia","I see Slovenia with climate and floods, and calm politics."],["Serbia","I see Serbia with protests and a slow European path."],["Bosnia","I see Bosnia in a sensitive political year with a stalled European file."],["Montenegro","I see Montenegro with tourism, investment and internal disputes."],["North Macedonia","I see North Macedonia with a government handling the economy and identity."],["Albania","I see Albania with tourism, real estate and slow European progress."],["Kosovo","I see Kosovo with tension with Serbia and a fragile economy."],["Moldova","I see Moldova with Russian pressure and a European path."],["Ukraine","I see Ukraine in a decisive year: military pressure, negotiations, and a need for European support."],["Belarus","I see Belarus with isolation and economic pressure."],["Russia","I see Russia with sanctions, economic strain and open military files."],["Lithuania","I see Lithuania focused on security and defence at the border."],["Latvia","I see Latvia focused on security, with a small economy adjusting."],["Estonia","I see Estonia digital, with cyber defence."],["Malta","I see Malta with tourism, finance and migration pressure."],["Cyprus","I see Cyprus with energy and the divided island file."]]},{"id":"mena","art":"region","num":"02","title":"Middle East and the Arab world","lead":"Our region will live a year of new alliances and economic pressure, with countries in the headlines every week.","cards":[["Turkey","I see Turkey with a sensitive economy and a hard balance between Russia and the West."],["Iran","I see Iran with internal pressure, sanctions and an open nuclear file."],["Iraq","I see Iraq with services, power-sharing, and pressure on electricity and the border."],["Syria","I see Syria with a political transition, slow reconstruction and security files."],["Lebanon","I see Lebanon with hard questions about weapons, the economy and elections."],["Jordan","I see Jordan in a difficult economic year with an important diplomatic role."],["Saudi Arabia","I see Saudi Arabia with big investments, sport and fast reforms."],["UAE","I see the Emirates with business, artificial intelligence and a big financial role."],["Qatar","I see Qatar with gas, diplomacy and long-term investments."],["Kuwait","I see Kuwait with finances and a stumbling parliamentary politics."],["Bahrain","I see Bahrain with finances and Gulf investment."],["Oman","I see Oman balancing diplomatically, with an economy that is diversifying."],["Yemen","I see Yemen with a fragile truce, a humanitarian crisis and a maritime file."],["Palestine","I see Palestine with pain, open political files and postponed reconstruction."],["Israel","I see Israel with domestic politics, security pressure and the Gaza file."],["Egypt","I see Egypt in a hard economic year with a regional role and a water file."],["Libya","I see Libya with a divided government, oil and postponed elections."],["Tunisia","I see Tunisia with a tired economy and centralised power."],["Algeria","I see Algeria with gas and tense relations with Morocco."],["Morocco","I see Morocco with investment, sport and economic growth."],["Sudan","I see Sudan with war, a humanitarian crisis and stumbling talks."],["Mauritania","I see Mauritania with gas and regional balance."]]},{"id":"africa","art":"mountains","num":"03","title":"Africa","lead":"Africa will live a year of debt, resources and political change, with some countries moving forward and others wearing down.","cards":[["Nigeria","I see Nigeria in a hard economic year with broken security."],["South Africa","I see South Africa with energy problems and tense domestic politics."],["Ethiopia","I see Ethiopia with the economy and the Nile dam file."],["Kenya","I see Kenya with protests and an economy weighed down by debt."],["Tanzania","I see Tanzania with investment and infrastructure."],["Uganda","I see Uganda with elections and oil coming."],["Ghana","I see Ghana with debt and an economy recovering."],["Ivory Coast","I see Ivory Coast with growth and elections."],["Senegal","I see Senegal with tense politics and new oil."],["Cameroon","I see Cameroon with a regional crisis and security."],["DR Congo","I see Congo with war in the east and huge resources."],["Angola","I see Angola with oil and debt."],["Mozambique","I see Mozambique with gas and an insurgency in the north."],["Zimbabwe","I see Zimbabwe in a hard economic year with a tired currency."],["Zambia","I see Zambia with debt and mining."],["Mali","I see Mali under military rule with broken security."],["Niger","I see Niger under military rule, with uranium."],["Burkina Faso","I see Burkina Faso with security and shifting alliances."],["Chad","I see Chad with politics and border security."],["Somalia","I see Somalia with security and a maritime file."],["Rwanda","I see Rwanda growing, with a dispute with its neighbours."],["Burundi","I see Burundi economically quiet."],["Madagascar","I see Madagascar with climate and poverty."],["Malawi","I see Malawi with farming and a financial crisis."],["Botswana","I see Botswana with mining and calm politics."],["Namibia","I see Namibia with hydrogen and mining."],["Lesotho","I see Lesotho with water and politics."],["Eswatini","I see Eswatini quiet at home."],["Guinea","I see Guinea under military rule, with mining."],["Sierra Leone","I see Sierra Leone focused on the economy."],["Liberia","I see Liberia with poverty and reform."],["Togo","I see Togo with politics and security."],["Benin","I see Benin with northern security and the economy."],["Gambia","I see Gambia with politics and aid."],["Guinea-Bissau","I see Guinea-Bissau with instability."],["Cape Verde","I see Cape Verde with tourism."],["São Tomé","I see São Tomé with possible oil."],["Congo","I see Congo with oil and politics."],["Gabon","I see Gabon under military rule, with oil."],["Equatorial Guinea","I see Equatorial Guinea with oil and power."],["Central African Republic","I see the Central African Republic with security and militias."],["South Sudan","I see South Sudan with fragility and oil."],["Eritrea","I see Eritrea with isolation and conscription."],["Djibouti","I see Djibouti with ports and military bases."],["Mauritius","I see Mauritius with tourism and finance."],["Seychelles","I see Seychelles with tourism and climate."],["Comoros","I see the Comoros with poverty and aid."]]},{"id":"asia","art":"globe","num":"04","title":"Asia","lead":"Asia stays the engine of the world economy, and with it come the biggest tensions and the biggest opportunities.","cards":[["China","I see China with slow growth, the Taiwan file and American pressure."],["India","I see India with growth, local elections and tension with Pakistan."],["Japan","I see Japan with a new government, the economy and an ageing population."],["South Korea","I see South Korea with politics, technology and tension with the north."],["North Korea","I see North Korea with tests and regional tension."],["Pakistan","I see Pakistan with the economy, debt and security."],["Bangladesh","I see Bangladesh with politics after the change, and hard climate."],["Sri Lanka","I see Sri Lanka with a slow economic recovery."],["Nepal","I see Nepal with politics and mountain tourism."],["Bhutan","I see Bhutan calm, with limited tourism."],["Maldives","I see the Maldives with tourism and debt."],["Afghanistan","I see Afghanistan with isolation and a humanitarian crisis."],["Indonesia","I see Indonesia with the economy and local elections."],["Malaysia","I see Malaysia with investment and technology."],["Singapore","I see Singapore with finance and trade."],["Thailand","I see Thailand with tourism and stumbling politics."],["Vietnam","I see Vietnam with manufacturing and fast growth."],["Philippines","I see the Philippines with typhoons and politics."],["Cambodia","I see Cambodia with politics and Chinese investment."],["Laos","I see Laos with debt and big projects."],["Myanmar","I see Myanmar with civil war and isolation."],["Brunei","I see Brunei with oil and calm."],["Timor-Leste","I see Timor with oil and a fragile economy."],["Mongolia","I see Mongolia with mining and balance between neighbours."],["Kazakhstan","I see Kazakhstan with oil and reforms."],["Uzbekistan","I see Uzbekistan with investment and opening up."],["Turkmenistan","I see Turkmenistan with gas and isolation."],["Kyrgyzstan","I see Kyrgyzstan with tense politics."],["Tajikistan","I see Tajikistan with security and water."],["Azerbaijan","I see Azerbaijan with gas and regional influence."],["Armenia","I see Armenia with a fragile peace and a tired economy."],["Georgia","I see Georgia with protests and a European path."]]},{"id":"namerica","art":"city","num":"05","title":"North and Central America","lead":"This region will set the rhythm of the world economy, with files on migration, security and trade.","cards":[["United States","I see America with sharp domestic politics, the economy and the China file."],["Canada","I see Canada with elections, housing and trade."],["Mexico","I see Mexico with security, trade and migration."],["Guatemala","I see Guatemala with politics and migration."],["Honduras","I see Honduras with elections and security."],["El Salvador","I see El Salvador with security and politics."],["Nicaragua","I see Nicaragua with power and isolation."],["Costa Rica","I see Costa Rica with environment and tourism."],["Panama","I see Panama with the canal and world trade."],["Cuba","I see Cuba with an energy crisis and migration."],["Haiti","I see Haiti with gangs and a humanitarian crisis."],["Dominican Republic","I see the Dominican Republic with tourism and growth."],["Jamaica","I see Jamaica with tourism and debt."],["Trinidad and Tobago","I see Trinidad with gas and crime."],["Bahamas","I see the Bahamas with tourism and hurricanes."],["Barbados","I see Barbados with tourism and climate."],["Belize","I see Belize with tourism."],["Saint Lucia","I see Saint Lucia with tourism."],["Grenada","I see Grenada with tourism."],["Antigua and Barbuda","I see Antigua with tourism."],["Saint Vincent","I see Saint Vincent with volcanoes and tourism."],["Dominica","I see Dominica with climate."],["Saint Kitts and Nevis","I see Saint Kitts with tourism."]]},{"id":"samerica","art":"people","num":"06","title":"South America","lead":"South America will live a year of elections, mining and economic pressure, with big opportunities in energy and food.","cards":[["Brazil","I see Brazil with elections, climate and farming."],["Argentina","I see Argentina in a hard economic year with painful adjustments."],["Chile","I see Chile with elections and copper."],["Colombia","I see Colombia with security and a fragile peace."],["Peru","I see Peru with tense politics and mining."],["Venezuela","I see Venezuela with oil and outside pressure."],["Ecuador","I see Ecuador with security and energy."],["Bolivia","I see Bolivia with elections and the economy."],["Paraguay","I see Paraguay with farming and trade."],["Uruguay","I see Uruguay steady."],["Guyana","I see Guyana with oil and a border dispute."],["Suriname","I see Suriname with oil and a fragile economy."]]},{"id":"oceania","art":"coast","num":"07","title":"Oceania","lead":"Oceania will live a year of climate and competing influence, and the small islands will be on the front line of risk.","cards":[["Australia","I see Australia with the economy and a careful relationship with China."],["New Zealand","I see New Zealand with the economy and climate."],["Papua New Guinea","I see Papua with resources and political turmoil."],["Fiji","I see Fiji with climate and tourism."],["Solomon Islands","I see Solomon Islands with competing influence."],["Vanuatu","I see Vanuatu with disasters and rebuilding."],["Samoa","I see Samoa with climate and aid."],["Tonga","I see Tonga with volcanoes and climate."],["Kiribati","I see Kiribati with the sea and climate change."],["Micronesia","I see Micronesia with aid and a defence agreement."],["Palau","I see Palau with tourism."],["Marshall Islands","I see the Marshall Islands with climate and an American agreement."],["Nauru","I see Nauru with economic fragility."],["Tuvalu","I see Tuvalu with climate change."]]},{"id":"economy","art":"money","num":"08","title":"The world economy","lead":"The economy will move with caution this year: interest rates, debt, and a trade map that is changing.","cards":[["Prices and rates","I see prices falling slowly and rates coming down with hesitation. Decisions will be late, and people will feel the difference in steps."],["Debt","I see country debt wearing heavier, and more restructuring talks. Small countries will be the most exposed."],["Trade and tariffs","I see tariffs and trade tension between the big powers, and supply chains looking for alternatives. The cost will land on the consumer."]]},{"id":"climate","art":"fire","num":"09","title":"Climate and disasters","lead":"The climate will impose itself this year with hard events, and preparation will matter more than talk.","cards":[["Heat and drought","I see longer heatwaves and drought in farming regions. Water will become a political file in many towns."],["Floods and storms","I see strong storms and sudden floods in cities that cannot take them. The losses will be in infrastructure and in people."],["Earthquakes and readiness","I see tremors and quakes in known regions, and weak readiness in many countries. Awareness will save more than any plan."]]},{"id":"conflicts","art":"border","num":"10","title":"Wars and tensions","lead":"The world will keep its wars and conflicts, but this year will see serious attempts to calm some of them.","cards":[["Open wars","I see two or three wars staying open, with talks that open and close. Civilians will pay the biggest price."],["Maritime tension","I see tension on the sea routes and threats to shipping. Freight prices will be hit directly."],["Weapons and deterrence","I see an arms race and messages of deterrence back and forth. Dialogue will stay open under the surface of threat."]]}],"govs":[["Energy","I see energy prices swinging and a gradual move to clean energy. Importing countries will feel the pressure most."],["Food","I see food prices affected by climate and shipping. Food security will return to the table in every region."],["Artificial intelligence","I see new laws for artificial intelligence and a job market changing fast. Whoever learns in time will gain."],["Shipping","I see sea routes under watch and higher transport costs. Trade will look for alternative roads."],["Public debt","I see country debt growing and interest weighing on budgets. The conditions will get harder."],["Migration and asylum","I see more migration pressure and tougher policies. Receiving countries will recalculate."]]},"de":{"lang":"de","dir":"ltr","ui":{"kicker":"ELIAS SPIRIT · 2027","title":"Die Welt 2027","subtitle":"Eine persönliche Lesung für jedes Land der Welt im Jahr 2027: Europa, Naher Osten, Afrika, Asien, Amerika, Ozeanien und die Themen, die alle bewegen.","notice":"Alles, was du hier liest, ist eine persönliche Vorhersage von Elias Spirit. Sie muss nicht eintreten, und sie ist keine bestätigte Nachricht und kein Bericht.","gateTitle":"Weltvorhersagen 2027","gateText":"Willkommen im Raum von Elias Spirit. Wähle deine Sprache und beginne die Lesung für das Jahr 2027 für jedes Land der Welt, Kontinent für Kontinent und Land für Land, mit den Themen, die alle betreffen.","gateChoose":"Wähle die Sprache","enter":"Zu den Vorhersagen","index":"Inhaltsverzeichnis","indexHint":"Tippe auf einen Abschnitt, um dorthin zu springen","intro":"Ich bin Elias. Das ist meine Lesung der Welt für 2027, geschrieben so wie ich es sehe, ohne Ausschmückung und ohne Übertreibung. Ich sehe ein Jahr, in dem die Wirtschaft vorsichtig läuft, in dem Kriege nicht auf Knopfdruck enden und in dem das Klima sich allen aufzwingt. Ich habe die Seite Kontinent für Kontinent geordnet, jedes Land hat seine eigene Vorhersage, und am Ende stehen Themen, die alle Menschen betreffen.","govTitle":"Themen, die jedes Land betreffen","govLead":"Diese Themen werden durch die ganze Welt gehen, und jedes Land wird sie auf seine Weise spüren.","closeTitle":"Ein letztes Wort","closeText":"Ich sehe die Welt in diesem Jahr auf einem schmalen Grat: eine Wirtschaft, die müde wird, eine Politik, die sich anspannt, und Menschen, die versuchen zu leben. Der Unterschied entsteht durch kleine Dinge: eine Nachricht prüfen, bevor man sie teilt, Ausgaben ordnen, bevor die Preise steigen, und Gesundheit verfolgen, bevor sie einen ermüdet.\n\nUnd ein letztes Wort: Vorhersagen bestimmen nicht über dich, sie geben dir ein Bild. Die Entscheidung bleibt bei dir, und ich sehe nur, was kommt, und sage es.","footer":"Elias Spirit — persönliche Vorhersagen für 2027","backTop":"Nach oben","langLabel":"Sprache"},"sections":[{"id":"europe","art":"columns","num":"01","title":"Europa","lead":"Europa erlebt ein angespanntes Wirtschaftsjahr mit Fragen zu Sicherheit, Energie und Migration, und jedes Land geht anders damit um.","cards":[["Deutschland","Ich sehe Deutschland mit einer Industrie unter Druck, einer Debatte über Energie und Migration und Finanzentscheidungen, die Mut brauchen."],["Frankreich","Ich sehe Frankreich in einem politisch angespannten Jahr, mit Protesten und großen europäischen Entscheidungen."],["Großbritannien","Ich sehe Großbritannien in einem Jahr wirtschaftlicher Korrekturen und einer hitzigen Debatte über Gesundheit und Migration."],["Italien","Ich sehe Italien mit stabiler Regierung, aber Druck auf die öffentlichen Finanzen und die Migration."],["Spanien","Ich sehe Spanien mit starkem Tourismus und einer Debatte über Regionen und Wohnen."],["Portugal","Ich sehe Portugal politisch ruhig, mit Mühe bei Wohnen und Löhnen."],["Niederlande","Ich sehe die Niederlande mit einer Regierung, die zwischen Wirtschaft und Klima einen Ausgleich sucht."],["Belgien","Ich sehe Belgien als Jahr der europäischen Institutionen und innerer Themen zu Energie und Steuern."],["Luxemburg","Ich sehe Luxemburg ruhig im Finanzbereich, mit mehr europäischer Regulierung."],["Schweiz","Ich sehe die Schweiz stabil, mit europäischen Beziehungen, die geordnet werden müssen."],["Österreich","Ich sehe Österreich mit einer Regierung, die Wirtschaft, Energie und Migration bewältigt."],["Irland","Ich sehe Irland wachsend, mit Druck auf das Wohnen und auf die Beziehung zu Großbritannien."],["Dänemark","Ich sehe Dänemark mit strenger Migrationspolitik und solider Wirtschaft."],["Schweden","Ich sehe Schweden mit Sicherheitsfragen und einer Debatte über Kriminalität und Integration."],["Norwegen","Ich sehe Norwegen mit Öl, sauberer Energie und einer großen diplomatischen Rolle."],["Finnland","Ich sehe Finnland mit Sicherheit an der russischen Grenze und Verteidigungsinvestitionen."],["Island","Ich sehe Island mit Vulkanen, Energie und Tourismus."],["Polen","Ich sehe Polen mit Verteidigung, starker Wirtschaft und Streit mit Brüssel."],["Tschechien","Ich sehe Tschechien mit Industrie, Energie und einer europäischen Debatte."],["Slowakei","Ich sehe die Slowakei in einem angespannten politischen Jahr mit Medienthemen."],["Ungarn","Ich sehe Ungarn im Konflikt mit der Europäischen Union und mit müder Wirtschaft."],["Rumänien","Ich sehe Rumänien mit Wahlen und einer Wirtschaft, die Investitionen sucht."],["Bulgarien","Ich sehe Bulgarien mit einer neuen Regierung und einer Korruptionsakte ohne Ende."],["Kroatien","Ich sehe Kroatien mit starkem Tourismus und Druck auf die Preise."],["Slowenien","Ich sehe Slowenien mit Klima und Überschwemmungen, und ruhiger Politik."],["Serbien","Ich sehe Serbien mit Protesten und einem langsamen europäischen Weg."],["Bosnien","Ich sehe Bosnien in einem heiklen politischen Jahr mit stockender europäischer Akte."],["Montenegro","Ich sehe Montenegro mit Tourismus, Investitionen und internen Streitigkeiten."],["Nordmazedonien","Ich sehe Nordmazedonien mit einer Regierung, die Wirtschaft und Identität behandelt."],["Albanien","Ich sehe Albanien mit Tourismus, Immobilien und langsamem europäischen Fortschritt."],["Kosovo","Ich sehe Kosovo mit Spannung zu Serbien und fragiler Wirtschaft."],["Moldau","Ich sehe die Moldau mit russischem Druck und einem europäischen Weg."],["Ukraine","Ich sehe die Ukraine in einem entscheidenden Jahr: militärischer Druck, Verhandlungen und Bedarf an europäischer Unterstützung."],["Belarus","Ich sehe Belarus mit Isolation und wirtschaftlichem Druck."],["Russland","Ich sehe Russland mit Sanktionen, wirtschaftlicher Mühe und offenen militärischen Akten."],["Litauen","Ich sehe Litauen mit Sicherheit und Verteidigung an der Grenze."],["Lettland","Ich sehe Lettland mit Sicherheitsfragen und einer kleinen Wirtschaft, die sich anpasst."],["Estland","Ich sehe Estland digital, mit Cyberverteidigung."],["Malta","Ich sehe Malta mit Tourismus, Finanzen und Migrationsdruck."],["Zypern","Ich sehe Zypern mit Energie und der Akte der geteilten Insel."]]},{"id":"mena","art":"region","num":"02","title":"Naher Osten und arabische Welt","lead":"Unsere Region erlebt ein Jahr neuer Bündnisse und wirtschaftlichen Drucks, mit Ländern, die jede Woche in den Schlagzeilen stehen.","cards":[["Türkei","Ich sehe die Türkei mit einer empfindlichen Wirtschaft und einem schwierigen Gleichgewicht zwischen Russland und dem Westen."],["Iran","Ich sehe den Iran mit innerem Druck, Sanktionen und einer offenen Nuklearakte."],["Irak","Ich sehe den Irak mit Diensten, Machtteilung und Druck auf Strom und Grenze."],["Syrien","Ich sehe Syrien mit politischem Übergang, langsamem Wiederaufbau und Sicherheitsakten."],["Libanon","Ich sehe den Libanon mit harten Fragen zu Waffen, Wirtschaft und Wahlen."],["Jordanien","Ich sehe Jordanien in einem schwierigen Wirtschaftsjahr mit wichtiger diplomatischer Rolle."],["Saudi-Arabien","Ich sehe Saudi-Arabien mit großen Investitionen, Sport und schnellen Reformen."],["Vereinigte Arabische Emirate","Ich sehe die Emirate mit Wirtschaft, künstlicher Intelligenz und einer großen Finanzrolle."],["Katar","Ich sehe Katar mit Gas, Diplomatie und langfristigen Investitionen."],["Kuwait","Ich sehe Kuwait mit Finanzen und stockender parlamentarischer Politik."],["Bahrain","Ich sehe Bahrain mit Finanzen und Golfinvestitionen."],["Oman","Ich sehe Oman diplomatisch ausbalanciert, mit einer Wirtschaft, die sich diversifiziert."],["Jemen","Ich sehe den Jemen mit brüchiger Waffenruhe, humanitärer Krise und einer Seefahrtsakte."],["Palästina","Ich sehe Palästina mit Schmerz, offenen politischen Akten und verschobenem Wiederaufbau."],["Israel","Ich sehe Israel mit Innenpolitik, Sicherheitsdruck und der Gaza-Akte."],["Ägypten","Ich sehe Ägypten in einem harten Wirtschaftsjahr mit regionaler Rolle und Wasserakte."],["Libyen","Ich sehe Libyen mit geteilter Regierung, Öl und verschobenen Wahlen."],["Tunesien","Ich sehe Tunesien mit müder Wirtschaft und zentralisierter Macht."],["Algerien","Ich sehe Algerien mit Gas und angespannten Beziehungen zu Marokko."],["Marokko","Ich sehe Marokko mit Investitionen, Sport und Wirtschaftswachstum."],["Sudan","Ich sehe den Sudan mit Krieg, humanitärer Krise und stockenden Gesprächen."],["Mauretanien","Ich sehe Mauretanien mit Gas und regionalem Gleichgewicht."]]},{"id":"africa","art":"mountains","num":"03","title":"Afrika","lead":"Afrika erlebt ein Jahr von Schulden, Ressourcen und politischem Wandel, mit Ländern, die vorankommen, und anderen, die müder werden.","cards":[["Nigeria","Ich sehe Nigeria in einem harten Wirtschaftsjahr mit brüchiger Sicherheit."],["Südafrika","Ich sehe Südafrika mit Energieproblemen und angespannter Innenpolitik."],["Äthiopien","Ich sehe Äthiopien mit Wirtschaft und der Nil-Staudamm-Akte."],["Kenia","Ich sehe Kenia mit Protesten und einer von Schulden belasteten Wirtschaft."],["Tansania","Ich sehe Tansania mit Investitionen und Infrastruktur."],["Uganda","Ich sehe Uganda mit Wahlen und kommendem Öl."],["Ghana","Ich sehe Ghana mit Schulden und einer Wirtschaft, die sich erholt."],["Elfenbeinküste","Ich sehe die Elfenbeinküste mit Wachstum und Wahlen."],["Senegal","Ich sehe Senegal mit angespannter Politik und neuem Öl."],["Kamerun","Ich sehe Kamerun mit einer regionalen Krise und Sicherheit."],["DR Kongo","Ich sehe den Kongo mit Krieg im Osten und riesigen Ressourcen."],["Angola","Ich sehe Angola mit Öl und Schulden."],["Mosambik","Ich sehe Mosambik mit Gas und einem Aufstand im Norden."],["Simbabwe","Ich sehe Simbabwe in einem harten Wirtschaftsjahr mit müder Währung."],["Sambia","Ich sehe Sambia mit Schulden und Bergbau."],["Mali","Ich sehe Mali unter Militärherrschaft mit brüchiger Sicherheit."],["Niger","Ich sehe den Niger unter Militärherrschaft, mit Uran."],["Burkina Faso","Ich sehe Burkina Faso mit Sicherheit und wechselnden Bündnissen."],["Tschad","Ich sehe den Tschad mit Politik und Grenzsicherheit."],["Somalia","Ich sehe Somalia mit Sicherheit und einer Seefahrtsakte."],["Ruanda","Ich sehe Ruanda wachsend, mit einem Streit mit den Nachbarn."],["Burundi","Ich sehe Burundi wirtschaftlich ruhig."],["Madagaskar","Ich sehe Madagaskar mit Klima und Armut."],["Malawi","Ich sehe Malawi mit Landwirtschaft und einer Finanzkrise."],["Botswana","Ich sehe Botswana mit Bergbau und ruhiger Politik."],["Namibia","Ich sehe Namibia mit Wasserstoff und Bergbau."],["Lesotho","Ich sehe Lesotho mit Wasser und Politik."],["Eswatini","Ich sehe Eswatini innenpolitisch ruhig."],["Guinea","Ich sehe Guinea unter Militärherrschaft, mit Bergbau."],["Sierra Leone","Ich sehe Sierra Leone mit Fokus auf die Wirtschaft."],["Liberia","Ich sehe Liberia mit Armut und Reformen."],["Togo","Ich sehe Togo mit Politik und Sicherheit."],["Benin","Ich sehe Benin mit Sicherheit im Norden und Wirtschaft."],["Gambia","Ich sehe Gambia mit Politik und Hilfe."],["Guinea-Bissau","Ich sehe Guinea-Bissau mit Instabilität."],["Kap Verde","Ich sehe Kap Verde mit Tourismus."],["São Tomé","Ich sehe São Tomé mit möglichem Öl."],["Kongo","Ich sehe den Kongo mit Öl und Politik."],["Gabun","Ich sehe Gabun unter Militärherrschaft, mit Öl."],["Äquatorialguinea","Ich sehe Äquatorialguinea mit Öl und Macht."],["Zentralafrikanische Republik","Ich sehe die Zentralafrikanische Republik mit Sicherheit und Milizen."],["Südsudan","Ich sehe den Südsudan mit Fragilität und Öl."],["Eritrea","Ich sehe Eritrea mit Isolation und Wehrpflicht."],["Dschibuti","Ich sehe Dschibuti mit Häfen und Militärbasen."],["Mauritius","Ich sehe Mauritius mit Tourismus und Finanzen."],["Seychellen","Ich sehe die Seychellen mit Tourismus und Klima."],["Komoren","Ich sehe die Komoren mit Armut und Hilfe."]]},{"id":"asia","art":"globe","num":"04","title":"Asien","lead":"Asien bleibt der Motor der Weltwirtschaft, und mit ihm kommen die größten Spannungen und die größten Chancen.","cards":[["China","Ich sehe China mit langsamem Wachstum, der Taiwan-Akte und amerikanischem Druck."],["Indien","Ich sehe Indien mit Wachstum, lokalen Wahlen und Spannung mit Pakistan."],["Japan","Ich sehe Japan mit einer neuen Regierung, Wirtschaft und alternder Bevölkerung."],["Südkorea","Ich sehe Südkorea mit Politik, Technologie und Spannung zum Norden."],["Nordkorea","Ich sehe Nordkorea mit Tests und regionaler Spannung."],["Pakistan","Ich sehe Pakistan mit Wirtschaft, Schulden und Sicherheit."],["Bangladesch","Ich sehe Bangladesch mit Politik nach dem Wandel und hartem Klima."],["Sri Lanka","Ich sehe Sri Lanka mit langsamer wirtschaftlicher Erholung."],["Nepal","Ich sehe Nepal mit Politik und Bergtourismus."],["Bhutan","Ich sehe Bhutan ruhig, mit begrenztem Tourismus."],["Malediven","Ich sehe die Malediven mit Tourismus und Schulden."],["Afghanistan","Ich sehe Afghanistan mit Isolation und humanitärer Krise."],["Indonesien","Ich sehe Indonesien mit Wirtschaft und lokalen Wahlen."],["Malaysia","Ich sehe Malaysia mit Investitionen und Technologie."],["Singapur","Ich sehe Singapur mit Finanzen und Handel."],["Thailand","Ich sehe Thailand mit Tourismus und stockender Politik."],["Vietnam","Ich sehe Vietnam mit Industrie und schnellem Wachstum."],["Philippinen","Ich sehe die Philippinen mit Taifunen und Politik."],["Kambodscha","Ich sehe Kambodscha mit Politik und chinesischen Investitionen."],["Laos","Ich sehe Laos mit Schulden und großen Projekten."],["Myanmar","Ich sehe Myanmar mit Bürgerkrieg und Isolation."],["Brunei","Ich sehe Brunei mit Öl und Ruhe."],["Timor-Leste","Ich sehe Timor mit Öl und fragiler Wirtschaft."],["Mongolei","Ich sehe die Mongolei mit Bergbau und Balance zwischen den Nachbarn."],["Kasachstan","Ich sehe Kasachstan mit Öl und Reformen."],["Usbekistan","Ich sehe Usbekistan mit Investitionen und Öffnung."],["Turkmenistan","Ich sehe Turkmenistan mit Gas und Isolation."],["Kirgisistan","Ich sehe Kirgisistan mit angespannter Politik."],["Tadschikistan","Ich sehe Tadschikistan mit Sicherheit und Wasser."],["Aserbaidschan","Ich sehe Aserbaidschan mit Gas und regionalem Einfluss."],["Armenien","Ich sehe Armenien mit brüchigem Frieden und müder Wirtschaft."],["Georgien","Ich sehe Georgien mit Protesten und einem europäischen Weg."]]},{"id":"namerica","art":"city","num":"05","title":"Nord- und Mittelamerika","lead":"Diese Region bestimmt den Rhythmus der Weltwirtschaft, mit Akten zu Migration, Sicherheit und Handel.","cards":[["Vereinigte Staaten","Ich sehe Amerika mit scharfer Innenpolitik, Wirtschaft und der China-Akte."],["Kanada","Ich sehe Kanada mit Wahlen, Wohnen und Handel."],["Mexiko","Ich sehe Mexiko mit Sicherheit, Handel und Migration."],["Guatemala","Ich sehe Guatemala mit Politik und Migration."],["Honduras","Ich sehe Honduras mit Wahlen und Sicherheit."],["El Salvador","Ich sehe El Salvador mit Sicherheit und Politik."],["Nicaragua","Ich sehe Nicaragua mit Macht und Isolation."],["Costa Rica","Ich sehe Costa Rica mit Umwelt und Tourismus."],["Panama","Ich sehe Panama mit dem Kanal und Welthandel."],["Kuba","Ich sehe Kuba mit Energiekrise und Migration."],["Haiti","Ich sehe Haiti mit Banden und humanitärer Krise."],["Dominikanische Republik","Ich sehe die Dominikanische Republik mit Tourismus und Wachstum."],["Jamaika","Ich sehe Jamaika mit Tourismus und Schulden."],["Trinidad und Tobago","Ich sehe Trinidad mit Gas und Kriminalität."],["Bahamas","Ich sehe die Bahamas mit Tourismus und Hurrikanen."],["Barbados","Ich sehe Barbados mit Tourismus und Klima."],["Belize","Ich sehe Belize mit Tourismus."],["St. Lucia","Ich sehe St. Lucia mit Tourismus."],["Grenada","Ich sehe Grenada mit Tourismus."],["Antigua und Barbuda","Ich sehe Antigua mit Tourismus."],["St. Vincent","Ich sehe St. Vincent mit Vulkanen und Tourismus."],["Dominica","Ich sehe Dominica mit Klima."],["St. Kitts und Nevis","Ich sehe St. Kitts mit Tourismus."]]},{"id":"samerica","art":"people","num":"06","title":"Südamerika","lead":"Südamerika erlebt ein Jahr der Wahlen, des Bergbaus und wirtschaftlichen Drucks, mit großen Chancen bei Energie und Nahrung.","cards":[["Brasilien","Ich sehe Brasilien mit Wahlen, Klima und Landwirtschaft."],["Argentinien","Ich sehe Argentinien in einem harten Wirtschaftsjahr mit schmerzhaften Anpassungen."],["Chile","Ich sehe Chile mit Wahlen und Kupfer."],["Kolumbien","Ich sehe Kolumbien mit Sicherheit und brüchigem Frieden."],["Peru","Ich sehe Peru mit angespannter Politik und Bergbau."],["Venezuela","Ich sehe Venezuela mit Öl und Druck von außen."],["Ecuador","Ich sehe Ecuador mit Sicherheit und Energie."],["Bolivien","Ich sehe Bolivien mit Wahlen und Wirtschaft."],["Paraguay","Ich sehe Paraguay mit Landwirtschaft und Handel."],["Uruguay","Ich sehe Uruguay stabil."],["Guyana","Ich sehe Guyana mit Öl und einem Grenzstreit."],["Suriname","Ich sehe Suriname mit Öl und fragiler Wirtschaft."]]},{"id":"oceania","art":"coast","num":"07","title":"Ozeanien","lead":"Ozeanien erlebt ein Jahr von Klima und konkurrierendem Einfluss, und die kleinen Inseln stehen an vorderster Gefahrenlinie.","cards":[["Australien","Ich sehe Australien mit Wirtschaft und einer vorsichtigen Beziehung zu China."],["Neuseeland","Ich sehe Neuseeland mit Wirtschaft und Klima."],["Papua-Neuguinea","Ich sehe Papua mit Ressourcen und politischer Unruhe."],["Fidschi","Ich sehe Fidschi mit Klima und Tourismus."],["Salomonen","Ich sehe die Salomonen mit konkurrierendem Einfluss."],["Vanuatu","Ich sehe Vanuatu mit Katastrophen und Wiederaufbau."],["Samoa","Ich sehe Samoa mit Klima und Hilfe."],["Tonga","Ich sehe Tonga mit Vulkanen und Klima."],["Kiribati","Ich sehe Kiribati mit dem Meer und dem Klimawandel."],["Mikronesien","Ich sehe Mikronesien mit Hilfe und einem Verteidigungsabkommen."],["Palau","Ich sehe Palau mit Tourismus."],["Marshallinseln","Ich sehe die Marshallinseln mit Klima und einem amerikanischen Abkommen."],["Nauru","Ich sehe Nauru mit wirtschaftlicher Fragilität."],["Tuvalu","Ich sehe Tuvalu mit dem Klimawandel."]]},{"id":"economy","art":"money","num":"08","title":"Die Weltwirtschaft","lead":"Die Wirtschaft läuft in diesem Jahr vorsichtig: Zinsen, Schulden und eine Handelskarte, die sich verändert.","cards":[["Preise und Zinsen","Ich sehe Preise langsam fallen und Zinsen zögerlich sinken. Entscheidungen kommen spät, und die Menschen spüren den Unterschied in Schritten."],["Schulden","Ich sehe Schulden von Staaten schwerer werden und mehr Umschuldungsgespräche. Kleine Länder sind am stärksten ausgesetzt."],["Handel und Zölle","Ich sehe Zölle und Handelsspannung zwischen den Großmächten, und Lieferketten auf der Suche nach Alternativen. Die Kosten landen beim Verbraucher."]]},{"id":"climate","art":"fire","num":"09","title":"Klima und Katastrophen","lead":"Das Klima zwingt sich in diesem Jahr mit harten Ereignissen auf, und Vorbereitung wird mehr zählen als Reden.","cards":[["Hitze und Dürre","Ich sehe längere Hitzewellen und Dürre in landwirtschaftlichen Gebieten. Wasser wird in vielen Orten zur politischen Akte."],["Überschwemmungen und Stürme","Ich sehe starke Stürme und plötzliche Überschwemmungen in Städten, die das nicht tragen. Die Verluste liegen bei Infrastruktur und Menschen."],["Erdbeben und Vorsorge","Ich sehe Beben in bekannten Regionen und schwache Vorsorge in vielen Ländern. Bewusstsein rettet mehr als jeder Plan."]]},{"id":"conflicts","art":"border","num":"10","title":"Kriege und Spannungen","lead":"Die Welt behält ihre Kriege und Konflikte, aber dieses Jahr bringt ernsthafte Versuche, einige davon zu beruhigen.","cards":[["Offene Kriege","Ich sehe zwei oder drei Kriege offen bleiben, mit Gesprächen, die sich öffnen und schließen. Die Zivilisten zahlen den höchsten Preis."],["Spannung auf See","Ich sehe Spannung auf den Seewegen und Drohungen für die Schifffahrt. Die Frachtpreise werden direkt getroffen."],["Waffen und Abschreckung","Ich sehe ein Wettrüsten und wechselseitige Abschreckungsbotschaften. Der Dialog bleibt unter der Oberfläche der Drohung offen."]]}],"govs":[["Energie","Ich sehe Energiepreise schwanken und einen schrittweisen Wechsel zu sauberer Energie. Importländer spüren den Druck am stärksten."],["Nahrung","Ich sehe Lebensmittelpreise von Klima und Schifffahrt beeinflusst. Ernährungssicherheit kehrt in jeder Region auf den Tisch zurück."],["Künstliche Intelligenz","Ich sehe neue Gesetze für künstliche Intelligenz und einen Arbeitsmarkt, der sich schnell verändert. Wer rechtzeitig lernt, gewinnt."],["Schifffahrt","Ich sehe Seewege unter Beobachtung und höhere Transportkosten. Der Handel sucht alternative Wege."],["Staatsschulden","Ich sehe Staatsschulden wachsen und Zinsen die Haushalte belasten. Die Bedingungen werden härter."],["Migration und Asyl","Ich sehe mehr Migrationsdruck und strengere Politik. Aufnahmeländer rechnen neu."]]}};</script>
+<script>(function(){
+ var D=window.__DATA||{};
+ var ART={
+  cedar:"<svg viewBox=\"0 0 200 200\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M18 172h164\" opacity=\".5\"/><path d=\"M100 28 118 56H107l20 30h-11l22 32H62l22-32H73l20-30H82z\"/><path d=\"M94 118v22h12v-22\" opacity=\".7\"/><path d=\"M100 92v26\" opacity=\".35\"/><path d=\"M154 44l4 10 10 4-10 4-4 10-4-10-10-4 10-4z\" opacity=\".5\"/><circle cx=\"44\" cy=\"58\" r=\"11\" opacity=\".35\"/><path d=\"M20 186h160\" stroke-dasharray=\"4 7\" opacity=\".3\"/></svg>",
+  port:"<svg viewBox=\"0 0 200 200\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14 170h172\" opacity=\".5\"/><path d=\"M40 170V56h9v114\"/><path d=\"M40 56h96\"/><path d=\"M40 56l92 38\" opacity=\".55\"/><path d=\"M132 74v18\"/><path d=\"M122 92h20v12h-20z\"/><path d=\"M60 170v-24h30v24M62 156h26\" opacity=\".8\"/><path d=\"M98 170v-16h26v16M100 162h22\" opacity=\".65\"/><path d=\"M132 170v-18h24v18\" opacity=\".55\"/><path d=\"M16 184c22-8 44 8 66 0s44-8 66 0 22 6 36 2\" opacity=\".45\"/></svg>",
+  plane:"<svg viewBox=\"0 0 200 200\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M100 26c6 0 10 8 10 20v24l58 34v16l-58-18v30l20 16v10l-30-8-30 8v-10l20-16v-30l-58 18V96l58-34V46c0-12 4-20 10-20z\"/><path d=\"M100 46v40\" opacity=\".3\"/><path d=\"M28 168c22-10 44 6 66 0s44-10 66 0 18 6 30 2\" opacity=\".35\"/><circle cx=\"166\" cy=\"40\" r=\"4\" opacity=\".5\"/><path d=\"M148 60l8-4\" opacity=\".4\"/></svg>",
+  fire:"<svg viewBox=\"0 0 200 200\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M100 26c18 26 36 40 36 68 0 26-20 46-46 46s-42-18-42-44c0-20 12-32 24-44 2 12 8 18 14 20-2-18 4-30 14-46z\"/><path d=\"M100 94c8 12 14 20 14 30 0 12-8 22-18 22s-16-10-16-20c0-10 8-20 20-32z\" opacity=\".6\"/><path d=\"M28 168h144\" opacity=\".3\"/><path d=\"M158 60l4 10 10 4-10 4-4 10-4-10-10-4 10-4z\" opacity=\".4\"/></svg>",
+  coast:"<svg viewBox=\"0 0 200 200\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M86 92h28v58H86z\"/><path d=\"M82 92h36l-4-14H86z\"/><path d=\"M92 78l16-14 16 14\" opacity=\".45\"/><path d=\"M128 78l30-10M128 82l30 8\" opacity=\".4\"/><path d=\"M20 162c24-8 48 8 72 0s48-8 72 0 18 6 26 3\" opacity=\".8\"/><path d=\"M20 180c24-8 48 8 72 0s48-8 72 0 18 6 26 3\" opacity=\".45\"/><path d=\"M36 156l22-14 18 14z\" opacity=\".55\"/><circle cx=\"52\" cy=\"52\" r=\"10\" opacity=\".35\"/></svg>",
+  border:'<svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M10 150h180" opacity=".5"/><path d="M28 150V96M48 150V96M68 150V96M88 150V96M108 150V96M128 150V96M148 150V96M168 150V96"/><path d="M28 104l40 34M68 104L28 138M108 104l40 34M148 104l-40 34" opacity=".55"/><path d="M24 96h148" opacity=".6"/><path d="M150 96V62h22v34M154 62l7-12 7 12M156 70h10v8h-10z"/><circle cx="44" cy="42" r="13" opacity=".7"/><circle cx="44" cy="42" r="6" opacity=".4"/><path d="M120 34h18M129 25v18" opacity=".4"/><path d="M8 168h184" stroke-dasharray="4 7" opacity=".35"/></svg>',
+  city:'<svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M12 164h176" opacity=".55"/><path d="M26 164v-44h26v44M34 128h4M46 128h4M60 164V92h30v72M68 104h4M78 104h4M98 164V70h26v94M106 82h4M116 82h4M132 164v-56h30v56M140 120h4M152 120h4"/><path d="M118 70c0-10 6-18 14-18s14 8 14 18" opacity=".6"/><path d="M132 52V38"/><circle cx="132" cy="33" r="3"/><path d="M168 164v-30h18v30M172 144h4M180 144h4"/><path d="M8 176h184" stroke-dasharray="4 6" opacity=".3"/></svg>',
+  oil:'<svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M18 170h166" opacity=".5"/><path d="M60 170l30-104 30 104M68 144h44M75 120h32M82 96h20"/><path d="M90 66V52h12v14" opacity=".7"/><path d="M112 132l34-22 12 20-34 22z"/><circle cx="156" cy="124" r="9"/><path d="M168 170h22" opacity=".5"/><path d="M20 170h34v-10H20z" opacity=".6"/><circle cx="46" cy="44" r="12" opacity=".45"/></svg>',
+  mountains:'<svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M8 166h184" opacity=".5"/><path d="M8 166l46-64 38 52 30-40 42 52"/><path d="M54 102l14 10 12-8" opacity=".6"/><path d="M120 114l10 8 10-6" opacity=".6"/><circle cx="152" cy="52" r="14" opacity=".5"/><path d="M30 66l6 12M126 40l4 10M170 96l8-6" opacity=".35"/><path d="M8 180h184" stroke-dasharray="3 7" opacity=".25"/></svg>',
+  crowd:'<svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M8 168h184" opacity=".45"/><circle cx="36" cy="118" r="10"/><path d="M22 168v-26c0-10 6-16 14-16s14 6 14 16v26"/><circle cx="70" cy="124" r="9"/><path d="M58 168v-22c0-9 5-14 12-14s12 5 12 14v22"/><circle cx="104" cy="114" r="10"/><path d="M90 168v-28c0-10 6-16 14-16s14 6 14 16v28"/><circle cx="138" cy="126" r="9"/><path d="M126 168v-22c0-9 5-14 12-14s12 5 12 14v22"/><circle cx="170" cy="120" r="10"/><path d="M156 168v-26c0-10 6-16 14-16s14 6 14 16v26"/><path d="M62 92l-8-22M62 92l10-20M104 86V62M138 100l-6-18" opacity=".8"/><path d="M30 56h64" opacity=".5"/><path d="M30 56v-10M94 56v-10" opacity=".5"/></svg>',
+  weather:'<svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="66" cy="64" r="20" opacity=".7"/><path d="M66 30v-10M66 108v-10M32 64H22M110 64h-10M42 40l-7-7M97 95l-7-7M42 88l-7 7M97 33l-7 7" opacity=".55"/><path d="M104 104c0-10 8-18 18-18 3-12 14-20 26-20 14 0 26 11 26 25 0 1 0 2-.3 3 7 3 12 10 12 18H104z"/><path d="M120 132l-6 16M140 132l-6 16M160 132l-6 16" opacity=".7"/><path d="M16 160c10-8 20-8 30 0s20 8 30 0 20-8 30 0 20 8 30 0 20-8 30 0" opacity=".6"/><path d="M16 178c10-8 20-8 30 0s20 8 30 0 20-8 30 0 20 8 30 0 20-8 30 0" opacity=".35"/></svg>',
+  region:'<svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="100" cy="100" r="62" opacity=".45"/><circle cx="100" cy="100" r="40" opacity=".3"/><path d="M100 22v156M22 100h156" opacity=".35"/><path d="M100 46l11 43 43 11-43 11-11 43-11-43-43-11 43-11z"/><path d="M100 78l6 16 16 6-16 6-6 16-6-16-16-6 16-6z" opacity=".8"/><circle cx="160" cy="52" r="5"/><circle cx="40" cy="150" r="4" opacity=".6"/><path d="M28 46c14 8 24 8 38 0" opacity=".4"/></svg>',
+  money:'<svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><ellipse cx="66" cy="132" rx="30" ry="10"/><path d="M36 132v-14c0-6 13-10 30-10s30 4 30 10v14M36 118c0 6 13 10 30 10s30-4 30-10M36 104V90c0-6 13-10 30-10s30 4 30 10v14"/><path d="M124 168V96M124 150l18-16 16 10 22-30"/><circle cx="124" cy="96" r="3"/><circle cx="142" cy="134" r="3"/><circle cx="158" cy="144" r="3"/><circle cx="180" cy="114" r="3"/><path d="M18 168h166" opacity=".5"/><path d="M124 78l6-12 6 12" opacity=".5"/></svg>',
+  columns:'<svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M20 58l80-34 80 34z"/><path d="M30 58h140" opacity=".7"/><path d="M44 70h112" opacity=".5"/><path d="M52 70v74M84 70v74M116 70v74M148 70v74"/><path d="M44 78h16M76 78h16M108 78h16M140 78h16" opacity=".7"/><path d="M44 136h16M76 136h16M108 136h16M140 136h16" opacity=".7"/><path d="M36 152h128M28 164h144M22 176h156" opacity=".8"/><circle cx="100" cy="42" r="6" opacity=".6"/></svg>',
+  people:'<svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="66" cy="80" r="16"/><path d="M40 168v-40c0-16 12-28 26-28s26 12 26 28v40"/><circle cx="118" cy="92" r="13"/><path d="M96 168v-32c0-13 10-23 22-23s22 10 22 23v32"/><circle cx="156" cy="124" r="9"/><path d="M142 168v-20c0-9 6-16 14-16s14 7 14 16v20"/><path d="M60 108c4 6 8 6 12 0" opacity=".6"/><path d="M24 168h156" opacity=".45"/><path d="M150 44l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" opacity=".55"/></svg>',
+  globe:'<svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="100" cy="100" r="58"/><ellipse cx="100" cy="100" rx="24" ry="58" opacity=".6"/><path d="M44 82h112M42 100h116M44 118h112" opacity=".5"/><path d="M100 42c-24 16-24 100 0 116M100 42c24 16 24 100 0 116" opacity=".35"/><path d="M150 54c14 12 22 28 24 46" stroke-dasharray="5 6" opacity=".7"/><circle cx="176" cy="106" r="4"/><path d="M18 140c22 10 44 10 66 0" opacity=".4"/></svg>',
+  art:'<svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="24" y="30" width="152" height="118" rx="6" opacity=".55"/><path d="M44 118l30-30 22 22 26-34 34 42" opacity=".7"/><circle cx="64" cy="64" r="8" opacity=".7"/><path d="M126 168v-34l24-6v34"/><circle cx="120" cy="170" r="6"/><circle cx="144" cy="164" r="6"/><path d="M150 128v-34l24-6v34"/><circle cx="144" cy="130" r="6"/><circle cx="168" cy="124" r="6"/><path d="M30 164h40" opacity=".4"/></svg>'
+ };
+ var TINT={cedar:'#7fae8f',port:'#9aa8c0',plane:'#8fa8cc',fire:'#c9705c',coast:'#6f9fcc',border:'#7f9dc0',city:'#d9b96a',oil:'#c08450',mountains:'#84a8a4',crowd:'#c9705c',weather:'#6fa8cc',region:'#9d8ac9',money:'#d9b96a',columns:'#c0aa80',people:'#cc9292',globe:'#6f9fcc',art:'#c992c0'};
+ var state={lang:null};
+ function el(id){return document.getElementById(id)}
+ function ui(k){return D[state.lang].ui[k]}
+ function apply(lang,keep){
+  if(!D[lang])return;
+  state.lang=lang;
+  try{localStorage.setItem('world_lang',lang)}catch(e){}
+  document.documentElement.lang=lang;
+  document.documentElement.dir=D[lang].dir||(lang==='ar'?'rtl':'ltr');
+  document.querySelectorAll('.lsw button').forEach(function(b){b.classList.toggle('on',b.dataset.l===lang)});
+  el('gate').style.display='none';document.body.classList.remove('locked');
+  render();
+  if(!keep){window.scrollTo({top:0,behavior:'instant'})}
  }
-};
-
-/*
- * ORIGINAL ARABIC TEXT
- * النص العربي أدناه محفوظ بصياغته الأصلية.
- * لا يتم تصحيحه أو إعادة صياغته.
- */
-const articles={
- ar:{
-  one:`بسنة 2027، منشوف العالم عم يواجه أحداث إلكترونية وتقنية بتأثر على حياة الناس وعلى عمل المؤسسات والشركات. 
-منسمع عن اختراقات لأنظمة معلومات، وتعطّل خدمات رقمية، وانقطاع كهرباء بمدن كبيرة، ومشاكل بتصيب البنوك  وشركات الاتصالات ومراكز البيانات .
-
-بألمانيا، منشوف انقطاع كهرباء واسع بمدينة برلين، وبتتأث ر حركة النقل والإنارة وبعض الخدمات العامة. ومنسمع عن تحقيقات بعد عطل تقني كبير بأنظمة إدارة الكهرباء. وبمدينة فرانكفورت، منشوف اضطراب بخدمات عدد من المؤسسات المالية، وتأخير ببعض العمليات المصرفية الإلكترونية. 
-
-وبفرنسا، منشوف اختراق إلكتروني بيأثر على خدمات مؤسسة حكومية، وبتحدث حالة استنفار عند الفرق التقنية. ومنسمع عن تعطل منصات رقمية لفترة، وعن مراجعة أنظمة الحماية بمؤسسات عامة وشركات خاصة. وبباريس، منشوف انقطاع كهرباء بأحياء مختلفة، وبتتأثر حركة المترو وبعض الخدمات التجارية .
-
-وببريطانيا، منسمع عن خلل إلكتروني كبير بيصيب خدمات مصرفية، وبيواجه عدد من الزبائن صعوبة بالدخول لحساباتهم أو تنفيذ التحويلات. ومنشوف بنوك عم تعلن عن تأخير مؤقت بالخدمات الرقمية، وبتصير حالة ضغط على مراكز خدمة الزبائن. وبمدينة لندن، منشوف شركات مالية عم تراجع أنظمة الحماية والنسخ الاحتياطية.
-
-وبالولايات المتحدة، منشوف اختراق إلكتروني ضمن هالتصوّر بيأثر على بيانات شركة كبيرة مقرّها بنيويورك. ومنسمع عن تعليق بعض الخدمات الرقمية، وبتبدأ مراجعة داخلية واسعة للأنظمة. وبواشنطن، منشوف اجتماعات بين مسؤولين حكوميين وممثلين عن شركات التكنولوجيا لمناقشة حماية البيانات والبنية التحتية الرقمية. 
-
-وبولاية كاليفورنيا، منشوف شركة تكنولوجيا كبيرة عم تواجه عطل بخدماتها، وبتتأثر تطبيقات ومنصات بيستخدمها ملايين الأشخاص. ومنسمع عن تأخير بإصدار تحديثات وخدمات جديدة، وعن ضغط كبير على فرق الدعم التقني.
-
-وبكندا، منشوف خلل بأنظمة الاتصالات بمدينة تورونتو، وبتتأثر خدمات الإنترنت والاتصالات ببعض المناطق. ومنسمع عن مراجعة أمنية لأنظمة شركات الاتصالات، وبتصي ر اجتماعات طارئة بين مسؤولين وشركات خاصة .
-
-وبإيطاليا، منشوف انقطاع كهرباء بمدينة ميلانو، وبتتأثر المحلات والمكاتب وبعض وسائل النقل. ومنسمع عن عطل تقني بمركز توزيع الكهرباء، وبتبدأ عمليات إعادة الخدمة تدريجياً. وبروما، منشوف اضطراب بخدمات إلكترونية تابعة لمؤسسات عامة .
-
-وبإسبانيا، منشوف مشكلة واسعة بخدمات الدفع الإلكتروني بمدريد وبرشلونة، وبيواجه الزبائن صعوبة باستخدام البطاقات المصرفية ببعض المتاجر. ومنسمع عن توقف مؤقت بخدمات عدد من البنوك، وبتصير عمليات تدقيق تقنية واسعة.
-
-وبسويسرا، منشوف اضطراب بخدمات مصرفية بمدينة زيورخ، وبتتأثر بعض التحويلات الإلكترونية. ومنسمع عن مراجعة أنظمة الحماية الرقمية بمؤسسات مالية، وبتزيد الإجراءات الأمنية داخل مراكز البيانات .
-
-وبهولندا، منشوف مشكلة تقنية بمركز بيانات كبير بأمستردام، وبتتأثر خدمات عدد من المواقع والتطبيقات. ومنسمع عن شركات عم تعلن عن توقف مؤقت بخدماتها، وبتصير فرق الدعم التقني بحالة استنفار لإعادة الأنظمة للعمل .
-
-وباليابان، منشوف اختراق إلكتروني بيأثر على شركة صناعية كبيرة بطوكيو، وبتتوقف بعض الخدمات الإدارية الرقمية. ومنسمع عن تحقيقات تقنية، وعن مراجعة أنظمة حماية المعلومات. وبمدينة أوساكا، منشوف انقطاع كهرباء بمناطق سكنية وتجارية بعد عطل تقني بالشبكة.
-
-وبكوريا الجنوبية، منشوف مشكلة كبيرة بخدمات شركة اتصالات بسيول، وبيواجه المستخدمون انقطاع بالإنترنت وخدمات الهاتف لفترة. ومنسمع عن اجتماعات طارئة بين الشركة والجهات الرسمية، وبتصير مراجعة شاملة لأنظمة التشغيل والحماية.
-
-وبالصين، منشوف خلل تقني بيأثر على خدمات رقمية بمدينة شنغهاي، وبتتأث ر عمليات الدفع الإلكتروني ببعض المناطق التجارية. ومنسمع عن شركات عم تعلّق خدمات لفترة قصيرة، وبتصير إجراءات إضافية لحماية بيانات المستخدمين. 
-
-وبالهند، منشوف انقطاع كهرباء بمناطق من نيودلهي، وبتتأثر المكاتب والمحال وحركة النقل. ومنسمع عن عطل تقني واسع بأنظمة إدارة الطاقة، وبتصير عمليات إعادة تشغيل تدريجية للشبكة. وبمدينة مومباي، منشوف ضغط على الخدمات المصرفية الإلكترونية بعد مشكلة تقنية بتصيب عدد من المؤسسات .
-
-وبالإمارات، منشوف اضطراب بخدمات رقمية ومالية بدبي، ومنسمع عن مراجعة أمنية لأنظمة عدد من الشركات. وبتصير اجتماعات بين مؤسسات مالية وشركات تكنولوجيا لمتابعة الوضع. وبأبوظبي، منشوف تشديد على حماية مراكز البيانات والخدمات الحكومية الرقمية.
-
-وبالسعودية، منشوف عطل تقني بيأثر على خدمات إلكترونية بمدينة الرياض، وبتتأخر بعض المعاملات الرقمية. ومنسمع عن شركات عم تعلن عن صيانة طارئة لأنظمتها، وبتصير مراجعة للبنية التحتية التقنية. 
-
-وبقطر، منشوف توقف مؤقت لبعض الخدمات الإلكترونية بالدوحة، وبتتأثر عمليات الدفع والحجوزات الرقمية. ومنسمع عن استنفار تقني بمؤسسات وشركات مختلفة، وبتبدأ مراجعة الأنظمة للتأكد من سلامة البيانات .
-
-وبتركيا، منشوف انقطاع كهرباء بمناطق من إسطنبول، وبتتأثر حركة المترو والمراكز التجارية. ومنسمع عن خلل بأنظمة التحكم بالشبكة، وبتصير مراجعة تقنية واسعة. وبأنقرة، منشوف تحقيقات بعد مشكلة إلكترونية بتصيب خدمات مؤسسة عامة .
-
-وبمصر، منشوف اضطراب بخدمات الدفع الإلكتروني بالقاهرة، وبيواجه عدد من الزبائن صعوبة باستخدام التطبيقات المصرفية. ومنسمع عن مراجعة تقنية بالبنوك، وبتتأخر بعض المعاملات والتحويلات لفترة.
-
-وبلبنان، منشوف مشكلة كبيرة بخدمات الإنترنت والاتصالات، وبتتأث ر معها معاملات إلكترونية وخدمات مصرفية. ومنسمع عن انقطاع كه رباء بمناطق من بيروت وجبل لبنان، وبتصير حالة ضغط على المولدات والخدمات البديلة. وبنفس الوقت، منشوف مؤسسات مالية عم تعلن عن صيانة وتحديثات لأنظمتها الرقمية.
-
-أما الأسواق المالية، فرح يكون إلها حضور كبير ضمن توقعات هالسنة .
-
-بنيويورك، منشوف اضطراب مفاجئ بتداولات الأسواق بعد عطل تقني بمنصة مالية كبيرة. ومنسمع عن تأخير بتحديث بعض البيانات، وبتصير حالة ترقبّ بين المستثمرين والشركات. وبتنزل بيانات توضيحية من المؤسسات المعنية لشرح طبيعة الخلل.
-
-بلندن، منشوف شركات مالية عم تواجه صعوبات تقنية بخدمات التداول، وبتتأخر بعض العمليات الإلكترونية .
-وبفرانكفورت، منشوف مراجعات لأنظمة عدد من المؤسسات المالية بعد مشاكل بالخدمات الرقمية.
-
-وبطوكيو، منشوف شركات مدرجة عم تعلن عن مراجعة أنظمة المعلومات بعد حادث إلكتروني، وبتتأثر عمليات داخلية ببعض المؤسسات. وبهونغ كونغ، منسمع عن اضطراب بخدمات منصة مالية، وبتصير إجراءات إضافية للتأكد من سلامة البيانات.
-
-وبقطاع الشركات، منشوف شركات عالمية عم تواجه سنة صعبة من الناحية التقنية والتشغيلية. منسمع عن توقف خدمات، وتأجيل إطلاق منتجات، وإغلاق مؤقت لبعض الفروع بعد أعطال إلكترونية.
-
-ومنشوف شركات التكنولوجيا الكبرى، متل مايكروسوفت وغوغل وأمازون، ضمن مشهد عالمي فيه اهتمام أكبر بحماية الخدمات السحابية ومراكز البيانات. وبتصير مراجعات تقنية وتحديثات أمنية، وبتزيد أهمية استمرارية الخدمات الرقمية عند الشركات والمؤسسات .
-
-وبنشوف كمان شركات اتصالات عم تواجه ضغط بسبب أعطال بالشبكات، وشركات طيران عم تتأثر بأنظمة الحجز، ومؤسسات تجارية عم تواجه مشاكل بأنظمة الدفع والفواتير.
-
-أما البنوك، فمنشوف اهتمام أكبر بأمن الحسابات والتحويلات الإلكترونية. ومنسمع عن محاولات احتيال رقمية واختراقات افتراضية لأنظمة مؤسسات مالية، وبتصير حملات تنبيه للزبائن وتحديثات على تطبيقات المصارف.
-
-وبعدد من المدن، منشوف زبائن عم يواجهوا تأخير بالخدمات المصرفية، وبتتأجل تحويلات لفترات قصيرة، وبتصدر بيانات عن البنوك لتوضيح أسباب الأعطال .
-
-وبنهاية 2027، منشوف إنو العالم صار أكتر ارتباطاً بالأنظمة الرقمية، وأي عطل كبير بشركة أو بنك أو شبكة كهرباء بيترك أثره بسرعة على ملايين الأشخاص. ومنسمع عن اجتماعات طارئة، وتحقيقات تقنية، وتحديثات أمنية، وإجراءات جديدة لحماية المعلومات والخدمات .
-
-هيدي سنة بتكون فيها التكنولوجيا تحت المجهر، والبنوك والشركات ومراكز البيانات قدّام تحديات كبيرة ضمن هالتصوّر الدرامي .`,
-
-  two:`رح تكون سنة ٢٠٢٧ سنة مليانة مفاجآت، وفي ملفات رح تنفتح بطريقة بتعمل ضجة كبيرة، وأمور كان ممنوع ينحكى فيها رح تصير حديث الناس. رح نشهد أحداث بتخلّي العالم يشكّ بكل شي كان مصدّقه، ورح يكون في أسئلة أكبر من الأجوبة.
-
-رح يكون في فضيحة دولية من العيار الثقيل، مرتبطة باتفاقات سرّية ومصالح مشتركة بين جهات كانت تظهر قدّام العالم وكأنها على خلاف. والمفاجأة إنو أطراف كانت بعيدة عن الشبهات ممكن تنذكر بهالقضية. 
-
-رح نشهد تسريبات محرجة لشخصيات نافذة، ورح يكون في تسجيلات ووثائق رح تعمل بلبلة، بس مش كل شي رح ينتشر رح يكون صحيح، ورح يصير في معركة كبيرة لإثبات الحقيقة وكشف التزوير.
-
-رح يكون في دولة رح تتعرّض لضغط اقتصادي وسياسي كبير، ورح نشهد قرارات مفاجئة بتقلب حسابات الناس، وممكن نشوف احتجاجات واسعة بسبب الغلاء وتراجع القدرة الشرائية.
-
-رح ينفتح ملف الأموال المهرّبة والصفقات المشبوهة، ورح نشهد اتهامات متبادلة بين شخصيات كانت تجمعها مصالح قوية. وفي احتمال إنو بعض الملفات توصل إلى المحاكم وتتحول لقضايا رأي عام .
-
-رح يكون في جدل عالمي حول شركات التكنولوجيا، خصوصاً بعد انكشاف أساليب جديدة لجمع بيانات الناس ومراقبة نشاطهم. ورح ينطرح سؤال خطير: هل صار الإنسان مكشوف أكتر مما بيتخيّلّ؟
-
-رح نشهد أزمة ثقة بالإعلام، لأنو ممكن تنتشر مواد مصوّرة ومقاطع صوتية مفبركة بطريقة احترافية، وتكون كافية لتفجير خلافات سياسية واجتماعية قبل ما تنكشف حقيقتها .
-
-رح يكون في صراع كبير على الذكاء الاصطناعي، ومش بس على مين بيطوّره، بل على مين بيملك المعلومات، ومين بيقدر يتحكم بالقرارات اللي بتأثر على حياة ملايين البشر .
-
-رح نشهد توتراً بين دول بسبب النفط والغاز والممرات البحرية، وممكن تتحول حركة السفن والتجارة إلى ورقة ضغط، وتنعكس الأزمة على أسعار المحروقات والمواد الأساسية .
-
-رح يكون في ملف دولي حساس متعلق بالحروب والتسليح، ورح تنفتح أسئلة عن صفقات ومعدات وتقنيات وصلت إلى جهات ما كان مفروض توصلها. وهالملف ممكن يعمل إحراج لأكتر من طرف.
-
-رح نشهد أزمة كبيرة حول حرية التعبير، وفي دول ممكن تفرض قيود جديدة على الإنترنت والمنصات الرقمية، بحجة حماية الأمن ومواجهة الأخبار الكاذبة. بس هالقرارات رح تفتح نقاشاً حاداً حول الرقابة وحدود الحريات. 
-
-رح يكون في انقسام اجتماعي أكبر حول الهجرة والهوية والحقوق، ورح نشهد احتجاجات ومواجهات سياسية بسبب قرارات جديدة، خصوصاً لما تتداخل المخاوف الاقتصادية مع الاختلافات الاجتماعية. 
-
-رح ينفتح جدل حساس حول الثروات الطبيعية، ومين إلو الحق يستفيد منها، خصوصاً المياه والمعادن والطاقة. ورح نشهد خلافات بين دول ومجتمعات محلية بسبب مشاريع استثمارية كبيرة.
-
-رح يكون في أزمة مالية ممكن تكشف ضعف مؤسسات كانت تُعتبر قوية، ورح نشهد أسئلة حول الديون والودائع والاستثمارات، ومخاوف من تأثير أي انهيار مالي على حياة الناس .
-
-رح يكون في فضيحة مرتبطة بعالم المشاهير، مش بس من الناحية الشخصية، بل ممكن تتعلق بعقود مالية أو مصالح تجارية أو حملات إعلامية مدفوعة. ورح يصير في انقسام بين جمهور يطالب بالمحاسبة وجمهور يعتبر إنو في استهداف.
-
-رح نشهد مواجهة بين شركات عملاقة وحكومات، والموضوع رح يتجاوز المنافسة التجارية ليصل إلى سؤال مين عنده سلطة أكبر:
-الدولة أو الشركة اللي بتتحكم بخدمات بيستعملها ملايين الناس؟
-
-رح يكون في جدل حول استخدام التكنولوجيا في المدارس والجامعات، وممكن تنكشف حالات غش وتلاعب بالشهادات والأبحاث، ورح يصير في تشكيك بطرق التقييم والتعليم التقليدية.
-
-رح نشهد ملفات بيئية خطيرة ترجع إلى الواجهة، مع اتهامات بإخفاء معلومات عن تلوث أو أضرار صناعية. وفي مناطق ممكن يطالب سكانها بتحقيقات ومحاسبة بعد ظهور معلومات جديدة .
-
-رح يكون في توتر حول الأمن الغذائي، وممكن نشهد قرارات بمنع تصدير بعض المواد الأساسية أو فرض قيود على التجارة، وهالشي رح يثير غضب دول تعتمد على الاستيراد.
-
-رح نشهد جدلاً كبيراً حول الخصوصية والهواتف الذكية، وممكن تطلع معلومات عن طرق جديدة لتحليل سلوك المستخدمين والتنبؤ بتحركاتهم واهتماماتهم، من دون ما يكونوا واعيين بحجم البيانات اللي عم يشاركوها.
-
-رح يكون في ملف قضائي دولي يثير انقساماً واسعاً، لأنو رح تتعارض فيه مصالح الدول مع حقوق الأفراد، ورح نشهد نقاشات حادة حول المحاسبة والعدالة وتطبيق القوانين على الجميع.
-
-رح نشهد أزمة ثقة بالأنظمة المالية الرقمية، وممكن يصير في نقاش كبير حول تجميد الحسابات والرقابة على التحويلات، وحدود سيطرة المؤسسات على أموال الأفراد .
-
-رح يكون في جدل عالمي حول الأبحاث العلمية والتجارب الجديدة، خصوصاً بالجينات والبيانات البيولوجية، ورح تنطرح أسئلة عن الخط الأحمر بين التقدم العلمي والتدخل بحياة الإنسان .
-
-رح نشهد أحداث مناخية قاسية، وفي مناطق رح تواجه فيضانات وحرائق وموجات حرّ غير اعتيادية، ورح ترجع الاتهامات بالتقصير والإهمال إلى الواجهة بعد كل كارثة.
-
-ورح يكون في صراع كبير حول مستقبل الطاقة النووية، بين جهات بتعتبرها ضرورة اقتصادية وجهات بتخاف من مخاطرها، ورح يرجع ملف السلامة والتخزين والنفايات النووية إلى دائرة الجدل .
-
-رح نشهد مفاجآت بعالم المال والأعمال، وممكن أسماء تجارية كبيرة تواجه تغييرات جذرية أو خسائر أو إعادة هيكلة، ورح يكون في كلام عن نهاية نماذج اقتصادية كانت مسيطرة لسنوات .
-
-رح يكون في ملف متعلق بالهجرة الرقمية والهوية الإلكترونية، وممكن نشهد نقاشات حول ربط الخدمات الأساسية بالأنظمة الرقمية، ومخاوف من استبعاد أشخاص ما عندهم القدرة أو الوسائل لاستخدامها .
-
-رح نشهد قضية عالمية بتتعلق بالتلاعب بالرأي العام، ورح يصير في اتهامات باستخدام حملات منظمة وحسابات وهمية للتأثير على النقاشات العامة، وهالشي رح يفتح مواجهة حول مصداقية المنصات .
-
-ورح يكون في سؤال رح يرافق العالم طول السنة: مين عم يقول الحقيقة؟ ومين عم يخفي المعلومات؟ ومين عنده مصلحة إنو الناس تصدّق رواية معيّنة ؟
-
-والأخطر إنو سنة ٢٠٢٧ ممكن تكون سنة سقوط الأقنعة، مش بالضرورة سقوط أشخاص، بل سقوط صورة كاملة عن مؤسسات وشركات وأنظمة كان العالم يتعامل معها على أساس إنو ما فيها خلل .`
+ function render(){
+  var d=D[state.lang];
+  document.title=d.ui.title+' — ELIAS SPIRIT';
+  el('hTitle').textContent=d.ui.title;
+  el('kick').textContent=d.ui.kicker;
+  el('bigTitle').textContent=d.ui.title;
+  el('sub').textContent=d.ui.subtitle;
+  el('notice').textContent=d.ui.notice;
+  el('introTx').textContent=d.ui.intro;
+  el('idxTitle').textContent=d.ui.index;
+  el('idxHint').textContent=d.ui.indexHint;
+  var idx='';
+  d.sections.forEach(function(s){
+   idx+='<a class="chip" href="#'+s.id+'"><b>'+s.num+'</b><span>'+esc(s.title)+'</span></a>';
+  });
+  el('chips').innerHTML=idx;
+  var h='';
+  d.sections.forEach(function(s){
+   var tint=TINT[s.art]||'#d9b96a';
+   h+='<article class="sec" id="'+s.id+'" style="--tint:'+tint+'">';
+   h+='<div class="sec-head"><div class="art" aria-hidden="true">'+(ART[s.art]||'')+'</div>';
+   h+='<div class="sec-num">'+s.num+'</div><h2>'+esc(s.title)+'</h2><p class="lead">'+esc(s.lead)+'</p></div>';
+   h+='<div class="cards">';
+   s.cards.forEach(function(c){
+    h+='<div class="card rv"><h3>'+esc(c[0])+'</h3><p>'+esc(c[1])+'</p></div>';
+   });
+   h+='</div></article>';
+  });
+  el('content').innerHTML=h;
+  var g='<h2>'+esc(d.ui.govTitle)+'</h2><p class="govlead">'+esc(d.ui.govLead)+'</p><div class="ggrid">';
+  d.govs.forEach(function(v){g+='<div class="gov rv"><b>'+esc(v[0])+'</b><p>'+esc(v[1])+'</p></div>'});
+  g+='</div>';
+  el('govs').innerHTML=g;
+  el('closeTitle').textContent=d.ui.closeTitle;
+  el('closeTx').innerHTML=d.ui.closeText.split('\n\n').map(function(p){return '<p>'+esc(p)+'</p>'}).join('');
+  el('footTitle').textContent=d.ui.footer;
+  el('toTop').textContent=d.ui.backTop;
+  observe();
  }
-};
-
-/*
- * ENGLISH AND GERMAN TRANSLATIONS
- * Both articles are translated in full below.
- */
-const translatedArticles={
- en:{
-  one:`In 2027, we may see the world facing cyber and technological events that affect people's lives and the work of institutions and companies.
-
-We may hear about breaches of information systems, interruptions to digital services, power outages in major cities, and problems affecting banks, telecommunications companies and data centres.
-
-In Germany, we may see a widespread power outage in Berlin, affecting transport, lighting and some public services. Investigations may follow a major technical failure in electricity-management systems. In Frankfurt, we may see disruptions to services at several financial institutions and delays in some electronic banking operations.
-
-In France, we may see a cyber incident affecting the services of a government institution, putting technical teams on alert. We may hear about digital platforms becoming unavailable for a period and security-system reviews at public institutions and private companies. In Paris, we may see power outages in different neighbourhoods, affecting metro services and some commercial services.
-
-In Britain, we may hear about a major technical problem affecting banking services. Some customers may have difficulty accessing their accounts or making transfers. We may see banks announcing temporary delays to digital services, placing pressure on customer-service centres. In London, we may see financial companies reviewing their security systems and backups.
-
-In the United States, we may see a cyber incident, within this prediction, affecting the data of a major company based in New York. Some digital services may be suspended, followed by a broad internal review of the systems. In Washington, we may see meetings between government officials and representatives of technology companies to discuss data protection and digital infrastructure.
-
-In California, we may see a major technology company facing a service outage, affecting applications and platforms used by millions of people. We may hear about delays in releasing updates and new services, as well as significant pressure on technical-support teams.
-
-In Canada, we may see a fault in telecommunications systems in Toronto, affecting internet and communication services in some areas. We may hear about security reviews of telecommunications companies' systems and emergency meetings between officials and private companies.
-
-In Italy, we may see a power outage in Milan, affecting shops, offices and some transport services. We may hear about a technical fault at an electricity distribution centre, followed by the gradual restoration of service. In Rome, we may see disruptions to electronic services belonging to public institutions.
-
-In Spain, we may see a widespread problem with electronic payment services in Madrid and Barcelona. Customers may have difficulty using bank cards in some shops. We may hear about temporary interruptions to services at several banks and extensive technical reviews.
-
-In Switzerland, we may see disruptions to banking services in Zurich, affecting some electronic transfers. We may hear about reviews of digital security systems at financial institutions and stronger security measures inside data centres.
-
-In the Netherlands, we may see a technical problem at a major data centre in Amsterdam, affecting services provided by a number of websites and applications. We may hear companies announcing temporary service interruptions while technical-support teams work to restore their systems.
-
-In Japan, we may see a cyber incident affecting a major industrial company in Tokyo, interrupting some digital administrative services. We may hear about technical investigations and reviews of information-protection systems. In Osaka, we may see power outages in residential and commercial areas following a technical grid fault.
-
-In South Korea, we may see a major problem affecting the services of a telecommunications company in Seoul. Users may experience interruptions to internet and phone services for a period. We may hear about emergency meetings between the company and official authorities, followed by a comprehensive review of operating and security systems.
-
-In China, we may see a technical fault affecting digital services in Shanghai and electronic payment operations in some commercial areas. We may hear about companies temporarily suspending services and introducing additional measures to protect users' data.
-
-In India, we may see power outages in parts of New Delhi, affecting offices, shops and transport. We may hear about a widespread technical fault in energy-management systems and a gradual restart of the network. In Mumbai, we may see pressure on electronic banking services following a technical problem affecting several institutions.
-
-In the United Arab Emirates, we may see disruptions to digital and financial services in Dubai and hear about security reviews of systems at several companies. Meetings may take place between financial institutions and technology companies to monitor the situation. In Abu Dhabi, we may see stronger emphasis on protecting data centres and digital government services.
-
-In Saudi Arabia, we may see a technical fault affecting electronic services in Riyadh, delaying some digital transactions. We may hear companies announcing emergency maintenance of their systems and reviewing their technology infrastructure.
-
-In Qatar, we may see temporary interruptions to some electronic services in Doha, affecting payments and digital bookings. We may hear about technical teams being placed on alert at different institutions and companies, followed by system reviews to ensure data integrity.
-
-In Turkey, we may see power outages in parts of Istanbul, affecting metro services and shopping centres. We may hear about a fault in the network's control systems and a broad technical review. In Ankara, we may see investigations following an electronic problem affecting the services of a public institution.
-
-In Egypt, we may see disruptions to electronic payment services in Cairo. Some customers may have difficulty using banking applications. We may hear about technical reviews at banks and delays to some transactions and transfers.
-
-In Lebanon, we may see a major problem affecting internet and telecommunications services, with electronic transactions and banking services also affected. We may hear about power outages in parts of Beirut and Mount Lebanon, putting pressure on generators and alternative services. At the same time, we may see financial institutions announcing maintenance and updates to their digital systems.
-
-Financial markets will also have a major presence in this year's predictions.
-
-In New York, we may see sudden disruption to market trading following a technical fault at a major financial platform. We may hear about delays in updating some data, creating uncertainty among investors and companies. The institutions concerned may issue explanatory statements describing the nature of the problem.
-
-In London, we may see financial companies facing technical difficulties with trading services, delaying some electronic transactions.
-
-In Frankfurt, we may see reviews of the systems of several financial institutions following problems with digital services.
-
-In Tokyo, we may see listed companies announcing reviews of their information systems after a cyber incident, affecting internal operations at some institutions. In Hong Kong, we may hear about disruption to a financial platform's services and additional measures to verify data integrity.
-
-Across the corporate sector, we may see global companies facing a difficult year in technological and operational terms. We may hear about service interruptions, postponed product launches and temporary closures of some branches following cyber incidents.
-
-We may see major technology companies such as Microsoft, Google and Amazon in a global environment with greater attention to protecting cloud services and data centres. Technical reviews and security updates may take place, and the importance of digital-service continuity may increase for companies and institutions.
-
-We may also see telecommunications companies facing pressure because of network failures, airlines affected by booking systems, and commercial institutions experiencing problems with payment and billing systems.
-
-As for banks, we may see greater attention to the security of accounts and electronic transfers. We may hear about digital fraud attempts and hypothetical breaches of financial institutions' systems, leading to customer-warning campaigns and updates to banking applications.
-
-In several cities, we may see customers facing delays in banking services, transfers postponed for short periods, and banks issuing statements to explain the reasons for the disruptions.
-
-By the end of 2027, we may see that the world has become even more connected to digital systems. Any major failure at a company, bank or electricity network could quickly affect millions of people. We may hear about emergency meetings, technical investigations, security updates and new measures to protect information and services.
-
-This may be a year in which technology comes under close scrutiny, while banks, companies and data centres face major challenges within this dramatic prediction.`,
-
-  two:`The year 2027 may be full of surprises. Some files may be opened in ways that create major controversy, and subjects that were once forbidden to discuss may become the talk of the public. We may witness events that make the world question everything it once believed, leaving more questions than answers.
-
-There may be a major international scandal involving secret agreements and shared interests between parties that appeared to the world to be in conflict. The surprise may be that parties previously far removed from suspicion could be mentioned in the case.
-
-We may witness embarrassing leaks involving influential figures, including recordings and documents that cause widespread confusion. However, not everything that spreads will necessarily be true, and a major struggle may develop to establish the truth and expose fabrication.
-
-One country may face major economic and political pressure. We may witness unexpected decisions that change people's calculations, and widespread protests may take place because of rising prices and declining purchasing power.
-
-The issue of smuggled money and suspicious deals may be reopened. We may witness accusations exchanged between figures who previously shared strong interests. Some files may reach the courts and become matters of public debate.
-
-There may be a global debate about technology companies, particularly after new methods of collecting people's data and monitoring their activity are exposed. A serious question may be raised: has the human being become more exposed than they imagine?
-
-We may witness a crisis of trust in the media, because manipulated videos and audio recordings could spread in highly professional forms, triggering political and social disputes before their true nature is revealed.
-
-There may be a major struggle over artificial intelligence, not only about who develops it, but also about who owns the information and who can control decisions that affect the lives of millions of people.
-
-We may witness tensions between countries over oil, gas and maritime routes. Shipping and trade could become tools of pressure, and the crisis could affect the prices of fuel and essential goods.
-
-There may be a sensitive international issue related to wars and arms. Questions may be raised about deals, equipment and technologies that reached parties that were not supposed to receive them. This issue could embarrass more than one side.
-
-We may witness a major crisis over freedom of expression. Some countries may impose new restrictions on the internet and digital platforms, citing security and the fight against fake news. These decisions may open a heated debate about censorship and the limits of freedom.
-
-Social divisions over migration, identity and rights may grow. We may witness protests and political confrontations because of new decisions, especially when economic fears overlap with social differences.
-
-A sensitive debate may open over natural resources and who has the right to benefit from them, especially water, minerals and energy. We may witness disputes between countries and local communities because of major investment projects.
-
-There may be a financial crisis that exposes weaknesses in institutions once considered strong. We may witness questions about debt, deposits and investments, as well as fears about the impact of any financial collapse on people's lives.
-
-There may be a scandal connected to the world of celebrities, not only involving personal matters but also possibly financial contracts, commercial interests or paid media campaigns. Audiences may become divided between those demanding accountability and those who believe there is an attempt to target someone.
-
-We may witness a confrontation between major companies and governments. The issue may go beyond commercial competition and reach a bigger question: who has greater power, the state or the company that controls services used by millions of people?
-
-There may be debate about the use of technology in schools and universities. Cases of cheating and manipulation involving certificates and research may be exposed, leading to doubts about traditional methods of assessment and education.
-
-We may witness serious environmental issues returning to the forefront, alongside accusations that information about pollution or industrial damage was concealed. In some areas, residents may demand investigations and accountability after new information emerges.
-
-There may be tension around food security. We may witness decisions to ban the export of certain essential goods or impose trade restrictions, angering countries that depend on imports.
-
-We may witness a major debate about privacy and smartphones. Information may emerge about new ways of analysing users' behaviour and predicting their movements and interests, without them being aware of the extent of the data they share.
-
-There may be an international legal case that causes widespread division because the interests of countries may conflict with the rights of individuals. We may witness heated discussions about accountability, justice and the application of laws to everyone.
-
-We may witness a crisis of trust in digital financial systems. There may be major debate about frozen accounts, monitoring of transfers and the limits of institutions' control over individuals' money.
-
-There may be a global debate about scientific research and new experiments, especially in genetics and biological data. Questions may be raised about the red line between scientific progress and interference in human life.
-
-We may witness severe climate events. Some areas may face floods, fires and unusually intense heatwaves. Accusations of negligence and failure may return to the forefront after every disaster.
-
-There may be a major struggle over the future of nuclear energy, between parties that consider it an economic necessity and those that fear its risks. The issues of safety, storage and nuclear waste may return to the centre of debate.
-
-We may witness surprises in the world of finance and business. Major brands may face radical changes, losses or restructuring, and there may be talk about the end of economic models that have dominated for years.
-
-There may be an issue related to digital migration and electronic identity. We may witness discussions about linking essential services to digital systems, as well as fears that people who lack the ability or resources to use them may be excluded.
-
-We may witness a global case involving the manipulation of public opinion. Accusations may emerge about organised campaigns and fake accounts used to influence public discussions, opening a confrontation over the credibility of platforms.
-
-One question may accompany the world throughout the year: who is telling the truth? Who is hiding information? And who has an interest in making people believe a particular account?
-
-The most serious possibility is that 2027 may become a year in which masks fall. This does not necessarily mean the fall of individuals, but rather the collapse of an entire image of institutions, companies and systems that the world had treated as though they had no flaws.`
- },
-
- de:{
-  one:`Im Jahr 2027 könnte die Welt mit digitalen und technologischen Ereignissen konfrontiert werden, die das Leben der Menschen und die Arbeit von Institutionen und Unternehmen beeinflussen.
-
-Es könnte Berichte über Angriffe auf Informationssysteme, Ausfälle digitaler Dienste, Stromausfälle in großen Städten und Probleme bei Banken, Telekommunikationsunternehmen und Rechenzentren geben.
-
-In Deutschland könnte ein großflächiger Stromausfall Berlin betreffen und den Verkehr, die Beleuchtung sowie einige öffentliche Dienste beeinträchtigen. Nach einer größeren technischen Störung in den Stromverwaltungssystemen könnten Untersuchungen beginnen. In Frankfurt könnten bei mehreren Finanzinstituten Störungen auftreten und elektronische Bankgeschäfte verzögert werden.
-
-In Frankreich könnte ein Cybervorfall die Dienste einer staatlichen Einrichtung beeinträchtigen und die technischen Teams in Alarmbereitschaft versetzen. Digitale Plattformen könnten zeitweise ausfallen. Öffentliche Einrichtungen und private Unternehmen könnten ihre Sicherheitssysteme überprüfen. In Paris könnten Stromausfälle mehrere Stadtviertel betreffen und den U-Bahn-Verkehr sowie einige Geschäfte beeinträchtigen.
-
-In Großbritannien könnte eine größere technische Störung Bankdienstleistungen treffen. Einige Kunden könnten Schwierigkeiten haben, auf ihre Konten zuzugreifen oder Überweisungen auszuführen. Banken könnten vorübergehende Verzögerungen bei digitalen Diensten melden, wodurch die Kundendienstzentren stärker belastet würden. In London könnten Finanzunternehmen ihre Sicherheits- und Datensicherungssysteme überprüfen.
-
-In den Vereinigten Staaten könnte ein Cybervorfall im Rahmen dieser Vorhersage Daten eines großen Unternehmens mit Sitz in New York betreffen. Einige digitale Dienste könnten vorübergehend eingestellt werden, während eine umfassende interne Überprüfung beginnt. In Washington könnten Regierungsvertreter und Vertreter von Technologieunternehmen über Datenschutz und digitale Infrastruktur beraten.
-
-In Kalifornien könnte ein großes Technologieunternehmen mit einem Dienstausfall konfrontiert werden. Anwendungen und Plattformen, die von Millionen Menschen genutzt werden, könnten betroffen sein. Die Veröffentlichung von Updates und neuen Diensten könnte sich verzögern und die technischen Supportteams stark belasten.
-
-In Kanada könnte eine Störung der Telekommunikationssysteme in Toronto Internet- und Telefondienste in einigen Gebieten beeinträchtigen. Telekommunikationsunternehmen könnten ihre Sicherheitssysteme überprüfen. Dringende Treffen zwischen Behörden und privaten Unternehmen könnten stattfinden.
-
-In Italien könnte ein Stromausfall in Mailand Geschäfte, Büros und einige Verkehrsmittel beeinträchtigen. Eine technische Störung in einem Stromverteilungszentrum könnte untersucht werden; die Versorgung könnte schrittweise wiederhergestellt werden. In Rom könnten elektronische Dienste öffentlicher Einrichtungen gestört sein.
-
-In Spanien könnte ein weitreichendes Problem mit elektronischen Zahlungssystemen Madrid und Barcelona betreffen. Kunden könnten in einigen Geschäften Schwierigkeiten haben, Bankkarten zu verwenden. Dienste mehrerer Banken könnten vorübergehend ausfallen und umfassende technische Prüfungen auslösen.
-
-In der Schweiz könnten Bankdienstleistungen in Zürich gestört werden und einige elektronische Überweisungen beeinträchtigen. Finanzinstitute könnten ihre digitalen Sicherheitssysteme überprüfen und die Sicherheitsmaßnahmen in Rechenzentren verstärken.
-
-In den Niederlanden könnte ein technisches Problem in einem großen Rechenzentrum in Amsterdam Dienste verschiedener Websites und Anwendungen beeinträchtigen. Einige Unternehmen könnten vorübergehende Ausfälle melden, während technische Teams an der Wiederherstellung arbeiten.
-
-In Japan könnte ein Cybervorfall ein großes Industrieunternehmen in Tokio betreffen und einige digitale Verwaltungsdienste unterbrechen. Technische Untersuchungen und Überprüfungen der Informationssicherheit könnten folgen. In Osaka könnten nach einer technischen Netzstörung Wohn- und Geschäftsgebiete von Stromausfällen betroffen sein.
-
-In Südkorea könnte ein großes Problem bei einem Telekommunikationsunternehmen in Seoul Internet- und Telefondienste zeitweise unterbrechen. Zwischen dem Unternehmen und den Behörden könnten dringende Treffen stattfinden. Anschließend könnten Betriebs- und Sicherheitssysteme umfassend überprüft werden.
-
-In China könnte eine technische Störung digitale Dienste in Shanghai beeinträchtigen und elektronische Zahlungen in einigen Geschäftsvierteln stören. Unternehmen könnten Dienste kurzzeitig aussetzen und zusätzliche Maßnahmen zum Schutz der Nutzerdaten einführen.
-
-In Indien könnten Stromausfälle in Teilen von Neu-Delhi Büros, Geschäfte und den Verkehr beeinträchtigen. Eine größere technische Störung in den Energiemanagementsystemen könnte zu einem schrittweisen Neustart des Netzes führen. In Mumbai könnten elektronische Bankdienstleistungen nach einem technischen Problem bei mehreren Instituten unter Druck geraten.
-
-In den Vereinigten Arabischen Emiraten könnten digitale und finanzielle Dienste in Dubai gestört werden. Mehrere Unternehmen könnten Sicherheitsprüfungen durchführen. Finanzinstitute und Technologieunternehmen könnten zusammenkommen, um die Lage zu beobachten. In Abu Dhabi könnte der Schutz von Rechenzentren und digitalen Behördendiensten stärker in den Mittelpunkt rücken.
-
-In Saudi-Arabien könnte eine technische Störung elektronische Dienste in Riad beeinträchtigen und einige digitale Vorgänge verzögern. Unternehmen könnten dringende Wartungsarbeiten ankündigen und ihre technische Infrastruktur überprüfen.
-
-In Katar könnten einige elektronische Dienste in Doha vorübergehend ausfallen und digitale Zahlungen sowie Buchungen beeinträchtigen. Technische Teams verschiedener Institutionen und Unternehmen könnten in Alarmbereitschaft versetzt werden und ihre Systeme auf die Sicherheit der Daten überprüfen.
-
-In der Türkei könnten Stromausfälle in Teilen Istanbuls U-Bahn-Verbindungen und Einkaufszentren beeinträchtigen. Eine Störung der Netzsteuerung könnte eine umfassende technische Überprüfung auslösen. In Ankara könnten nach einem elektronischen Problem bei einer öffentlichen Einrichtung Untersuchungen beginnen.
-
-In Ägypten könnten elektronische Zahlungsdienste in Kairo gestört werden. Einige Kunden könnten Schwierigkeiten haben, Banking-Apps zu verwenden. Banken könnten technische Prüfungen durchführen, während einzelne Transaktionen und Überweisungen verzögert werden.
-
-Im Libanon könnte ein größeres Problem bei Internet- und Telekommunikationsdiensten auch elektronische Transaktionen und Bankdienstleistungen beeinträchtigen. Stromausfälle in Teilen Beiruts und des Libanongebirges könnten Generatoren und alternative Versorgungsdienste stark belasten. Gleichzeitig könnten Finanzinstitute Wartungsarbeiten und Aktualisierungen ihrer digitalen Systeme ankündigen.
-
-Auch die Finanzmärkte könnten in den Vorhersagen für dieses Jahr eine wichtige Rolle spielen.
-
-In New York könnten Handelsaktivitäten nach einer technischen Störung auf einer großen Finanzplattform plötzlich beeinträchtigt werden. Die Aktualisierung einiger Daten könnte sich verzögern und bei Anlegern und Unternehmen für Unsicherheit sorgen. Zuständige Institutionen könnten erläuternde Mitteilungen zur Art der Störung veröffentlichen.
-
-In London könnten Finanzunternehmen technische Schwierigkeiten bei Handelsdiensten erleben, wodurch einige elektronische Vorgänge verzögert würden.
-
-In Frankfurt könnten mehrere Finanzinstitute ihre Systeme nach Problemen mit digitalen Diensten überprüfen.
-
-In Tokio könnten börsennotierte Unternehmen nach einem Cybervorfall Überprüfungen ihrer Informationssysteme ankündigen. Interne Abläufe einiger Institutionen könnten beeinträchtigt werden. In Hongkong könnte es bei einer Finanzplattform zu Dienststörungen kommen, woraufhin zusätzliche Maßnahmen zur Überprüfung der Datenintegrität eingeführt würden.
-
-Im Unternehmenssektor könnten globale Unternehmen ein schwieriges Jahr in technologischer und betrieblicher Hinsicht erleben. Dienste könnten ausfallen, Produkteinführungen verschoben und einige Filialen nach technischen Vorfällen vorübergehend geschlossen werden.
-
-Große Technologieunternehmen wie Microsoft, Google und Amazon könnten in einem globalen Umfeld stärker in den Mittelpunkt rücken, in dem der Schutz von Cloud-Diensten und Rechenzentren immer wichtiger wird. Technische Überprüfungen und Sicherheitsupdates könnten zunehmen. Die Aufrechterhaltung digitaler Dienste könnte für Unternehmen und Institutionen noch wichtiger werden.
-
-Auch Telekommunikationsunternehmen könnten durch Netzstörungen unter Druck geraten. Fluggesellschaften könnten von Problemen mit Buchungssystemen betroffen sein, während Handelsunternehmen Schwierigkeiten mit Zahlungs- und Abrechnungssystemen erleben könnten.
-
-Banken könnten dem Schutz von Konten und elektronischen Überweisungen größere Aufmerksamkeit widmen. Digitale Betrugsversuche und hypothetische Angriffe auf Finanzinstitute könnten Warnkampagnen für Kunden und Aktualisierungen von Banking-Apps auslösen.
-
-In mehreren Städten könnten Kunden Verzögerungen bei Bankdienstleistungen erleben. Überweisungen könnten kurzzeitig verschoben werden, und Banken könnten Erklärungen zu den Ursachen der Störungen veröffentlichen.
-
-Ende 2027 könnte die Welt noch stärker von digitalen Systemen abhängig sein. Eine größere Störung bei einem Unternehmen, einer Bank oder einem Stromnetz könnte rasch Millionen Menschen betreffen. Dringende Treffen, technische Untersuchungen, Sicherheitsupdates und neue Maßnahmen zum Schutz von Informationen und Diensten könnten folgen.
-
-In dieser Vorhersage steht die Technologie besonders im Fokus. Banken, Unternehmen und Rechenzentren könnten vor großen Herausforderungen stehen.`,
-
-  two:`Das Jahr 2027 könnte voller Überraschungen sein. Es könnten Akten und Angelegenheiten auf eine Weise geöffnet werden, die großes Aufsehen erregt. Themen, über die früher nicht gesprochen werden durfte, könnten zum Gesprächsthema der Öffentlichkeit werden. Ereignisse könnten Menschen dazu bringen, alles infrage zu stellen, was sie bisher geglaubt haben. Es könnte mehr Fragen als Antworten geben.
-
-Ein großer internationaler Skandal könnte ans Licht kommen, der mit geheimen Vereinbarungen und gemeinsamen Interessen zwischen Parteien verbunden ist, die sich vor der Weltöffentlichkeit als Gegner dargestellt hatten. Überraschend könnten auch Personen in dem Fall erwähnt werden, die bisher kaum unter Verdacht standen.
-
-Peinliche Enthüllungen über einflussreiche Persönlichkeiten könnten auftauchen. Aufzeichnungen und Dokumente könnten für Unruhe sorgen. Allerdings wäre nicht alles, was verbreitet wird, zwangsläufig echt. Es könnte ein großer Kampf darum entstehen, die Wahrheit zu beweisen und Fälschungen aufzudecken.
-
-Ein Land könnte unter erheblichen wirtschaftlichen und politischen Druck geraten. Unerwartete Entscheidungen könnten die Erwartungen der Menschen verändern. Wegen steigender Preise und sinkender Kaufkraft könnten breite Proteste entstehen.
-
-Das Thema verschobener Gelder und verdächtiger Geschäfte könnte erneut aufgegriffen werden. Persönlichkeiten, die zuvor starke gemeinsame Interessen hatten, könnten sich gegenseitig beschuldigen. Einige Fälle könnten vor Gericht gelangen und zu öffentlichen Debatten werden.
-
-Weltweit könnte eine Diskussion über Technologieunternehmen entstehen, insbesondere nachdem neue Methoden zur Sammlung persönlicher Daten und zur Überwachung von Aktivitäten bekannt werden. Eine wichtige Frage könnte lauten: Ist der Mensch stärker durchschaubar geworden, als er sich vorstellen kann?
-
-Das Vertrauen in die Medien könnte unter Druck geraten. Professionell manipulierte Videos und Audioaufnahmen könnten verbreitet werden und politische sowie gesellschaftliche Konflikte auslösen, bevor ihre tatsächliche Herkunft aufgedeckt wird.
-
-Ein großer Konflikt um künstliche Intelligenz könnte entstehen. Dabei ginge es nicht nur darum, wer sie entwickelt, sondern auch darum, wem die Informationen gehören und wer Entscheidungen kontrollieren kann, die das Leben von Millionen Menschen beeinflussen.
-
-Zwischen Staaten könnten Spannungen wegen Öl, Gas und Seewegen zunehmen. Schiffsverkehr und Handel könnten zu Druckmitteln werden und sich auf die Preise für Kraftstoffe und lebenswichtige Güter auswirken.
-
-Ein sensibles internationales Thema im Zusammenhang mit Kriegen und Rüstung könnte aufkommen. Fragen könnten zu Geschäften, Ausrüstung und Technologien gestellt werden, die an Stellen gelangt sind, für die sie nicht bestimmt waren. Das Thema könnte mehr als eine Partei in Verlegenheit bringen.
-
-Die Meinungsfreiheit könnte in eine größere Krise geraten. Einige Staaten könnten neue Einschränkungen für das Internet und digitale Plattformen einführen und dies mit Sicherheit und dem Kampf gegen Falschmeldungen begründen. Solche Entscheidungen könnten eine heftige Diskussion über Zensur und die Grenzen der Freiheit auslösen.
-
-Die gesellschaftliche Spaltung bei Themen wie Migration, Identität und Rechten könnte zunehmen. Neue Entscheidungen könnten Proteste und politische Auseinandersetzungen auslösen, insbesondere wenn wirtschaftliche Sorgen mit gesellschaftlichen Unterschieden zusammentreffen.
-
-Eine sensible Debatte über natürliche Ressourcen könnte beginnen: Wer hat das Recht, von ihnen zu profitieren, insbesondere bei Wasser, Mineralien und Energie? Zwischen Staaten und lokalen Gemeinschaften könnten wegen großer Investitionsprojekte Konflikte entstehen.
-
-Eine Finanzkrise könnte Schwächen von Institutionen offenlegen, die bisher als stark galten. Fragen zu Schulden, Einlagen und Investitionen könnten aufkommen. Gleichzeitig könnten Sorgen wachsen, wie sich ein finanzieller Zusammenbruch auf das Leben der Menschen auswirken würde.
-
-Ein Skandal aus der Welt der Prominenten könnte bekannt werden. Dabei könnte es nicht nur um persönliche Angelegenheiten gehen, sondern auch um Finanzverträge, Geschäftsinteressen oder bezahlte Medienkampagnen. Das Publikum könnte gespalten sein: Ein Teil fordert Konsequenzen, ein anderer sieht darin einen gezielten Angriff.
-
-Ein Konflikt zwischen großen Unternehmen und Regierungen könnte entstehen. Das Thema könnte über den Wettbewerb hinausgehen und eine grundsätzliche Frage aufwerfen: Wer hat mehr Macht – der Staat oder das Unternehmen, das Dienste kontrolliert, die Millionen Menschen nutzen?
-
-Die Nutzung von Technologie an Schulen und Universitäten könnte kontrovers diskutiert werden. Fälle von Betrug und Manipulation bei Abschlüssen und Forschungsarbeiten könnten bekannt werden. Dadurch könnten traditionelle Bewertungs- und Lehrmethoden infrage gestellt werden.
-
-Ernste Umweltprobleme könnten wieder in den Mittelpunkt rücken. Es könnten Vorwürfe laut werden, Informationen über Umweltverschmutzung oder industrielle Schäden seien verborgen worden. In einigen Regionen könnten Einwohner nach neuen Enthüllungen Untersuchungen und Verantwortlichkeit verlangen.
-
-Die Ernährungssicherheit könnte zu Spannungen führen. Staaten könnten den Export bestimmter Grundnahrungsmittel verbieten oder Handelsbeschränkungen einführen. Das könnte Länder verärgern, die auf Importe angewiesen sind.
-
-Eine große Diskussion über Privatsphäre und Smartphones könnte entstehen. Informationen über neue Methoden zur Analyse des Nutzerverhaltens und zur Vorhersage von Bewegungen und Interessen könnten auftauchen, ohne dass den Nutzern bewusst ist, wie viele Daten sie teilen.
-
-Ein internationaler Gerichtsfall könnte eine breite Spaltung auslösen, weil staatliche Interessen mit den Rechten Einzelner in Konflikt geraten könnten. Heftige Diskussionen über Rechenschaft, Gerechtigkeit und die Anwendung der Gesetze auf alle könnten folgen.
-
-Das Vertrauen in digitale Finanzsysteme könnte erschüttert werden. Es könnte eine große Debatte über eingefrorene Konten, die Überwachung von Überweisungen und die Grenzen der Kontrolle von Institutionen über das Geld Einzelner entstehen.
-
-Weltweit könnte über wissenschaftliche Forschung und neue Experimente diskutiert werden, insbesondere im Bereich der Genetik und biologischer Daten. Dabei könnten Fragen zur Grenze zwischen wissenschaftlichem Fortschritt und Eingriffen in das menschliche Leben aufkommen.
-
-Es könnte zu extremen Klimaereignissen kommen. Einige Regionen könnten mit Überschwemmungen, Bränden und ungewöhnlich starken Hitzewellen konfrontiert werden. Nach jeder Katastrophe könnten erneut Vorwürfe von Versäumnissen und Fahrlässigkeit laut werden.
-
-Ein großer Streit über die Zukunft der Kernenergie könnte entstehen. Einige Seiten könnten sie als wirtschaftliche Notwendigkeit betrachten, während andere ihre Risiken fürchten. Sicherheit, Lagerung und nukleare Abfälle könnten erneut Gegenstand der Debatte werden.
-
-In der Finanz- und Geschäftswelt könnten Überraschungen auftreten. Große Marken könnten tiefgreifende Veränderungen, Verluste oder Umstrukturierungen erleben. Es könnte über das Ende von Wirtschaftsmodellen gesprochen werden, die jahrelang vorherrschend waren.
-
-Digitale Migration und elektronische Identität könnten zu wichtigen Themen werden. Es könnte darüber diskutiert werden, grundlegende Dienstleistungen an digitale Systeme zu koppeln. Gleichzeitig könnten Sorgen wachsen, dass Menschen ohne die nötigen Fähigkeiten oder Mittel ausgeschlossen werden.
-
-Ein weltweiter Fall zur Manipulation der öffentlichen Meinung könnte entstehen. Es könnten Vorwürfe über koordinierte Kampagnen und gefälschte Konten laut werden, die öffentliche Diskussionen beeinflussen. Dadurch könnte ein Konflikt über die Glaubwürdigkeit digitaler Plattformen entstehen.
-
-Eine Frage könnte die Welt das ganze Jahr begleiten: Wer sagt die Wahrheit? Wer hält Informationen zurück? Und wer hat ein Interesse daran, dass die Menschen einer bestimmten Darstellung glauben?
-
-Am beunruhigendsten wäre die Möglichkeit, dass 2027 zu einem Jahr des Fallens der Masken wird. Das müsste nicht unbedingt den Sturz einzelner Personen bedeuten, sondern könnte vielmehr das Ende eines ganzen Images von Institutionen, Unternehmen und Systemen sein, die die Welt bisher für fehlerfrei gehalten hatte.`
+ function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+ function observe(){
+  var els=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+  var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(e){io.observe(e)});
  }
-};
-
-let language="ar";
-let seconds=15;
-let countdownTimer=null;
-let teaserTimer=null;
-let nickname="";
-
-function applyLanguage(){
- const data=translations[language];
-
- document.documentElement.lang=language;
- document.documentElement.dir=language==="ar"?"rtl":"ltr";
-
- document.querySelectorAll("[data-t]").forEach(el=>{
-  const key=el.dataset.t;
-  if(data[key]!==undefined){
-   el.textContent=data[key];
-  }
+ el('gate').addEventListener('click',function(e){
+  var b=e.target.closest('button[data-l]');if(b)apply(b.dataset.l);
  });
-
- document.getElementById("nickname").placeholder=data.nickname;
-
- document.querySelectorAll("[data-lang]").forEach(button=>{
-  button.classList.toggle("active",button.dataset.lang===language);
+ document.querySelectorAll('.lsw button').forEach(function(b){
+  b.addEventListener('click',function(){apply(b.dataset.l,true)});
  });
-
- renderArticles();
-}
-
-function chooseLanguage(lang){
- language=lang;
-
- document.getElementById("languagePage").hidden=true;
- document.getElementById("namePage").hidden=false;
- document.getElementById("topLanguages").hidden=false;
-
- applyLanguage();
- window.scrollTo({top:0,behavior:"smooth"});
-}
-
-document.querySelectorAll("[data-lang]").forEach(button=>{
- button.addEventListener("click",()=>{
-  language=button.dataset.lang;
-  applyLanguage();
- });
-});
-
-function beginWaiting(){
- const field=document.getElementById("nickname");
- nickname=field.value.trim();
-
- if(!nickname){
-  field.focus();
-  return;
- }
-
- document.getElementById("namePage").hidden=true;
- document.getElementById("waitingPage").hidden=false;
-
- document.getElementById("guestName").textContent=nickname;
-
- seconds=15;
- document.getElementById("countdown").textContent=seconds;
- document.getElementById("enterButton").disabled=true;
- document.getElementById("progressFill").style.width="0%";
-
- let teaserIndex=0;
- document.getElementById("teaser").textContent=translations[language].teasers[0];
-
- clearInterval(countdownTimer);
- clearInterval(teaserTimer);
-
- teaserTimer=setInterval(()=>{
-  teaserIndex=(teaserIndex+1)%translations[language].teasers.length;
-  document.getElementById("teaser").textContent=
-   translations[language].teasers[teaserIndex];
- },3000);
-
- countdownTimer=setInterval(()=>{
-  seconds--;
-
-  document.getElementById("countdown").textContent=seconds;
-  document.getElementById("progressFill").style.width=
-   ((15-seconds)/15*100)+"%";
-
-  if(seconds<=0){
-   clearInterval(countdownTimer);
-   clearInterval(teaserTimer);
-
-   document.getElementById("countdown").textContent="00";
-   document.getElementById("enterButton").disabled=false;
-
-   const readyMessages={
-    ar:"خلص الانتظار! صارت التوقعات جاهزة.",
-    en:"The wait is over! The predictions are ready.",
-    de:"Die Wartezeit ist vorbei! Die Vorhersagen sind bereit."
-   };
-
-   document.getElementById("teaser").textContent=readyMessages[language];
-  }
- },1000);
-}
-
-function openPredictions(){
- document.getElementById("waitingPage").hidden=true;
- document.getElementById("predictionsPage").hidden=false;
- window.scrollTo({top:0,behavior:"smooth"});
-}
-
-function renderArticles(){
- const data=articles[language] || translatedArticles[language];
-
- document.getElementById("articleOne").textContent=data.one;
- document.getElementById("articleTwo").textContent=data.two;
-}
-
-/* Start by showing the language selection page. */
-renderArticles();
+ el('toTop').addEventListener('click',function(e){e.preventDefault();window.scrollTo({top:0,behavior:'smooth'})});
+ var q=new URLSearchParams(location.search).get('lang');
+ if(q&&D[q]){apply(q)}
+ else{document.body.classList.add('locked')}
+})();
 </script>
-
 </body>
 </html>
-```
